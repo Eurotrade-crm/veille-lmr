@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille LMR – Règlement (CE) 396/2005</title>
+<link rel="alternate" type="application/rss+xml" title="Veille LMR" href="feed.xml">
+<style>
+:root{
+  --bg:#f6f5f1; --card:#fff; --ink:#1d2321; --muted:#65706b; --line:#e3e1da;
+  --accent:#2f6b4f; --accent-soft:#e5efe9; --warn:#b4541f; --warn-soft:#fbeee4;
+  --danger:#a8322d; --danger-soft:#f8e3e1; --ok:#2f6b4f; --info:#2d5a87; --info-soft:#e4edf6;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:#1f3a2e;color:#f1efe8;padding:28px 24px 20px}
+header .wrap{max-width:1180px;margin:auto}
+h1{margin:0 0 4px;font-size:24px;font-weight:650;letter-spacing:-.01em}
+header p{margin:0;color:#c9d6ce;font-size:14px}
+header .meta{margin-top:10px;font-size:13px;color:#b5c5bb;display:flex;gap:16px;flex-wrap:wrap}
+header a{color:#e9f3ec}
+main{max-width:1180px;margin:auto;padding:20px 24px 60px}
+.demo{background:var(--warn-soft);border:1px solid #f0c9ad;color:#7a3a14;padding:10px 14px;border-radius:8px;margin-bottom:16px;font-size:14px}
+.tabs{display:flex;gap:4px;margin-bottom:14px}
+.tabs button{border:1px solid var(--line);background:#fff;padding:8px 14px;border-radius:8px;cursor:pointer;font:inherit;color:var(--muted)}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filters{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:18px;display:grid;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font-size:13px;cursor:pointer;user-select:none}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:14px}
+input[type=search],select{border:1px solid var(--line);border-radius:8px;padding:7px 10px;font:inherit;min-width:220px;background:#fff}
+.upcoming{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.upcoming h2,.section-title{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px;font-weight:600}
+.tl{display:grid;gap:6px}
+.tl a{display:grid;grid-template-columns:110px 90px 1fr;gap:12px;text-decoration:none;color:inherit;padding:6px 8px;border-radius:6px}
+.tl a:hover{background:var(--bg)}
+.tl .d{font-variant-numeric:tabular-nums;font-weight:600}
+.tl .n{color:var(--warn);font-weight:600;font-variant-numeric:tabular-nums}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:16px;overflow:hidden}
+.card.hit{border-left:4px solid var(--warn)}
+.card-h{padding:14px 18px;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:10px}
+.card-h .ref{font-weight:650;font-size:16px}
+.card-h .t{color:var(--muted);font-size:13.5px;margin-top:2px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.b{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--bg);color:var(--muted);white-space:nowrap}
+.b.warn{background:var(--warn-soft);color:var(--warn)}
+.b.ok{background:var(--accent-soft);color:var(--ok)}
+.b.danger{background:var(--danger-soft);color:var(--danger)}
+.b.info{background:var(--info-soft);color:var(--info)}
+.card-b{border-top:1px solid var(--line);padding:6px 18px 18px;display:none}
+.card.open .card-b{display:block}
+.q{display:grid;grid-template-columns:36px 1fr;gap:8px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.q:last-child{border-bottom:0}
+.q .num{font-weight:700;color:var(--accent);font-size:18px}
+.q h3{margin:0 0 6px;font-size:14.5px}
+.q p{margin:4px 0}
+table.m{border-collapse:collapse;font-size:13px;margin-top:6px;width:100%;display:block;overflow-x:auto}
+table.m th,table.m td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+table.m th{white-space:nowrap}
+table.m th{background:var(--bg);font-weight:600}
+td.loq{background:var(--warn-soft)}
+td.notr{box-shadow:inset 0 0 0 2px var(--danger)}
+.small{font-size:12.5px;color:var(--muted)}
+blockquote{margin:6px 0;padding:8px 12px;background:var(--bg);border-left:3px solid var(--line);font-size:13px;color:#3b4541}
+.ans{font-weight:600}
+.ans.yes{color:var(--ok)} .ans.no{color:var(--danger)}
+.links a{margin-right:12px;font-size:13.5px;color:var(--info)}
+.empty{padding:40px;text-align:center;color:var(--muted);background:var(--card);border-radius:12px;border:1px dashed var(--line)}
+.legend{font-size:12.5px;color:var(--muted);margin-top:6px}
+.legend span{display:inline-block;width:12px;height:12px;vertical-align:-2px;margin-right:4px;border-radius:2px}
+details{margin-top:6px} summary{cursor:pointer;color:var(--info);font-size:13px}
+.note{background:var(--info-soft);padding:8px 12px;border-radius:8px;font-size:13.5px;margin-top:8px}
+@media (max-width:700px){.tl a{grid-template-columns:90px 1fr}.tl .n{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Veille LMR pesticides</h1>
+  <p>Amendements du Règlement (CE) n° 396/2005 et impact sur nos fruits</p>
+  <div class="meta"><span id="lastrun">Chargement…</span><a href="feed.xml">Flux RSS</a></div>
+</div></header>
+<main>
+  <div id="demo"></div>
+  <div class="tabs"><button data-tab="acts" class="on">Par amendement</button><button data-tab="fruit">Par fruit</button></div>
+  <div class="filters">
+    <div class="chips" id="fruitChips"></div>
+    <div class="row">
+      <input type="search" id="q" placeholder="Rechercher un pesticide, un n° de règlement…">
+      <label><input type="checkbox" id="onlyHit" checked> Uniquement ceux qui touchent nos fruits</label>
+      <label><input type="checkbox" id="onlyFuture"> Uniquement application à venir</label>
+    </div>
+  </div>
+  <section class="upcoming" id="upcoming"></section>
+  <section id="view"></section>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fd = iso => iso ? iso.slice(0,10).split("-").reverse().join("/") : "—";
+const today = new Date(new Date().toISOString().slice(0,10));
+const daysTo = iso => iso ? Math.round((new Date(iso.slice(0,10)) - today)/864e5) : null;
+const STATUS = s => {
+  const st = (s.status||"").toLowerCase();
+  if (st === "approved") return ["ok", s.label || "Approuvée"];
+  if (st === "not approved") return ["danger", s.label || "Non approuvée"];
+  if (st === "pending") return ["info", s.label || "En cours"];
+  return ["", s.label || "Inconnu"];
+};
+let DATA, FRUITS, sel = new Set(), tab = "acts";
+
+async function load(){
+  DATA = window.__DATA__ || await fetch("data.json", {cache:"no-store"}).then(r => r.ok ? r.json() : {acts:[]}).catch(() => ({acts:[]}));
+  if (window.__DEMO__) $("#demo").innerHTML = `<div class="demo">${window.__DEMO__}</div>`;
+  FRUITS = DATA.fruits || [];
+  FRUITS.forEach(f => sel.add(f.id));
+  const st = DATA.status || {};
+  $("#lastrun").innerHTML = DATA.generated_at
+    ? `Dernière vérification : ${new Date(DATA.generated_at).toLocaleString("fr-FR")} ${st.ok===false ? '· <b style="color:#ffb4a8">erreur source</b>' : "· ✓"}`
+    : "En attente de la première exécution de la veille";
+  $("#fruitChips").innerHTML = `<span class="chip on" data-all>Tous</span>` + FRUITS.map(f => `<span class="chip on" data-f="${f.id}">${esc(f.label)}</span>`).join("");
+  $("#fruitChips").onclick = e => {
+    const c = e.target.closest(".chip"); if (!c) return;
+    if (c.dataset.all !== undefined){ const all = sel.size === FRUITS.length; sel = new Set(all ? [] : FRUITS.map(f=>f.id)); }
+    else sel.has(c.dataset.f) ? sel.delete(c.dataset.f) : sel.add(c.dataset.f);
+    document.querySelectorAll(".chip[data-f]").forEach(x => x.classList.toggle("on", sel.has(x.dataset.f)));
+    document.querySelector(".chip[data-all]").classList.toggle("on", sel.size === FRUITS.length);
+    render();
+  };
+  ["q","onlyHit","onlyFuture"].forEach(id => $("#"+id).addEventListener("input", render));
+  document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+    tab = b.dataset.tab; document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x===b)); render();
+  });
+  render();
+  if (location.hash){ const el = document.getElementById(location.hash.slice(1)); if (el){ el.classList.add("open"); el.scrollIntoView(); } }
+}
+
+const label = id => (FRUITS.find(f => f.id === id) || {}).label || id;
+const hitFruits = a => (a.impacted_fruits || []).filter(f => sel.has(f));
+
+function filtered(){
+  const q = $("#q").value.trim().toLowerCase();
+  return (DATA.acts || []).filter(a => {
+    if ($("#onlyHit").checked && !hitFruits(a).length) return false;
+    if ($("#onlyFuture").checked && !(daysTo(a.dates?.key_date) >= 0)) return false;
+    if (q){
+      const hay = [a.ref, a.celex, a.title_fr, a.title_en, ...(a.pesticides||[]).map(p => p.name)].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+function render(){
+  const acts = filtered();
+  // échéancier
+  const up = (DATA.acts||[]).filter(a => hitFruits(a).length && daysTo(a.dates?.key_date) >= 0)
+    .sort((a,b) => a.dates.key_date.localeCompare(b.dates.key_date));
+  $("#upcoming").innerHTML = `<h2>Échéances à venir sur nos fruits</h2>` + (up.length
+    ? `<div class="tl">${up.map(a => `<a href="#${a.celex}" onclick="openCard('${a.celex}')"><span class="d">${fd(a.dates.key_date)}</span><span class="n">J-${daysTo(a.dates.key_date)}</span><span><b>${esc(a.ref)}</b> · ${esc(a.pesticides.map(p=>p.name).join(", "))} → ${esc(hitFruits(a).map(label).join(", "))}</span></a>`).join("")}</div>`
+    : `<div class="small">Aucune nouvelle LMR à venir sur les fruits sélectionnés.</div>`);
+  $("#view").innerHTML = tab === "acts" ? renderActs(acts) : renderFruit(acts);
+}
+
+function openCard(id){ const el = document.getElementById(id); if (el) el.classList.add("open"); }
+
+function renderActs(acts){
+  if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "Aucun amendement ne correspond aux filtres." : "Aucune donnée pour l’instant : la veille se remplira à sa première exécution."}</div>`;
+  return acts.map(card).join("");
+}
+
+function card(a){
+  const hits = hitFruits(a), d = a.dates || {}, t = a.transitional || {};
+  const k = daysTo(d.key_date);
+  const badges = [
+    hits.length ? `<span class="b warn">Concerne : ${esc(hits.map(label).join(", "))}</span>` : `<span class="b">Pas d’impact détecté sur nos fruits</span>`,
+    d.key_date ? `<span class="b ${k>=0?"warn":""}">Application ${fd(d.key_date)}${k>=0?` · J-${k}`:""}</span>` : "",
+    t.has_transitional ? `<span class="b ok">Transition : stocks avant ${fd(t.cutoff_date)}${t.exceptions_text?" (avec exceptions)":""}</span>` : `<span class="b danger">Pas de transition</span>`,
+    (a.parse_warnings||[]).length ? `<span class="b danger">À vérifier</span>` : ""
+  ].join("");
+  return `<article class="card ${hits.length?"hit":""}" id="${a.celex}">
+    <div class="card-h" onclick="this.parentNode.classList.toggle('open')">
+      <div><div class="ref">Règlement ${esc(a.ref)} <span class="small">· publié le ${fd(d.publication || a.adoption_date)}</span></div>
+      <div class="t">${esc(a.title_fr || a.title_en)}</div><div class="badges">${badges}</div></div>
+      <div class="small">▾</div>
+    </div>
+    <div class="card-b">
+      <div class="links" style="margin:10px 0"><a href="${a.links.fr}" target="_blank" rel="noopener">Texte FR</a><a href="${a.links.en}" target="_blank" rel="noopener">Texte EN</a><a href="${a.links.pdf_fr}" target="_blank" rel="noopener">PDF</a></div>
+      ${a.notes ? `<div class="note"><b>Note interne :</b> ${esc(typeof a.notes === "string" ? a.notes : JSON.stringify(a.notes))}</div>` : ""}
+      ${q0(a)}${q1(a, hits)}${q2(a)}${q3(a)}${q4(a)}
+      ${(a.parse_warnings||[]).length ? `<div class="note" style="background:var(--danger-soft)"><b>À vérifier manuellement :</b> ${esc(a.parse_warnings.join(" "))}</div>` : ""}
+      ${(a.annex_instructions||[]).length ? `<details><summary>Modifications d’annexes (texte)</summary><blockquote>${a.annex_instructions.map(esc).join("<br>")}</blockquote></details>` : ""}
+    </div></article>`;
+}
+
+const Q = (n, title, body) => `<div class="q"><div class="num">${n}</div><div><h3>${title}</h3>${body}</div></div>`;
+
+function q0(a){
+  return Q("0", "Pesticides concernés", (a.pesticides||[]).length
+    ? `<div class="badges">${a.pesticides.map(p => `<span class="b info">${esc(p.name)}</span>`).join("")}</div>`
+    : `<p class="small">Non détectés automatiquement : voir le texte.</p>`);
+}
+
+function q1(a, hits){
+  if (!hits.length) return Q("1", "Nos fruits sont-ils concernés ?", `<p class="ans yes">Non : aucun des fruits sélectionnés n’apparaît dans les tableaux d’annexe ni dans les considérants.</p>`);
+  const pests = a.pesticides.filter(p => hits.some(f => p.fruits[f]));
+  let h = `<p class="ans no">Oui : ${esc(hits.map(label).join(", "))}</p><table class="m"><tr><th>Pesticide</th>${hits.map(f => `<th>${esc(label(f))}</th>`).join("")}</tr>`;
+  for (const p of pests){
+    h += `<tr><th>${esc(p.name)}</th>` + hits.map(f => {
+      const c = p.fruits[f]; if (!c) return `<td class="small">—</td>`;
+      const prev = c.previous_known ? `Avant : ${c.previous_known.value} (${c.previous_known.ref})` : "";
+      const rows = (c.rows||[]).map(r => `${esc(r.code)} ${esc(r.product)} : ${esc(r.value)} [${esc(r.annex)}]`).join("\n");
+      const tip = [rows, prev, c.mentioned_in_recitals ? "Cité dans les considérants" : "", c.transition_ok ? "" : "Pas de période transitoire pour ce couple"].filter(Boolean).join("\n");
+      return `<td class="${c.is_loq?"loq":""} ${c.transition_ok?"":"notr"}" title="${esc(tip)}">${esc(c.new_value || "cité*")}${prev ? `<div class="small">${esc(prev)}</div>` : ""}</td>`;
+    }).join("") + `</tr>`;
+  }
+  h += `</table><div class="legend"><span style="background:var(--warn-soft)"></span>au seuil de quantification (*) · <span style="box-shadow:inset 0 0 0 2px var(--danger)"></span>exclu de la période transitoire · valeurs en mg/kg · (+) voir note de bas de page de l’annexe · « cité* » : mentionné dans les considérants sans valeur lue dans les tableaux</div>`;
+  const ment = Object.entries(a.recital_fruit_mentions||{}).filter(([f]) => sel.has(f));
+  if (ment.length) h += `<details><summary>Ce que disent les considérants sur nos fruits</summary>${ment.map(([f, s]) => `<p><b>${esc(label(f))}</b></p>${s.map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}`).join("")}</details>`;
+  return Q("1", "Nos fruits sont-ils concernés ?", h);
+}
+
+function q2(a){
+  const d = a.dates || {}, k = daysTo(d.key_date);
+  let h = `<p>Publication au JO : <b>${fd(d.publication)}</b> · Entrée en vigueur : <b>${fd(d.entry_into_force)}</b>${d.entry_into_force_rule ? ` <span class="small">(${esc(d.entry_into_force_rule)})</span>` : ""}</p>`;
+  if ((d.application||[]).length){
+    h += d.application.map(x => `<p>Application : <b>${fd(x.date)}</b> <span class="small">« ${esc(x.text)} »</span></p>`).join("");
+  } else h += `<p>Application : dès l’entrée en vigueur (20 jours après publication en règle générale).</p>`;
+  if (d.key_date && d.publication){
+    const delay = Math.round((new Date(d.key_date) - new Date(d.publication))/864e5);
+    h += `<p class="ans ${k>=0?"no":""}">Délai de réaction : ${delay} jours après publication${k>=0 ? ` · il reste ${k} jours` : " · déjà applicable"}</p>`;
+  }
+  return Q("2", "À partir de quand ?", h);
+}
+
+function q3(a){
+  const t = a.transitional || {};
+  if (!t.has_transitional) return Q("3", "Produits mis sur le marché avant la date d’application", `<p class="ans no">Pas de disposition transitoire détectée : les nouvelles LMR s’appliquent à tous les produits dès la date d’application, y compris aux stocks déjà importés.</p>`);
+  let h = `<p class="ans yes">Oui, conformes à l’ancienne réglementation s’ils ont été ${esc(t.basis)} avant le ${fd(t.cutoff_date)}.</p>`;
+  if (t.exceptions_text) h += `<p class="ans no">Sauf : ${esc(t.exceptions_text)} → pour ces couples, la nouvelle LMR s’applique aussi aux produits déjà sur le marché.</p>`;
+  h += `<blockquote>${esc(t.text)}</blockquote>`;
+  return Q("3", "Produits mis sur le marché avant la date d’application", h);
+}
+
+function q4(a){
+  const rows = (a.pesticides||[]).map(p => {
+    const s = p.eu_status || {}, [cls, lab] = STATUS(s);
+    let impl = "";
+    if (s.status === "approved") impl = "Utilisable par les producteurs européens → vérifier aussi les fournisseurs UE.";
+    else if (s.status === "not approved") impl = "Non utilisable dans l’UE (hors autorisations d’urgence) → enjeu surtout pour les fournisseurs hors UE.";
+    else impl = "Statut à vérifier dans la base UE.";
+    const extra = [s.approval_date ? `approuvée le ${fd(s.approval_date)}` : "", s.expiry_date ? `expiration ${fd(s.expiry_date)}` : "", s.candidate_for_substitution === "Yes" ? "candidate à la substitution" : ""].filter(Boolean).join(" · ");
+    return `<tr><th>${esc(p.name)}</th><td><span class="b ${cls}">${esc(lab)}</span></td><td class="small">${esc(extra)}</td><td>${impl}</td><td>${s.mrl_page ? `<a href="${esc(s.mrl_page)}" target="_blank" rel="noopener">LMR actuelles</a>` : ""}</td></tr>`;
+  }).join("");
+  return Q("4", "Le pesticide est-il autorisé dans l’UE ?", `<table class="m"><tr><th>Pesticide</th><th>Statut UE</th><th>Détails</th><th>Conséquence fournisseurs</th><th>Base UE</th></tr>${rows}</table><p class="small">Source : base de données pesticides de l’UE (DG SANTE), consultée lors de l’analyse.</p>`);
+}
+
+function renderFruit(acts){
+  const fruits = FRUITS.filter(f => sel.has(f.id));
+  if (!fruits.length) return `<div class="empty">Sélectionnez au moins un fruit.</div>`;
+  return fruits.map(f => {
+    const lines = [];
+    for (const a of acts) for (const p of a.pesticides||[]) {
+      const c = p.fruits?.[f.id]; if (!c) continue;
+      lines.push({a, p, c});
+    }
+    lines.sort((x,y) => (y.a.dates?.key_date||"").localeCompare(x.a.dates?.key_date||""));
+    return `<div class="card open"><div class="card-h"><div><div class="ref">${esc(f.label)}</div><div class="t">Codes ${esc(f.codes.join(", "))} · ${lines.length} changement(s)</div></div></div><div class="card-b">${lines.length ? `<table class="m"><tr><th>Application</th><th>Pesticide</th><th>Nouvelle LMR</th><th>Avant (connue)</th><th>Transition</th><th>Statut UE</th><th>Règlement</th></tr>${lines.map(({a,p,c}) => {
+      const k = daysTo(a.dates?.key_date), [cls, lab] = STATUS(p.eu_status||{});
+      return `<tr><td>${fd(a.dates?.key_date)}${k>=0?` <span class="b warn">J-${k}</span>`:""}</td><td>${esc(p.name)}</td><td class="${c.is_loq?"loq":""}">${esc(c.new_value || "cité*")}</td><td class="small">${c.previous_known ? esc(c.previous_known.value + " (" + c.previous_known.ref + ")") : "—"}</td><td>${c.transition_ok ? `stocks avant ${fd(a.transitional?.cutoff_date)}` : '<b style="color:var(--danger)">non</b>'}</td><td><span class="b ${cls}">${esc(lab)}</span></td><td><a href="#${a.celex}" onclick="document.querySelector('.tabs button').click();setTimeout(()=>openCard('${a.celex}'),0)">${esc(a.ref)}</a></td></tr>`;
+    }).join("")}</table>` : `<p class="small">Aucun changement dans les amendements filtrés.</p>`}</div></div>`;
+  }).join("");
+}
+
+load();
+</script>
+</body>
+</html>

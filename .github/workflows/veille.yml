@@ -1,0 +1,79 @@
+name: Veille LMR
+
+on:
+  schedule:
+    # Jours ouvrés, 2 passages (heures UTC) : le JO est publié en matinée
+    - cron: "23 7 * * 1-5"
+    - cron: "41 14 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      celex:
+        description: "CELEX à (re)traiter, ex. 32026R0215 (optionnel, séparés par des espaces)"
+        required: false
+        default: ""
+      reprocess_all:
+        description: "Réanalyser tous les actes (après modification des fruits ou du parseur)"
+        type: boolean
+        default: false
+      no_alerts:
+        description: "Ne pas envoyer d'alertes"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: veille-lmr
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Tests du parseur
+        run: python -m unittest discover -s tests -v
+
+      - name: Veille
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          IN_CELEX: ${{ inputs.celex }}
+          IN_REPROCESS: ${{ inputs.reprocess_all }}
+          IN_NOALERTS: ${{ inputs.no_alerts }}
+        run: |
+          ARGS=()
+          if [ -n "$IN_CELEX" ]; then ARGS+=(--celex "$IN_CELEX"); fi
+          if [ "$IN_REPROCESS" = "true" ]; then ARGS+=(--reprocess-all); fi
+          if [ "$IN_NOALERTS" = "true" ]; then ARGS+=(--no-alerts); fi
+          python scripts/veille.py "${ARGS[@]}"
+
+      - name: Publier les données (déclenche le redéploiement Vercel)
+        run: |
+          git config user.name "veille-lmr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data.json public/feed.xml
+          if git diff --cached --quiet; then
+            echo "Aucun changement"
+          else
+            git commit -m "Veille LMR : mise à jour $(date -u +%Y-%m-%d)"
+            git push
+          fi

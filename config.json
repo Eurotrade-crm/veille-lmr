@@ -1,0 +1,127 @@
+{
+  "_comment": "Fichier de configuration de la veille LMR. Modifiez la liste des fruits ici (codes = Annexe I du Règlement 396/2005).",
+  "base_celex": "32005R0396",
+  "start_date": "2024-01-01",
+  "alert_max_age_days": 45,
+  "github_mentions": [],
+  "fruits": [
+    {
+      "id": "citrus",
+      "label_fr": "Agrumes (citrus)",
+      "codes": [
+        "0110000",
+        "0110010",
+        "0110020",
+        "0110030",
+        "0110040",
+        "0110050",
+        "0110990"
+      ],
+      "name_regex": "\\b(citrus|grapefruits?|oranges?|lemons?|limes?|mandarins?|clementines?|tangerines?|pomelos?)\\b"
+    },
+    {
+      "id": "apple",
+      "label_fr": "Pommes",
+      "codes": [
+        "0130010"
+      ],
+      "name_regex": "(?<!granate )(?<!star )(?<!custard )(?<!sugar )(?<!rose )(?<!wax )(?<!cashew )\\bapples?\\b"
+    },
+    {
+      "id": "pear",
+      "label_fr": "Poires",
+      "codes": [
+        "0130020"
+      ],
+      "name_regex": "(?<!prickly )\\bpears?\\b"
+    },
+    {
+      "id": "apricot",
+      "label_fr": "Abricots",
+      "codes": [
+        "0140010"
+      ],
+      "name_regex": "\\bapricots?\\b"
+    },
+    {
+      "id": "peach",
+      "label_fr": "Pêches (et nectarines)",
+      "codes": [
+        "0140030"
+      ],
+      "name_regex": "\\b(peach(es)?|nectarines?)\\b"
+    },
+    {
+      "id": "plum",
+      "label_fr": "Prunes",
+      "codes": [
+        "0140040"
+      ],
+      "name_regex": "\\bplums?\\b"
+    },
+    {
+      "id": "strawberry",
+      "label_fr": "Fraises",
+      "codes": [
+        "0152000"
+      ],
+      "name_regex": "\\bstrawberr(y|ies)\\b"
+    },
+    {
+      "id": "passionfruit",
+      "label_fr": "Fruits de la passion",
+      "codes": [
+        "0162030"
+      ],
+      "name_regex": "\\b(passion ?fruits?|maracujas?)\\b"
+    },
+    {
+      "id": "banana",
+      "label_fr": "Bananes",
+      "codes": [
+        "0163020"
+      ],
+      "name_regex": "\\bbananas?\\b"
+    },
+    {
+      "id": "mango",
+      "label_fr": "Mangues",
+      "codes": [
+        "0163030"
+      ],
+      "name_regex": "\\bmangoe?s?\\b"
+    },
+    {
+      "id": "pomegranate",
+      "label_fr": "Grenades",
+      "codes": [
+        "0163050"
+      ],
+      "name_regex": "\\b(pomegranates?|granate apples?)\\b"
+    },
+    {
+      "id": "guava",
+      "label_fr": "Goyaves",
+      "codes": [
+        "0163070"
+      ],
+      "name_regex": "\\bguavas?\\b"
+    },
+    {
+      "id": "litchi",
+      "label_fr": "Litchis",
+      "codes": [
+        "0162020"
+      ],
+      "name_regex": "\\b(litchis?|lychees?)\\b"
+    },
+    {
+      "id": "pineapple",
+      "label_fr": "Ananas",
+      "codes": [
+        "0163080"
+      ],
+      "name_regex": "\\bpineapples?\\b"
+    }
+  ]
+}
