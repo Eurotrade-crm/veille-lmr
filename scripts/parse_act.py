@@ -48,8 +48,18 @@ def split_sentences(text: str) -> list[str]:
 def oxford_split(names: str) -> list[str]:
     """'a, b and c' -> [a, b, c]  (ne coupe pas '2,4-D' car pas d'espace après la virgule)."""
     names = names.strip()
-    parts = re.split(r",\s+|\s+and\s+", names)
+    parts = re.split(r",\s+(?:and\s+)?|\s+and\s+", names)
     return [p.strip(" ,;") for p in parts if p.strip(" ,;")]
+
+
+def plausible_name(s: str) -> bool:
+    """Écarte les faux noms lus dans les en-têtes (valeurs '0,01 (*)', renvois, libellés de colonnes)."""
+    s = (s or "").strip()
+    if len(s) < 3 or re.match(r"^[\d(,.*+\s]", s) and not re.match(r"^\d,\d|^\(\w", s):
+        return False
+    if re.match(r"^\d+[,.]\d+\s*(\(|$)", s):
+        return False
+    return not re.search(r"\bcode\b|\bproducts?\b|\bgroups?\b|residues and maximum", s, re.I)
 
 
 def clean_pesticide_name(s: str) -> str:
@@ -73,11 +83,13 @@ def base_name(s: str) -> str:
 def pesticides_from_title(title: str) -> list[str]:
     t = norm(title)
     m = re.search(r"maximum residue levels? (?:of|for) (.+?)(?: in or on | in certain | in food| on certain|$)", t, re.I)
+    if not m:  # ex. annexe IV : « … as regards Pythium oligandrum strain M1 and … »
+        m = re.search(r"Annex IV to Regulation .*?as regards (.+)$", t, re.I)
     if not m:
         return []
     chunk = m.group(1)
     chunk = re.sub(r"^(?:the )?(?:active substances? )", "", chunk, flags=re.I)
-    return [p for p in oxford_split(chunk) if len(p) > 1 and not p.lower().startswith("certain")]
+    return [p for p in oxford_split(chunk) if plausible_name(p) and not p.lower().startswith("certain")]
 
 
 # ----------------------------------------------------------------------------------------------
@@ -316,7 +328,7 @@ def parse_act(html: str, fruits: list[dict], title: str = "") -> dict:
     seen = {base_name(p) for p in pests}
     for b in blocks:
         for p in b["pesticides"]:
-            if p and base_name(p) not in seen and not re.search(r"code|product|group", p, re.I):
+            if p and base_name(p) not in seen and plausible_name(p):
                 pests.append(p)
                 seen.add(base_name(p))
 

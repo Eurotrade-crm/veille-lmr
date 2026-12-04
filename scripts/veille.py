@@ -90,7 +90,7 @@ def discover() -> list[dict]:
             acts = {}
             for b in rows:
                 celex = b["celex"]["value"]
-                if not re.match(r"^3\d{4}R\d{4}", celex):  # règlements uniquement (pas les rectificatifs 'R(01)')
+                if not re.fullmatch(r"3\d{4}R\d{4}", celex):  # règlements uniquement (pas les rectificatifs 'R(01)')
                     continue
                 a = acts.setdefault(celex, {"celex": celex})
                 a["adoption_date"] = b["date"]["value"][:10]
@@ -147,26 +147,22 @@ def fetch_html(celex: str) -> str:
 # 3. Statut d'approbation UE (base de données pesticides de l'UE - DG SANTE)
 # ----------------------------------------------------------------------------------------------
 
-_AS_CACHE: list[dict] | None = None
+_AS_CACHE: dict[str, list[dict]] = {}
 
 
-def active_substances() -> list[dict]:
-    global _AS_CACHE
-    if _AS_CACHE is not None:
-        return _AS_CACHE
-    out, url = [], f"{SANTE_AS}?format=json&api-version=v3.0"
-    params = None
-    for _ in range(50):
-        r = S.get(url, params=params, timeout=120)
+def _query_substance(name: str) -> list[dict]:
+    key = name.lower()
+    if key not in _AS_CACHE:
+        r = S.get(SANTE_AS, params={"format": "json", "api-version": "v3.0", "substance_name": name}, timeout=60)
         r.raise_for_status()
-        j = r.json()
-        out.extend(j.get("value", []))
-        url = j.get("nextLink")
-        if not url:
-            break
-    _AS_CACHE = out
-    log(f"Base UE : {len(out)} substances actives")
-    return out
+        _AS_CACHE[key] = r.json().get("value", [])
+        time.sleep(0.5)
+    return _AS_CACHE[key]
+
+
+def _iso(d: str | None) -> str | None:
+    m = re.match(r"(\d{2})/(\d{2})/(\d{4})", d or "")
+    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else d
 
 
 STATUS_FR = {"approved": "Approuvée", "not approved": "Non approuvée", "pending": "En cours d'évaluation"}
@@ -174,31 +170,34 @@ STATUS_FR = {"approved": "Approuvée", "not approved": "Non approuvée", "pendin
 
 def eu_status(pesticide: str) -> dict:
     b = base_name(pesticide)
-    try:
-        subs = active_substances()
-    except Exception as e:  # noqa: BLE001
-        return {"status": "inconnu", "label": "Base UE indisponible", "error": str(e)}
-    cands = [s for s in subs if (s.get("substance_name") or "").lower().strip() == b]
+    if not b:
+        return {"status": "inconnu", "label": "Inconnu"}
+    variants = [b[:1].upper() + b[1:], b, b.title()]
+    cands, err = [], None
+    for v in dict.fromkeys(variants):
+        try:
+            cands = _query_substance(v)
+        except Exception as e:  # noqa: BLE001
+            err = e
+            continue
+        if cands:
+            break
     if not cands:
-        cands = [s for s in subs if (s.get("substance_name") or "").lower().startswith(b)]
-    if not cands:
-        cands = [s for s in subs if b and b in (s.get("pesticide_residue_linked") or "").lower()]
-    if not cands:
+        if err:
+            return {"status": "inconnu", "label": "Base UE indisponible", "error": str(err)[:300]}
         return {"status": "inconnu", "label": "Non trouvée dans la base UE (peut ne pas être une substance active)"}
-    # privilégier une entrée approuvée s'il en existe (variantes / isomères)
-    cands.sort(key=lambda s: (s.get("substance_status") or "") != "Approved")
+    cands = sorted(cands, key=lambda s: (s.get("substance_status") or "") != "Approved")
     s = cands[0]
     st = (s.get("substance_status") or "").strip()
     return {
         "status": st.lower() or "inconnu",
         "label": STATUS_FR.get(st.lower(), st or "Inconnu"),
         "substance": s.get("substance_name"),
-        "approval_date": s.get("approval_date"),
-        "expiry_date": s.get("expiry_date"),
+        "approval_date": _iso(s.get("approval_date")),
+        "expiry_date": _iso(s.get("expiry_date")),
         "category": s.get("substance_category"),
         "candidate_for_substitution": s.get("candidate_for_substitution"),
         "mrl_page": s.get("pest_res_mrl_webpage"),
-        "others": [c.get("substance_name") for c in cands[1:6]],
     }
 
 
