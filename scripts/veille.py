@@ -212,7 +212,7 @@ def celex_to_ref(celex: str) -> str:
 
 
 def is_loq(v: str) -> bool:
-    return "(*)" in (v or "")
+    return bool(re.search(r"\(\s*\*|\d\*", v or ""))
 
 
 def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = None) -> dict:
@@ -248,7 +248,7 @@ def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = No
                     if not c:
                         continue
                     act_row = next((r for r in rows if r["code"] == code), None)
-                    new_v = act_row["value"] if act_row else (c["after_db"] or {}).get("value")
+                    new_v = (act_row["value"] if act_row else None) or (c["after_db"] or {}).get("value")
                     if new_v is None:
                         continue
                     before_v = (c["before"] or {}).get("value")
@@ -263,7 +263,7 @@ def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = No
             if prev and prev.get("ref") == ref:
                 prev = None  # retraitement du même acte : pas de comparaison avec lui-même
             main = comps[0] if comps else None
-            new_val = rows[0]["value"] if rows else (main["new"] if main else None)
+            new_val = (main["new"] if main else None) or (rows[0]["value"] if rows else None)
             if comps:
                 dirs = [c["change"]["direction"] for c in comps]
                 changed = any(d in ("baisse", "hausse", "nouvelle") for d in dirs)
@@ -276,7 +276,7 @@ def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = No
                 "change": main["change"] if main else {"direction": "inconnu"},
                 "comparisons": comps,
                 "changed": changed,
-                "is_loq": any(is_loq(r["value"]) for r in rows) or bool(main and "*" in (main["new"] or "")),
+                "is_loq": any(is_loq(r["value"]) for r in rows) or bool(main and is_loq(main["new"])),
                 "mentioned_in_recitals": mentioned,
                 "previous_known": prev,
                 "transition_ok": transitional_applies(parsed["transitional"], p, f),

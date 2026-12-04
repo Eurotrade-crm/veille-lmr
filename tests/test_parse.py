@@ -39,6 +39,9 @@ class TestParse(unittest.TestCase):
     def test_matrix(self):
         self.assertEqual(self.m["Ethephon"]["apple"][0]["value"], "0,07 (+)")
         self.assertEqual(self.m["Dimoxystrobin"]["banana"][0]["annex"], "Annexe V")
+        # case vide héritée de la ligne de catégorie 0100000
+        self.assertEqual(self.m["Dimoxystrobin"]["apple"][0]["value"], "0,01 (*)")
+        self.assertEqual(self.m["Dimoxystrobin"]["apple"][0]["inherited_from"], "0100000")
         self.assertIn("pomegranate", self.m["Ethephon"])
         # 'Star apples' et 'Granate apples' ne doivent pas être pris pour des pommes
         self.assertEqual([r["code"] for r in self.m["Ethephon"]["apple"]], ["0130010"])

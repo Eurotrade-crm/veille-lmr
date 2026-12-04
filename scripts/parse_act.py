@@ -163,12 +163,28 @@ def parse_annex_tables(soup: BeautifulSoup, fruits: list[dict]) -> list[dict]:
         pesticides = [clean_pesticide_name(n) for n in names_raw]
         ctx = _annex_context(table)
         block = {"annex": _annex_label(ctx), "context": ctx[:400], "pesticides": pesticides, "rows": {}}
+        seen: dict[str, list[str]] = {}
         for i in data_idx:
             cells = expanded[i] + [""] * (ncols - len(expanded[i]))
             code, product = cells[0], cells[1]
+            seen[code] = cells[2:2 + npest]
+            # Case vide = valeur héritée de la ligne parente (sous-groupe, groupe puis catégorie)
+            ancestors = [a for a in (code[:4] + "000", code[:3] + "0000", code[:2] + "00000") if a != code]
+            vals, inherited = [], []
+            for j in range(npest):
+                v, src = cells[2 + j], None
+                if not v:
+                    for a in ancestors:
+                        if a in seen and seen[a][j]:
+                            v, src = seen[a][j], a
+                            break
+                vals.append(v)
+                inherited.append(src)
             for f, rx in fruit_res:
                 if code in f["codes"] or (rx.search(product) and code[:3] in {c[:3] for c in f["codes"]}):
-                    values = {pesticides[j]: cells[2 + j] for j in range(npest)}
+                    values = {pesticides[j]: vals[j] for j in range(npest)}
+                    if any(inherited):
+                        values["_inherited"] = {pesticides[j]: inherited[j] for j in range(npest) if inherited[j]}
                     block["rows"].setdefault(f["id"], []).append(
                         {"code": code, "product": product, "values": values})
         blocks.append(block)
@@ -359,8 +375,10 @@ def fruit_matrix(parsed: dict, fruits: list[dict]) -> dict:
                 for fid, rows in b["rows"].items():
                     for r in rows:
                         v = r["values"].get(col, "")
+                        inh = r["values"].get("_inherited", {}).get(col)
                         mat[p].setdefault(fid, []).append(
-                            {"annex": b["annex"], "code": r["code"], "product": r["product"], "value": v})
+                            {"annex": b["annex"], "code": r["code"], "product": r["product"], "value": v,
+                             "inherited_from": inh})
     return mat
 
 
