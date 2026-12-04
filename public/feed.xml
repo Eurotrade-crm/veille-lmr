@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Veille LMR – Règlement (CE) 396/2005</title><link>https://example.org</link><description>Amendements des LMR pesticides et impact sur les fruits suivis</description><item><title>⚠️ LMR (UE) 2026/2289 – Acequinocyl, Deltamethrin, Dodine, Maleic hydrazide… – concerne : Pommes, Abricots, Poires, Prunes</title><link>https://example.org/#32026R2289</link><guid isPermaLink="false">32026R2289</guid><pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate><description>**Règlement (UE) 2026/2289 de la Commission du 15 octobre 2026 modifiant l’annexe II du règlement (CE) no 396/2005 du Parlement européen et du Conseil en ce qui concerne les limites maximales applicables aux résidus d’acéquinocyl, de deltaméthrine, de dodine, d’hydrazide maléique, de pinoxadène et de prothioconazole présents dans ou sur certains produits**
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Veille LMR – Règlement (CE) 396/2005</title><link>https://example.org</link><description>Amendements des LMR pesticides et impact sur les fruits suivis</description><item><title>⚠️ LMR (UE) 2026/2289 – Acequinocyl, Deltamethrin, Dodine, Maleic hydrazide… – concerne : Pommes, Abricots, Agrumes (citrus), Poires, Prunes</title><link>https://example.org/#32026R2289</link><guid isPermaLink="false">32026R2289</guid><pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate><description>**Règlement (UE) 2026/2289 de la Commission du 15 octobre 2026 modifiant l’annexe II du règlement (CE) no 396/2005 du Parlement européen et du Conseil en ce qui concerne les limites maximales applicables aux résidus d’acéquinocyl, de deltaméthrine, de dodine, d’hydrazide maléique, de pinoxadène et de prothioconazole présents dans ou sur certains produits**
 
 Textes : [FR](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R2289) · [EN](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2289) · [PDF](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R2289)
 
@@ -8,6 +8,9 @@ Acequinocyl, Deltamethrin, Dodine, Maleic hydrazide, Pinoxaden, Prothioconazole,
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
+| Acequinocyl | Agrumes (citrus) | 0.6 (Commission Regulation (EU) 2026/140) | 0,6 (+) | = inchangée | **NON** |
+| Acequinocyl | Pommes | 0.4 (Commission Regulation (EU) 2026/140) | (+) | ? avant inconnu | **NON** |
+| Acequinocyl | Poires | 0.4 (Commission Regulation (EU) 2026/140) | (+) | ? avant inconnu | **NON** |
 | Prothioconazole | Pommes | 0.01* (2024/1318) | 0.05 | ⬆️ hausse ×5 | **NON** |
 | Prothioconazole | Poires | 0.01* (2024/1318) | 0.04 | ⬆️ hausse ×4 | **NON** |
 | Prothioconazole | Abricots | 0.01* (2024/1318) | 0.3 | ⬆️ hausse ×30 | **NON** |
@@ -17,7 +20,7 @@ Acequinocyl, Deltamethrin, Dodine, Maleic hydrazide, Pinoxaden, Prothioconazole,
 | Prothioconazole: prothioconazole-desthio (sum of isomers) | Abricots | 0.01* (2024/1318) | 0,3 | ⬆️ hausse ×30 | **NON** |
 | Prothioconazole: prothioconazole-desthio (sum of isomers) | Prunes | 0.01* (2024/1318) | 0,1 | ⬆️ hausse ×10 | **NON** |
 
-_90 LMR réécrites à l'identique pour vos fruits (non listées)._
+_87 LMR réécrites à l'identique pour vos fruits (non listées)._
 
 ### 2/ Dates
 - Publication au JO : 16/10/2026
@@ -94,20 +97,20 @@ Benomyl, Carbendazim, Thiophanate-methyl
 | Benomyl | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
 | Benomyl | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
 | Benomyl | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
-| Carbendazim | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Pommes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Poires | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Abricots | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Prunes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Fraises | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Carbendazim | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Carbendazim | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Fraises | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
 | Thiophanate-methyl | Agrumes (citrus) | None (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
 | Thiophanate-methyl | Pommes | 0.5 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×50 | **NON** |
 | Thiophanate-methyl | Poires | 0.5 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×50 | **NON** |
@@ -173,6 +176,20 @@ Textes : [FR](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R13
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
+| 1,4-dimethylnaphthalene | Agrumes (citrus) | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Pommes | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Poires | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Abricots | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Pêches (et nectarines) | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Prunes | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Fraises | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Fruits de la passion | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Bananes | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Mangues | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Grenades | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Goyaves | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Litchis | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Ananas | 0.05 (Commission Regulation (EU) 2024/2640) | (+) | ? avant inconnu | oui |
 | Metribuzin | Agrumes (citrus) | 0.1* (Reg. (EU) 2017/623) | 0,01 ( *3 ) (LQ) | ⬇️ baisse ×10 | oui |
 | Metribuzin | Pommes | 0.1* (Reg. (EU) 2017/623) | 0,01 ( *3 ) (LQ) | ⬇️ baisse ×10 | oui |
 | Metribuzin | Poires | 0.1* (Reg. (EU) 2017/623) | 0,01 ( *3 ) (LQ) | ⬇️ baisse ×10 | oui |
@@ -217,7 +234,7 @@ Textes : [FR](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R13
 | metribuzin-DADK | Litchis | 0.1* (Reg. (EU) 2017/623) | 0,01 ( *3 ) (LQ) | ⬇️ baisse ×10 | oui |
 | metribuzin-DADK | Ananas | 0.1* (Reg. (EU) 2017/623) | 0,01 ( *3 ) (LQ) | ⬇️ baisse ×10 | oui |
 
-_55 LMR réécrites à l'identique pour vos fruits (non listées)._
+_41 LMR réécrites à l'identique pour vos fruits (non listées)._
 
 ### 2/ Dates
 - Publication au JO : 16/06/2026
@@ -248,22 +265,25 @@ Acetamiprid, Aclonifen, Deltamethrin, Oxathiapiprolin, Potassium phosphonates, P
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Deltamethrin | Agrumes (citrus) | — | 0,02 | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Pommes | — | 0,2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Poires | — | 0,09 | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Abricots | — | 0,15 | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Pêches (et nectarines) | — | 0,15 | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Prunes | — | 0,1 | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Fraises | — | 0,2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Mangues | — | 0,05 | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Deltamethrin | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Deltamethrin | Agrumes (citrus) | — | 0,02 | ? avant inconnu | **NON** |
+| Deltamethrin | Pommes | — | 0,2 | ? avant inconnu | **NON** |
+| Deltamethrin | Poires | — | 0,09 | ? avant inconnu | **NON** |
+| Deltamethrin | Abricots | — | 0,15 | ? avant inconnu | **NON** |
+| Deltamethrin | Pêches (et nectarines) | — | 0,15 | ? avant inconnu | **NON** |
+| Deltamethrin | Prunes | — | 0,1 | ? avant inconnu | **NON** |
+| Deltamethrin | Fraises | — | 0,2 | ? avant inconnu | **NON** |
+| Deltamethrin | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Deltamethrin | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Deltamethrin | Mangues | — | 0,05 | ? avant inconnu | **NON** |
+| Deltamethrin | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Deltamethrin | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Deltamethrin | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Deltamethrin | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Agrumes (citrus) | 100 (Regulation (EU) 2026/751) | 100 | = inchangée | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Pommes | 70 (Regulation (EU) 2026/751) | (+) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Poires | 70 (Regulation (EU) 2026/751) | (+) | ? avant inconnu | **NON** |
 
-_56 LMR réécrites à l'identique pour vos fruits (non listées)._
+_53 LMR réécrites à l'identique pour vos fruits (non listées)._
 
 ### 2/ Dates
 - Publication au JO : 22/04/2026
@@ -291,20 +311,20 @@ Copper compounds, Total copper
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Total copper | Agrumes (citrus) | — | 20 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Pommes | — | 6 | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Poires | — | 6 | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Abricots | — | 5 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Pêches (et nectarines) | — | 8 | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Prunes | — | 5 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Fraises | — | 15 | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Fruits de la passion | — | 20 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Bananes | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Mangues | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Grenades | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Goyaves | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Litchis | — | 20 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Total copper | Ananas | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
+| Total copper | Agrumes (citrus) | — | 20 (+) | ? avant inconnu | **NON** |
+| Total copper | Pommes | — | 6 | ? avant inconnu | **NON** |
+| Total copper | Poires | — | 6 | ? avant inconnu | **NON** |
+| Total copper | Abricots | — | 5 (+) | ? avant inconnu | **NON** |
+| Total copper | Pêches (et nectarines) | — | 8 | ? avant inconnu | **NON** |
+| Total copper | Prunes | — | 5 (+) | ? avant inconnu | **NON** |
+| Total copper | Fraises | — | 15 | ? avant inconnu | **NON** |
+| Total copper | Fruits de la passion | — | 20 (+) | ? avant inconnu | **NON** |
+| Total copper | Bananes | — | (+) | ? avant inconnu | **NON** |
+| Total copper | Mangues | — | (+) | ? avant inconnu | **NON** |
+| Total copper | Grenades | — | (+) | ? avant inconnu | **NON** |
+| Total copper | Goyaves | — | (+) | ? avant inconnu | **NON** |
+| Total copper | Litchis | — | 20 (+) | ? avant inconnu | **NON** |
+| Total copper | Ananas | — | (+) | ? avant inconnu | **NON** |
 
 ### 2/ Dates
 - Publication au JO : 16/04/2026
@@ -328,20 +348,20 @@ Flupyradifurone, Potassium phosphonate, Phosphonic acid and its salts expressed 
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Phosphonic acid and its salts expressed as phosphonic acid | Agrumes (citrus) | — | 100 | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Pommes | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Poires | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Abricots | — | 60 | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Pêches (et nectarines) | — | 60 | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Prunes | — | 8 | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Fraises | — | 70 | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Fruits de la passion | — | 20(+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Bananes | — | 1,5 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Mangues | — | 1,5 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Grenades | — | 70 | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Goyaves | — | 1,5 ( *1 ) (+) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Litchis | — | 1,5 ( *1 ) (+) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Phosphonic acid and its salts expressed as phosphonic acid | Ananas | — | 20(+) | 🆕 nouvelle LMR spécifique | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Agrumes (citrus) | — | 100 | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Pommes | — | (+) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Poires | — | (+) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Abricots | — | 60 | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Pêches (et nectarines) | — | 60 | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Prunes | — | 8 | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Fraises | — | 70 | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Fruits de la passion | — | 20(+) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Bananes | — | 1,5 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Mangues | — | 1,5 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Grenades | — | 70 | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Goyaves | — | 1,5 ( *1 ) (+) (LQ) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Litchis | — | 1,5 ( *1 ) (+) (LQ) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Ananas | — | 20(+) | ? avant inconnu | **NON** |
 
 _14 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -384,7 +404,7 @@ Aucune LMR ne change pour vos fruits.
 ### ⚠️ À vérifier manuellement
 - Aucun tableau d'annexe lu : les LMR par fruit doivent être vérifiées dans le texte.
 
-_Analyse automatique : à confirmer avec le texte officiel publié au JO._</description></item><item><title>LMR (UE) 2026/742 – Cyflufenamid, Fenazaquin, Nicotine – aucune LMR modifiée sur vos fruits</title><link>https://example.org/#32026R0742</link><guid isPermaLink="false">32026R0742</guid><pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate><description>**Règlement (UE) 2026/742 de la Commission du 30 mars 2026 modifiant les annexes II et III du règlement (CE) no 396/2005 du Parlement européen et du Conseil en ce qui concerne les limites maximales applicables aux résidus de cyflufénamid, de fénazaquine et de nicotine présents dans ou sur certains produits**
+_Analyse automatique : à confirmer avec le texte officiel publié au JO._</description></item><item><title>⚠️ LMR (UE) 2026/742 – Cyflufenamid, Fenazaquin, Nicotine – concerne : Pommes, Agrumes (citrus), Poires</title><link>https://example.org/#32026R0742</link><guid isPermaLink="false">32026R0742</guid><pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate><description>**Règlement (UE) 2026/742 de la Commission du 30 mars 2026 modifiant les annexes II et III du règlement (CE) no 396/2005 du Parlement européen et du Conseil en ce qui concerne les limites maximales applicables aux résidus de cyflufénamid, de fénazaquine et de nicotine présents dans ou sur certains produits**
 
 Textes : [FR](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R0742) · [EN](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0742) · [PDF](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R0742)
 
@@ -392,9 +412,13 @@ Textes : [FR](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R07
 Cyflufenamid, Fenazaquin, Nicotine
 
 ### 1/ Vos fruits
-Aucune LMR ne change pour vos fruits.
+| Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
+|---|---|---|---|---|---|
+| Fenazaquin | Agrumes (citrus) | 0.3 (Reg. (EU) 2024/1439) | 0,3 | = inchangée | **NON** |
+| Fenazaquin | Pommes | 0.15 (Reg. (EU) 2024/1439) | (+) | ? avant inconnu | **NON** |
+| Fenazaquin | Poires | 0.15 (Reg. (EU) 2024/1439) | (+) | ? avant inconnu | **NON** |
 
-_42 LMR réécrites à l'identique pour vos fruits (non listées)._
+_39 LMR réécrites à l'identique pour vos fruits (non listées)._
 
 ### 2/ Dates
 - Publication au JO : 31/03/2026
@@ -461,20 +485,20 @@ Acequinocyl, Chlormequat, Metalaxyl-M, Pyraclostrobin, Sulfoxaflor, Trifloxystro
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Acequinocyl | Agrumes (citrus) | — | 0,6 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Pommes | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Poires | — | (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Abricots | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Pêches (et nectarines) | — | 0,1 | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Prunes | — | 0,03 | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Fraises | — | 0,3 | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acequinocyl | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Acequinocyl | Agrumes (citrus) | — | 0,6 (+) | ? avant inconnu | **NON** |
+| Acequinocyl | Pommes | — | (+) | ? avant inconnu | **NON** |
+| Acequinocyl | Poires | — | (+) | ? avant inconnu | **NON** |
+| Acequinocyl | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acequinocyl | Pêches (et nectarines) | — | 0,1 | ? avant inconnu | **NON** |
+| Acequinocyl | Prunes | — | 0,03 | ? avant inconnu | **NON** |
+| Acequinocyl | Fraises | — | 0,3 | ? avant inconnu | **NON** |
+| Acequinocyl | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acequinocyl | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acequinocyl | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acequinocyl | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acequinocyl | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acequinocyl | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acequinocyl | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
 
 _70 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -519,20 +543,20 @@ Benfluralin, Benthiavalicarb, Penflufen, Benthiavalicarb-isopropyl (sum of benth
 | Benfluralin | Goyaves | 0.02* (Reg. (EU) No 1146/2014) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×2 | oui |
 | Benfluralin | Litchis | 0.02* (Reg. (EU) No 1146/2014) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×2 | oui |
 | Benfluralin | Ananas | 0.02* (Reg. (EU) No 1146/2014) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×2 | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Pommes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Poires | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Abricots | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Prunes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Fraises | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Fraises | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Benthiavalicarb-isopropyl (sum of benthiavalicarb-isopropyl (KIF 230 R-L) and its RS enantiomer (KIF 230-S-D)) | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
 
 _14 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -588,20 +612,20 @@ Acetamiprid
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Acetamiprid | Agrumes (citrus) | — | 0,9 | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Pommes | — | 0,07 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Poires | — | 0,07 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Abricots | — | 0,08 (+) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Pêches (et nectarines) | — | 0,08 | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Prunes | — | 0,04 | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Fraises | — | 0,5 | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Acetamiprid | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Acetamiprid | Agrumes (citrus) | — | 0,9 | ? avant inconnu | **NON** |
+| Acetamiprid | Pommes | — | 0,07 (+) | ? avant inconnu | **NON** |
+| Acetamiprid | Poires | — | 0,07 (+) | ? avant inconnu | **NON** |
+| Acetamiprid | Abricots | — | 0,08 (+) | ? avant inconnu | **NON** |
+| Acetamiprid | Pêches (et nectarines) | — | 0,08 | ? avant inconnu | **NON** |
+| Acetamiprid | Prunes | — | 0,04 | ? avant inconnu | **NON** |
+| Acetamiprid | Fraises | — | 0,5 | ? avant inconnu | **NON** |
+| Acetamiprid | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acetamiprid | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acetamiprid | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acetamiprid | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acetamiprid | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acetamiprid | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Acetamiprid | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
 
 ### 2/ Dates
 - Publication au JO : 31/07/2025
@@ -624,34 +648,34 @@ Amidosulfuron, Azoxystrobin, Hexythiazox, Isoxaben, Picloram, Propamocarb, Sodiu
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Propamocarb | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Pommes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Poires | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Abricots | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Prunes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Fraises | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Propamocarb | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Agrumes (citrus) | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Pommes | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Poires | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Abricots | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Pêches (et nectarines) | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Prunes | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Fraises | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Fruits de la passion | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Bananes | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Mangues | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Grenades | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Goyaves | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Litchis | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Picloram, free and conjugated, expressed as picloram | Ananas | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Propamocarb | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Fraises | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Propamocarb | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Agrumes (citrus) | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Pommes | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Poires | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Abricots | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Pêches (et nectarines) | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Prunes | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Fraises | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Fruits de la passion | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Bananes | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Mangues | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Grenades | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Goyaves | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Litchis | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Picloram, free and conjugated, expressed as picloram | Ananas | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
 
 _70 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -730,20 +754,20 @@ Cyantraniliprole, Cyflumetofen, Deltamethrin, Mefentrifluconazole, Mepiquat, Oxa
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Oxathiapiprolin | Agrumes (citrus) | — | 0,05 | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Pommes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Poires | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Abricots | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Prunes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Fraises | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Oxathiapiprolin | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Oxathiapiprolin | Agrumes (citrus) | — | 0,05 | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Fraises | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Oxathiapiprolin | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
 
 _70 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -775,22 +799,39 @@ Cycloxydim, Dichlorprop-P, Flupyradifurone, Methyl nonyl ketone, Plant oils/citr
 |---|---|---|---|---|---|
 | Cycloxydim | Pommes | 0.09* (Reg. (EU) 2023/173) | 0.4 | ⬆️ hausse ×4.4 | **NON** |
 | Cycloxydim | Poires | 0.09* (Reg. (EU) 2023/173) | 0.4 | ⬆️ hausse ×4.4 | **NON** |
-| Flupyradifurone | Agrumes (citrus) | — | 3 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Pommes | — | 0,6 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Poires | — | 0,6 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Abricots | — | 1 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Pêches (et nectarines) | — | 1,5 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Prunes | — | 0,4 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Fraises | — | 0,4 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Mangues | — | 0,7 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flupyradifurone | Ananas | — | 0,3 | 🆕 nouvelle LMR spécifique | **NON** |
+| Flupyradifurone | Agrumes (citrus) | — | 3 | ? avant inconnu | **NON** |
+| Flupyradifurone | Pommes | — | 0,6 | ? avant inconnu | **NON** |
+| Flupyradifurone | Poires | — | 0,6 | ? avant inconnu | **NON** |
+| Flupyradifurone | Abricots | — | 1 | ? avant inconnu | **NON** |
+| Flupyradifurone | Pêches (et nectarines) | — | 1,5 | ? avant inconnu | **NON** |
+| Flupyradifurone | Prunes | — | 0,4 | ? avant inconnu | **NON** |
+| Flupyradifurone | Fraises | — | 0,4 | ? avant inconnu | **NON** |
+| Flupyradifurone | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Flupyradifurone | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Flupyradifurone | Mangues | — | 0,7 | ? avant inconnu | **NON** |
+| Flupyradifurone | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Flupyradifurone | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Flupyradifurone | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Flupyradifurone | Ananas | — | 0,3 | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Agrumes (citrus) | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Pommes | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Poires | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Abricots | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Pêches (et nectarines) | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Prunes | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Fraises | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Fruits de la passion | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Bananes | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Mangues | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Grenades | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Goyaves | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Litchis | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Methyl nonyl ketone | Ananas | No MRL required (Reg. (EC) No 839/2008) | No MRL required | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Agrumes (citrus) | 100 (Regulation (EU) 2026/876) | 100 | = inchangée | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Pommes | 70 (Regulation (EU) 2026/876) | (+) | ? avant inconnu | **NON** |
+| Phosphonic acid and its salts expressed as phosphonic acid | Poires | 70 (Regulation (EU) 2026/876) | (+) | ? avant inconnu | **NON** |
 
-_68 LMR réécrites à l'identique pour vos fruits (non listées)._
+_51 LMR réécrites à l'identique pour vos fruits (non listées)._
 
 ### 2/ Dates
 - Publication au JO : 28/03/2025
@@ -915,50 +956,51 @@ Fluxapyroxad, Lambda-cyhalothrin, Metalaxyl, Nicotine, Metalaxyl and metalaxyl-M
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Metalaxyl | Agrumes (citrus) | — | 0.7 | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Pommes | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Poires | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Abricots | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Pêches (et nectarines) | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Prunes | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Fraises | — | 0.6 | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Fruits de la passion | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Bananes | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Mangues | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Grenades | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Goyaves | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Litchis | — | 0.01* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl | Ananas | — | 0.1 | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Agrumes (citrus) | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Pommes | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Poires | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Abricots | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Pêches (et nectarines) | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Prunes | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Fraises | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Fruits de la passion | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Bananes | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Mangues | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Grenades | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Goyaves | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Litchis | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Nicotine | Ananas | — | 0,01 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Agrumes (citrus) | — | 0,7 (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Pommes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Poires | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Abricots | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Prunes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Fraises | — | 0,6 | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Ananas | — | 0,1 | 🆕 nouvelle LMR spécifique | **NON** |
+| Lambda-cyhalothrin | Agrumes (citrus) | 0.2 (Reg. (EU) 2021/590) | 0,2 (+) | = inchangée | **NON** |
+| Metalaxyl | Agrumes (citrus) | — | 0.7 | ? avant inconnu | **NON** |
+| Metalaxyl | Pommes | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Poires | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Abricots | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Pêches (et nectarines) | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Prunes | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Fraises | — | 0.6 | ? avant inconnu | **NON** |
+| Metalaxyl | Fruits de la passion | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Bananes | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Mangues | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Grenades | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Goyaves | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Litchis | — | 0.01* (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl | Ananas | — | 0.1 | ? avant inconnu | **NON** |
+| Nicotine | Agrumes (citrus) | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Pommes | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Poires | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Abricots | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Pêches (et nectarines) | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Prunes | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Fraises | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Fruits de la passion | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Bananes | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Mangues | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Grenades | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Goyaves | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Litchis | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Nicotine | Ananas | — | 0,01 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Agrumes (citrus) | — | 0,7 (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Fraises | — | 0,6 | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Metalaxyl and metalaxyl-M (metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Ananas | — | 0,1 | ? avant inconnu | **NON** |
 
-_28 LMR réécrites à l'identique pour vos fruits (non listées)._
+_27 LMR réécrites à l'identique pour vos fruits (non listées)._
 
 ### 2/ Dates
 - Publication au JO : 22/01/2025
@@ -1033,7 +1075,7 @@ Oui, l'ancienne réglementation continue de s'appliquer aux produits mis sur le 
 ### 4/ Statut d'approbation dans l'UE
 - **Thiacloprid** : Non approuvée (expiration : 03/02/2020)
 
-_Analyse automatique : à confirmer avec le texte officiel publié au JO._</description></item><item><title>⚠️ LMR (UE) 2024/2640 – 1,4-dimethylnaphthalene, Difluoroacetic acid (DFA), Fluopyram, Flupyradifurone – concerne : Abricots, Agrumes (citrus), Mangues, Pêches (et nectarines), Ananas – baisse jusqu'à ×30</title><link>https://example.org/#32024R2640</link><guid isPermaLink="false">32024R2640</guid><pubDate>Thu, 10 Oct 2024 00:00:00 +0000</pubDate><description>**Règlement (UE) 2024/2640 de la Commission du 9 octobre 2024 modifiant et rectifiant l’annexe II du règlement (CE) no 396/2005 du Parlement européen et du Conseil en ce qui concerne les limites maximales applicables aux résidus des substances 1,4-diméthylnaphtalène, acide difluoroacétique, fluopyram et flupyradifurone présents dans ou sur certains produits**
+_Analyse automatique : à confirmer avec le texte officiel publié au JO._</description></item><item><title>⚠️ LMR (UE) 2024/2640 – 1,4-dimethylnaphthalene, Difluoroacetic acid (DFA), Fluopyram, Flupyradifurone – concerne : Pommes, Abricots, Bananes, Agrumes (citrus), Goyaves – baisse jusqu'à ×30</title><link>https://example.org/#32024R2640</link><guid isPermaLink="false">32024R2640</guid><pubDate>Thu, 10 Oct 2024 00:00:00 +0000</pubDate><description>**Règlement (UE) 2024/2640 de la Commission du 9 octobre 2024 modifiant et rectifiant l’annexe II du règlement (CE) no 396/2005 du Parlement européen et du Conseil en ce qui concerne les limites maximales applicables aux résidus des substances 1,4-diméthylnaphtalène, acide difluoroacétique, fluopyram et flupyradifurone présents dans ou sur certains produits**
 
 Textes : [FR](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R2640) · [EN](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2640) · [PDF](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R2640)
 
@@ -1043,6 +1085,20 @@ Textes : [FR](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R26
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
+| 1,4-dimethylnaphthalene | Agrumes (citrus) | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Pommes | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Poires | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Abricots | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Pêches (et nectarines) | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Prunes | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Fraises | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Fruits de la passion | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Bananes | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Mangues | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Grenades | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Goyaves | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Litchis | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
+| 1,4-dimethylnaphthalene | Ananas | 0.05 (Reg. (EU) 2022/1346) | (+) | ? avant inconnu | oui |
 | Difluoroacetic acid (DFA) | Agrumes (citrus) | 0.05 (Reg. (EU) 2021/1842) | 0,05 | = inchangée | oui |
 | Difluoroacetic acid (DFA) | Abricots | 0.02* (Reg. (EU) 2021/1842) | 0,3 | ⬆️ hausse ×15 | oui |
 | Difluoroacetic acid (DFA) | Pêches (et nectarines) | 0.02* (Reg. (EU) 2021/1842) | 0,3 | ⬆️ hausse ×15 | oui |
@@ -1050,7 +1106,7 @@ Textes : [FR](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R26
 | Difluoroacetic acid (DFA) | Mangues | 0.02* (Reg. (EU) 2021/1842) | 0,2 | ⬆️ hausse ×10 | oui |
 | Flupyradifurone | Ananas | 0.3 (Regulation (EU) 2026/751) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×30 | oui |
 
-_50 LMR réécrites à l'identique pour vos fruits (non listées)._
+_36 LMR réécrites à l'identique pour vos fruits (non listées)._
 
 ### 2/ Dates
 - Publication au JO : 10/10/2024
@@ -1079,22 +1135,25 @@ Fosetyl, Potassium phosphonates, Disodium phosphonate, Phosphonic acid and its s
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Fosetyl | Agrumes (citrus) | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Pommes | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Poires | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Abricots | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Pêches (et nectarines) | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Prunes | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Fraises | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Fruits de la passion | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Bananes | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Mangues | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Grenades | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Goyaves | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Litchis | — | (+) | 🆕 nouvelle LMR spécifique | oui |
-| Fosetyl | Ananas | — | (+) | 🆕 nouvelle LMR spécifique | oui |
+| Fosetyl | Agrumes (citrus) | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Pommes | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Poires | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Abricots | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Pêches (et nectarines) | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Prunes | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Fraises | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Fruits de la passion | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Bananes | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Mangues | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Grenades | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Goyaves | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Litchis | — | (+) | ? avant inconnu | oui |
+| Fosetyl | Ananas | — | (+) | ? avant inconnu | oui |
+| Phosphonic acid and its salts expressed as phosphonic acid | Agrumes (citrus) | 100 (Regulation (EU) 2026/876) | 100 | = inchangée | oui |
+| Phosphonic acid and its salts expressed as phosphonic acid | Pommes | 70 (Regulation (EU) 2026/876) | (+) | ? avant inconnu | oui |
+| Phosphonic acid and its salts expressed as phosphonic acid | Poires | 70 (Regulation (EU) 2026/876) | (+) | ? avant inconnu | oui |
 
-_14 LMR réécrites à l'identique pour vos fruits (non listées)._
+_11 LMR réécrites à l'identique pour vos fruits (non listées)._
 
 ### 2/ Dates
 - Publication au JO : 09/10/2024
@@ -1122,34 +1181,34 @@ Azoxystrobin, Famoxadone, Flutriafol, Mandipropamid, Mefentrifluconazole
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Azoxystrobin | Agrumes (citrus) | — | 15 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Pommes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Poires | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Abricots | — | 2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Pêches (et nectarines) | — | 2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Prunes | — | 2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Fraises | — | 10 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Fruits de la passion | — | 4 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Bananes | — | 2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Mangues | — | 4 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Goyaves | — | 0,2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Azoxystrobin | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Agrumes (citrus) | — | 0,5 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Pommes | — | 0,4 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Poires | — | 0,4 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Abricots | — | 2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Pêches (et nectarines) | — | 2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Prunes | — | 1,5 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Fraises | — | 2 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Bananes | — | 1,5 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Mangues | — | 0,6 | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mefentrifluconazole | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Azoxystrobin | Agrumes (citrus) | — | 15 | ? avant inconnu | **NON** |
+| Azoxystrobin | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Azoxystrobin | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Azoxystrobin | Abricots | — | 2 | ? avant inconnu | **NON** |
+| Azoxystrobin | Pêches (et nectarines) | — | 2 | ? avant inconnu | **NON** |
+| Azoxystrobin | Prunes | — | 2 | ? avant inconnu | **NON** |
+| Azoxystrobin | Fraises | — | 10 | ? avant inconnu | **NON** |
+| Azoxystrobin | Fruits de la passion | — | 4 | ? avant inconnu | **NON** |
+| Azoxystrobin | Bananes | — | 2 | ? avant inconnu | **NON** |
+| Azoxystrobin | Mangues | — | 4 | ? avant inconnu | **NON** |
+| Azoxystrobin | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Azoxystrobin | Goyaves | — | 0,2 | ? avant inconnu | **NON** |
+| Azoxystrobin | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Azoxystrobin | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Agrumes (citrus) | — | 0,5 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Pommes | — | 0,4 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Poires | — | 0,4 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Abricots | — | 2 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Pêches (et nectarines) | — | 2 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Prunes | — | 1,5 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Fraises | — | 2 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Bananes | — | 1,5 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Mangues | — | 0,6 | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Mefentrifluconazole | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
 
 _42 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -1239,34 +1298,34 @@ Fenazaquin, Mepiquat, Propamocarb
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Fenazaquin | Agrumes (citrus) | — | 0,3 | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Pommes | — | ( (+) ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Poires | — | ( (+) ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Abricots | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Prunes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Fraises | — | 0,4 ( (+) ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Fenazaquin | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Agrumes (citrus) | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Pommes | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Poires | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Abricots | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Pêches (et nectarines) | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Prunes | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Fraises | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Fruits de la passion | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Bananes | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Mangues | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Grenades | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Goyaves | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Litchis | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Mepiquat | Ananas | — | 0,02 ( *2 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Fenazaquin | Agrumes (citrus) | — | 0,3 | ? avant inconnu | **NON** |
+| Fenazaquin | Pommes | — | ( (+) ) | ? avant inconnu | **NON** |
+| Fenazaquin | Poires | — | ( (+) ) | ? avant inconnu | **NON** |
+| Fenazaquin | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Fraises | — | 0,4 ( (+) ) | ? avant inconnu | **NON** |
+| Fenazaquin | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Fenazaquin | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Agrumes (citrus) | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Pommes | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Poires | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Abricots | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Pêches (et nectarines) | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Prunes | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Fraises | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Fruits de la passion | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Bananes | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Mangues | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Grenades | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Goyaves | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Litchis | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
+| Mepiquat | Ananas | — | 0,02 ( *2 ) (LQ) | ? avant inconnu | **NON** |
 
 _14 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -1293,20 +1352,20 @@ Deltamethrin, Metalaxyl, Thiabendazole, Trifloxystrobin, Metalaxyl and metalaxyl
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Trifloxystrobin | Agrumes (citrus) | — | 0,5 | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Pommes | — | 0,7 | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Poires | — | 0,7 | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Abricots | — | 3 | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Pêches (et nectarines) | — | 3 | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Prunes | — | 3 | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Fraises | — | 1 | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Bananes | — | 0,05 | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
-| Trifloxystrobin | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | oui |
+| Trifloxystrobin | Agrumes (citrus) | — | 0,5 | ? avant inconnu | oui |
+| Trifloxystrobin | Pommes | — | 0,7 | ? avant inconnu | oui |
+| Trifloxystrobin | Poires | — | 0,7 | ? avant inconnu | oui |
+| Trifloxystrobin | Abricots | — | 3 | ? avant inconnu | oui |
+| Trifloxystrobin | Pêches (et nectarines) | — | 3 | ? avant inconnu | oui |
+| Trifloxystrobin | Prunes | — | 3 | ? avant inconnu | oui |
+| Trifloxystrobin | Fraises | — | 1 | ? avant inconnu | oui |
+| Trifloxystrobin | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Trifloxystrobin | Bananes | — | 0,05 | ? avant inconnu | oui |
+| Trifloxystrobin | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Trifloxystrobin | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Trifloxystrobin | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Trifloxystrobin | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Trifloxystrobin | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
 | Metalaxyl and metalaxyl-M(metalaxyl including other mixtures of constituent isomers including metalaxyl-M (sum of isomers)) | Ananas | 0.1 (Commission Regulation (EU) 2026/140) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
 
 _41 LMR réécrites à l'identique pour vos fruits (non listées)._
@@ -1398,20 +1457,20 @@ Prothioconazole: prothioconazole-desthio (sum of isomers)
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Pommes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Poires | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Abricots | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Prunes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Fraises | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Bananes | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Mangues | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Grenades | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Goyaves | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Litchis | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Prothioconazole: prothioconazole-desthio (sum of isomers) | Ananas | — | 0,01 ( *1 ) (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Fraises | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Prothioconazole: prothioconazole-desthio (sum of isomers) | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
 
 ### 2/ Dates
 - Publication au JO : 16/05/2024
@@ -1489,20 +1548,20 @@ Azoxystrobin, Flonicamid, Isofetamid, Mefentrifluconazole, Metazachlor, Pyrimeth
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Flonicamid | Agrumes (citrus) | — | 0.15 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Pommes | — | 0.3 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Poires | — | 0.3 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Abricots | — | 0.3 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Pêches (et nectarines) | — | 0.4 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Prunes | — | 0.3 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Fraises | — | 0.7 | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Fruits de la passion | — | 0.03* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Bananes | — | 0.03* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Mangues | — | 0.03* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Grenades | — | 0.03* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Goyaves | — | 0.03* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Litchis | — | 0.03* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
-| Flonicamid | Ananas | — | 0.03* (LQ) | 🆕 nouvelle LMR spécifique | **NON** |
+| Flonicamid | Agrumes (citrus) | — | 0.15 | ? avant inconnu | **NON** |
+| Flonicamid | Pommes | — | 0.3 | ? avant inconnu | **NON** |
+| Flonicamid | Poires | — | 0.3 | ? avant inconnu | **NON** |
+| Flonicamid | Abricots | — | 0.3 | ? avant inconnu | **NON** |
+| Flonicamid | Pêches (et nectarines) | — | 0.4 | ? avant inconnu | **NON** |
+| Flonicamid | Prunes | — | 0.3 | ? avant inconnu | **NON** |
+| Flonicamid | Fraises | — | 0.7 | ? avant inconnu | **NON** |
+| Flonicamid | Fruits de la passion | — | 0.03* (LQ) | ? avant inconnu | **NON** |
+| Flonicamid | Bananes | — | 0.03* (LQ) | ? avant inconnu | **NON** |
+| Flonicamid | Mangues | — | 0.03* (LQ) | ? avant inconnu | **NON** |
+| Flonicamid | Grenades | — | 0.03* (LQ) | ? avant inconnu | **NON** |
+| Flonicamid | Goyaves | — | 0.03* (LQ) | ? avant inconnu | **NON** |
+| Flonicamid | Litchis | — | 0.03* (LQ) | ? avant inconnu | **NON** |
+| Flonicamid | Ananas | — | 0.03* (LQ) | ? avant inconnu | **NON** |
 
 _42 LMR réécrites à l'identique pour vos fruits (non listées)._
 
