@@ -84,12 +84,11 @@ Le flux `https://votre-projet.vercel.app/feed.xml` peut aussi être ajouté dans
 
 - **Nouvelle LMR** : valeur en mg/kg lue dans l'annexe du règlement. `(*)` = limite de quantification (case orange) ;
   `(+)` = note de bas de page dans l'annexe (à lire dans le texte).
-- **Avant (connue)** : dernière valeur vue par l'outil dans un amendement précédent. Pour la valeur actuellement en
-  vigueur, le lien « LMR actuelles » ouvre la base UE.
+- **Avant → nouvelle** : la valeur « avant » est la LMR en vigueur juste avant l'amendement, retrouvée dans l'export
+  officiel de la base de données pesticides de l'UE (historique complet). Le badge indique l'ampleur : ↓ ×40 = divisée par 40.
+  Seules les LMR qui changent sont signalées ; cochez « Afficher aussi les LMR inchangées » pour voir le reste.
 - **Transition** : « non » (cadre rouge) = ce couple pesticide/fruit est exclu de la période transitoire : la
   nouvelle LMR vaut aussi pour la marchandise déjà importée.
-- Un remplacement de colonne dans l'annexe fait apparaître **toutes** les valeurs du pesticide, y compris celles
-  qui ne changent pas : regardez « Avant », les considérants et la base UE pour confirmer un vrai changement.
 
 ## Limites connues
 

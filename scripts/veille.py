@@ -26,6 +26,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).parent))
 from parse_act import base_name, fruit_matrix, parse_act, transitional_applies  # noqa: E402
 import notify  # noqa: E402
+from mrl_db import MrlDB, change  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "public" / "data.json"
@@ -214,7 +215,7 @@ def is_loq(v: str) -> bool:
     return "(*)" in (v or "")
 
 
-def build_record(meta: dict, html: str, history: dict) -> dict:
+def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = None) -> dict:
     fruits = CFG["fruits"]
     parsed = parse_act(html, fruits, meta.get("title_en", ""))
     matrix = fruit_matrix(parsed, fruits)
@@ -224,7 +225,7 @@ def build_record(meta: dict, html: str, history: dict) -> dict:
             parsed["dates"]["key_date"] = meta["eif_meta"]
 
     pesticides = []
-    impacted_fruits = set()
+    impacted_fruits, listed_fruits = set(), set()
     for p in parsed["pesticides"]:
         st = eu_status(p)
         hints = parsed["approval_hints"].get(p, [])
@@ -233,25 +234,56 @@ def build_record(meta: dict, html: str, history: dict) -> dict:
         elif st.get("status") == "inconnu" and "approved" in hints:
             st.update({"status": "approved", "label": "Approuvée (d'après les considérants)"})
         cells = {}
+        ref = celex_to_ref(meta["celex"])
         for f in fruits:
             rows = matrix.get(p, {}).get(f["id"], [])
             mentioned = f["id"] in parsed["recital_fruit_mentions"] and any(
                 base_name(p) in s.lower() for s in parsed["recital_fruit_mentions"][f["id"]])
-            if not rows and not mentioned:
+            # --- comparaison avec la base officielle des LMR (valeur AVANT l'amendement)
+            comps = []
+            if mrl_db is not None:
+                codes = [r["code"] for r in rows] or f["codes"]
+                for code in dict.fromkeys(codes):
+                    c = mrl_db.compare(p, ref, code, parsed["dates"].get("key_date"))
+                    if not c:
+                        continue
+                    act_row = next((r for r in rows if r["code"] == code), None)
+                    new_v = act_row["value"] if act_row else (c["after_db"] or {}).get("value")
+                    if new_v is None:
+                        continue
+                    before_v = (c["before"] or {}).get("value")
+                    ch = change(before_v, new_v) if c["before"] else {"direction": "nouvelle"}
+                    comps.append({"code": code, "product": act_row["product"] if act_row else code,
+                                  "new": new_v, "before": c["before"], "change": ch, "in_db": c["in_db"]})
+            if not rows and not mentioned and not comps:
                 continue
+            if mrl_db is not None and not comps and not rows:
+                continue  # simple mention dans les considérants, sans LMR pour ce fruit
             prev = history.get(f"{base_name(p)}|{f['id']}")
-            if prev and prev.get("ref") == celex_to_ref(meta["celex"]):
+            if prev and prev.get("ref") == ref:
                 prev = None  # retraitement du même acte : pas de comparaison avec lui-même
-            new_val = rows[0]["value"] if rows else None
+            main = comps[0] if comps else None
+            new_val = rows[0]["value"] if rows else (main["new"] if main else None)
+            if comps:
+                dirs = [c["change"]["direction"] for c in comps]
+                changed = any(d in ("baisse", "hausse", "nouvelle") for d in dirs)
+            else:
+                changed = mrl_db is None or bool(rows)  # pas de comparaison possible : prudence
             cells[f["id"]] = {
                 "rows": rows,
                 "new_value": new_val,
-                "is_loq": any(is_loq(r["value"]) for r in rows),
+                "before": main["before"] if main else None,
+                "change": main["change"] if main else {"direction": "inconnu"},
+                "comparisons": comps,
+                "changed": changed,
+                "is_loq": any(is_loq(r["value"]) for r in rows) or bool(main and "*" in (main["new"] or "")),
                 "mentioned_in_recitals": mentioned,
                 "previous_known": prev,
                 "transition_ok": transitional_applies(parsed["transitional"], p, f),
             }
-            impacted_fruits.add(f["id"])
+            if changed:
+                impacted_fruits.add(f["id"])
+            listed_fruits.add(f["id"])
         pesticides.append({"name": p, "eu_status": st,
                            "recital_hints": parsed["approval_hints"].get(p, []), "fruits": cells})
 
@@ -267,6 +299,8 @@ def build_record(meta: dict, html: str, history: dict) -> dict:
         "transitional": parsed["transitional"],
         "pesticides": pesticides,
         "impacted_fruits": sorted(impacted_fruits),
+        "listed_fruits": sorted(listed_fruits),
+        "mrl_comparison": mrl_db is not None,
         "recital_fruit_mentions": parsed["recital_fruit_mentions"],
         "annex_instructions": parsed["annex_instructions"],
         "links": {
@@ -353,11 +387,18 @@ def main() -> int:
 
     new_records = []
     history = data.get("history", {})
+    mrl_db = None
+    if todo:
+        try:
+            mrl_db = MrlDB.download({c for f in CFG["fruits"] for c in f["codes"]}, S)
+        except Exception as e:  # noqa: BLE001
+            status["errors"].append(f"Base LMR UE indisponible (pas de comparaison avant/après) : {e}")
+            log(e)
     for celex in todo:  # ordre chronologique -> l'historique des LMR se construit correctement
         log(f"Traitement {celex}")
         try:
             html = Path(args.html).read_text(encoding="utf-8") if args.html else fetch_html(celex)
-            rec = build_record(metas[celex], html, history)
+            rec = build_record(metas[celex], html, history, mrl_db)
             update_history(history, rec)
             is_new = celex not in known
             known[celex] = rec

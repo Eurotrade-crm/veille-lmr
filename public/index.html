@@ -61,6 +61,10 @@ table.m th{white-space:nowrap}
 table.m th{background:var(--bg);font-weight:600}
 td.loq{background:var(--warn-soft)}
 td.notr{box-shadow:inset 0 0 0 2px var(--danger)}
+.ev{display:inline-block;font-size:11.5px;font-weight:600;padding:0 6px;border-radius:999px;margin-left:4px}
+.ev.down{background:var(--danger-soft);color:var(--danger)} .ev.up{background:var(--info-soft);color:var(--info)}
+.ev.new{background:var(--warn-soft);color:var(--warn)} .ev.same{background:var(--bg);color:var(--muted)}
+td.same{color:var(--muted)}
 .small{font-size:12.5px;color:var(--muted)}
 blockquote{margin:6px 0;padding:8px 12px;background:var(--bg);border-left:3px solid var(--line);font-size:13px;color:#3b4541}
 .ans{font-weight:600}
@@ -89,6 +93,7 @@ details{margin-top:6px} summary{cursor:pointer;color:var(--info);font-size:13px}
       <input type="search" id="q" placeholder="Rechercher un pesticide, un n° de règlement…">
       <label><input type="checkbox" id="onlyHit" checked> Uniquement ceux qui touchent nos fruits</label>
       <label><input type="checkbox" id="onlyFuture"> Uniquement application à venir</label>
+      <label><input type="checkbox" id="showSame"> Afficher aussi les LMR inchangées</label>
     </div>
   </div>
   <section class="upcoming" id="upcoming"></section>
@@ -108,6 +113,16 @@ const STATUS = s => {
   return ["", s.label || "Inconnu"];
 };
 let DATA, FRUITS, sel = new Set(), tab = "acts";
+const num = v => { const m = String(v ?? "").match(/\d+(?:[.,]\d+)?/); return m ? m[0].replace(".", ",") : ""; };
+const EV = ch => {
+  const d = (ch||{}).direction, f = (ch||{}).factor;
+  if (d === "baisse") return `<span class="ev down">↓ ${f ? "×" + String(f).replace(".", ",") : "baisse"}</span>`;
+  if (d === "hausse") return `<span class="ev up">↑ ${f ? "×" + String(f).replace(".", ",") : "hausse"}</span>`;
+  if (d === "nouvelle") return `<span class="ev new">nouvelle</span>`;
+  if (d === "inchangée") return `<span class="ev same">=</span>`;
+  return `<span class="ev same">avant ?</span>`;
+};
+const showCell = c => c && (c.changed !== false || $("#showSame").checked);
 
 async function load(){
   DATA = window.__DATA__ || await fetch("data.json", {cache:"no-store"}).then(r => r.ok ? r.json() : {acts:[]}).catch(() => ({acts:[]}));
@@ -127,7 +142,7 @@ async function load(){
     document.querySelector(".chip[data-all]").classList.toggle("on", sel.size === FRUITS.length);
     render();
   };
-  ["q","onlyHit","onlyFuture"].forEach(id => $("#"+id).addEventListener("input", render));
+  ["q","onlyHit","onlyFuture","showSame"].forEach(id => $("#"+id).addEventListener("input", render));
   document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
     tab = b.dataset.tab; document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x===b)); render();
   });
@@ -202,22 +217,25 @@ function q0(a){
 }
 
 function q1(a, hits){
-  if (!hits.length) return Q("1", "Nos fruits sont-ils concernés ?", `<p class="ans yes">Non : aucun des fruits sélectionnés n’apparaît dans les tableaux d’annexe ni dans les considérants.</p>`);
-  const pests = a.pesticides.filter(p => hits.some(f => p.fruits[f]));
-  let h = `<p class="ans no">Oui : ${esc(hits.map(label).join(", "))}</p><table class="m"><tr><th>Pesticide</th>${hits.map(f => `<th>${esc(label(f))}</th>`).join("")}</tr>`;
+  const fr = $("#showSame").checked ? (a.listed_fruits || hits).filter(f => sel.has(f)) : hits;
+  if (!fr.length) return Q("1", "Nos fruits sont-ils concernés ?", `<p class="ans yes">Non : aucune LMR ne change pour les fruits sélectionnés.</p>${(a.listed_fruits||[]).filter(f=>sel.has(f)).length ? `<p class="small">Des LMR de nos fruits sont réécrites à l’identique (cocher « Afficher aussi les LMR inchangées »).</p>` : ""}`);
+  const pests = a.pesticides.filter(p => fr.some(f => showCell(p.fruits[f])));
+  let h = hits.length ? `<p class="ans no">Oui : ${esc(hits.map(label).join(", "))}</p>` : `<p class="ans yes">Aucune LMR modifiée (affichage des valeurs inchangées)</p>`;
+  h += `<table class="m"><tr><th>Pesticide</th>${fr.map(f => `<th>${esc(label(f))}</th>`).join("")}</tr>`;
   for (const p of pests){
-    h += `<tr><th>${esc(p.name)}</th>` + hits.map(f => {
-      const c = p.fruits[f]; if (!c) return `<td class="small">—</td>`;
-      const prev = c.previous_known ? `Avant : ${c.previous_known.value} (${c.previous_known.ref})` : "";
-      const rows = (c.rows||[]).map(r => `${esc(r.code)} ${esc(r.product)} : ${esc(r.value)} [${esc(r.annex)}]`).join("\n");
-      const tip = [rows, prev, c.mentioned_in_recitals ? "Cité dans les considérants" : "", c.transition_ok ? "" : "Pas de période transitoire pour ce couple"].filter(Boolean).join("\n");
-      return `<td class="${c.is_loq?"loq":""} ${c.transition_ok?"":"notr"}" title="${esc(tip)}">${esc(c.new_value || "cité*")}${prev ? `<div class="small">${esc(prev)}</div>` : ""}</td>`;
+    h += `<tr><th>${esc(p.name)}</th>` + fr.map(f => {
+      const c = p.fruits[f]; if (!showCell(c)) return `<td class="small">—</td>`;
+      const b = c.before;
+      const comps = (c.comparisons||[]).map(x => `${x.code} : ${x.before ? x.before.value : "?"} → ${x.new} (${x.change.direction}${x.change.factor ? " ×" + x.change.factor : ""})`).join("\n");
+      const tip = [comps, b ? `Avant : ${b.value} mg/kg, fixée par ${b.reg}, applicable depuis le ${fd(b.from)}` : "Valeur antérieure non trouvée dans la base UE", c.mentioned_in_recitals ? "Cité dans les considérants" : "", c.transition_ok ? "" : "Pas de période transitoire pour ce couple"].filter(Boolean).join("\n");
+      const cls = [c.is_loq ? "loq" : "", c.transition_ok ? "" : "notr", c.changed === false ? "same" : ""].join(" ");
+      return `<td class="${cls}" title="${esc(tip)}">${b ? `<span class="small">${esc(num(b.value))} → </span>` : ""}<b>${esc(c.new_value || "cité*")}</b> ${EV(c.change)}${b ? `<div class="small">avant : ${esc(b.reg)}</div>` : ""}</td>`;
     }).join("") + `</tr>`;
   }
-  h += `</table><div class="legend"><span style="background:var(--warn-soft)"></span>au seuil de quantification (*) · <span style="box-shadow:inset 0 0 0 2px var(--danger)"></span>exclu de la période transitoire · valeurs en mg/kg · (+) voir note de bas de page de l’annexe · « cité* » : mentionné dans les considérants sans valeur lue dans les tableaux</div>`;
+  h += `</table><div class="legend">Valeurs en mg/kg : <b>avant → nouvelle</b> · <span class="ev down">↓ ×40</span> = divisée par 40 · <span style="background:var(--warn-soft)"></span>au seuil de quantification (*) · <span style="box-shadow:inset 0 0 0 2px var(--danger)"></span>exclu de la période transitoire · (+) voir note de l’annexe · survolez une case pour le détail. Valeur « avant » : base de données pesticides de l’UE.</div>`;
   const ment = Object.entries(a.recital_fruit_mentions||{}).filter(([f]) => sel.has(f));
   if (ment.length) h += `<details><summary>Ce que disent les considérants sur nos fruits</summary>${ment.map(([f, s]) => `<p><b>${esc(label(f))}</b></p>${s.map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}`).join("")}</details>`;
-  return Q("1", "Nos fruits sont-ils concernés ?", h);
+  return Q("1", "Nos fruits sont-ils concernés ? (LMR avant → après)", h);
 }
 
 function q2(a){
@@ -261,13 +279,13 @@ function renderFruit(acts){
   return fruits.map(f => {
     const lines = [];
     for (const a of acts) for (const p of a.pesticides||[]) {
-      const c = p.fruits?.[f.id]; if (!c) continue;
+      const c = p.fruits?.[f.id]; if (!showCell(c)) continue;
       lines.push({a, p, c});
     }
     lines.sort((x,y) => (y.a.dates?.key_date||"").localeCompare(x.a.dates?.key_date||""));
-    return `<div class="card open"><div class="card-h"><div><div class="ref">${esc(f.label)}</div><div class="t">Codes ${esc(f.codes.join(", "))} · ${lines.length} changement(s)</div></div></div><div class="card-b">${lines.length ? `<table class="m"><tr><th>Application</th><th>Pesticide</th><th>Nouvelle LMR</th><th>Avant (connue)</th><th>Transition</th><th>Statut UE</th><th>Règlement</th></tr>${lines.map(({a,p,c}) => {
+    return `<div class="card open"><div class="card-h"><div><div class="ref">${esc(f.label)}</div><div class="t">Codes ${esc(f.codes.join(", "))} · ${lines.length} ligne(s)</div></div></div><div class="card-b">${lines.length ? `<table class="m"><tr><th>Application</th><th>Pesticide</th><th>Avant</th><th>Nouvelle LMR</th><th>Évolution</th><th>Transition</th><th>Statut UE</th><th>Règlement</th></tr>${lines.map(({a,p,c}) => {
       const k = daysTo(a.dates?.key_date), [cls, lab] = STATUS(p.eu_status||{});
-      return `<tr><td>${fd(a.dates?.key_date)}${k>=0?` <span class="b warn">J-${k}</span>`:""}</td><td>${esc(p.name)}</td><td class="${c.is_loq?"loq":""}">${esc(c.new_value || "cité*")}</td><td class="small">${c.previous_known ? esc(c.previous_known.value + " (" + c.previous_known.ref + ")") : "—"}</td><td>${c.transition_ok ? `stocks avant ${fd(a.transitional?.cutoff_date)}` : '<b style="color:var(--danger)">non</b>'}</td><td><span class="b ${cls}">${esc(lab)}</span></td><td><a href="#${a.celex}" onclick="document.querySelector('.tabs button').click();setTimeout(()=>openCard('${a.celex}'),0)">${esc(a.ref)}</a></td></tr>`;
+      return `<tr><td>${fd(a.dates?.key_date)}${k>=0?` <span class="b warn">J-${k}</span>`:""}</td><td>${esc(p.name)}</td><td class="small">${c.before ? esc(c.before.value) + "<br>" + esc(c.before.reg) : "—"}</td><td class="${c.is_loq?"loq":""}"><b>${esc(c.new_value || "cité*")}</b></td><td>${EV(c.change)}</td><td>${c.transition_ok ? `stocks avant ${fd(a.transitional?.cutoff_date)}` : '<b style="color:var(--danger)">non</b>'}</td><td><span class="b ${cls}">${esc(lab)}</span></td><td><a href="#${a.celex}" onclick="document.querySelector('.tabs button').click();setTimeout(()=>openCard('${a.celex}'),0)">${esc(a.ref)}</a></td></tr>`;
     }).join("")}</table>` : `<p class="small">Aucun changement dans les amendements filtrés.</p>`}</div></div>`;
   }).join("");
 }

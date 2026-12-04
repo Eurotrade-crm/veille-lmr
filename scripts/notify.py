@@ -31,6 +31,20 @@ def site_url() -> str:
     return os.environ.get("SITE_URL", "").rstrip("/")
 
 
+def evolution(ch: dict | None) -> str:
+    ch = ch or {}
+    d = ch.get("direction")
+    if d == "baisse":
+        return f"⬇️ baisse ×{ch.get('factor'):g}" if ch.get("factor") else "⬇️ baisse"
+    if d == "hausse":
+        return f"⬆️ hausse ×{ch.get('factor'):g}" if ch.get("factor") else "⬆️ hausse"
+    if d == "nouvelle":
+        return "🆕 nouvelle LMR spécifique"
+    if d == "inchangée":
+        return "= inchangée"
+    return "? avant inconnu"
+
+
 def summary_markdown(r: dict, cfg: dict) -> str:
     labels = {f["id"]: f["label_fr"] for f in cfg["fruits"]}
     fruits_by_id = {f["id"]: f for f in cfg["fruits"]}
@@ -42,20 +56,23 @@ def summary_markdown(r: dict, cfg: dict) -> str:
     L.append("\n### 0/ Pesticides concernés")
     L.append(", ".join(p["name"] for p in r["pesticides"]) or "_non détectés : vérifier le texte_")
     L.append("\n### 1/ Vos fruits")
-    if r["impacted_fruits"]:
-        L.append("| Pesticide | Fruit | Nouvelle LMR (mg/kg) | Dernière valeur connue | Transition |")
-        L.append("|---|---|---|---|---|")
-        for p in r["pesticides"]:
-            for fid, c in p["fruits"].items():
-                prev = c.get("previous_known")
-                prev_s = f"{prev['value']} ({prev['ref']})" if prev else "—"
-                val = c["new_value"] or "_cité dans les considérants_"
-                if c["is_loq"]:
-                    val += " ⚠️ LQ"
-                tr = "oui" if c["transition_ok"] else "**NON**"
-                L.append(f"| {p['name']} | {labels[fid]} | {val} | {prev_s} | {tr} |")
+    changed = [(p, fid, c) for p in r["pesticides"] for fid, c in p["fruits"].items() if c.get("changed", True)]
+    same = [(p, fid) for p in r["pesticides"] for fid, c in p["fruits"].items() if not c.get("changed", True)]
+    if changed:
+        L.append("| Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |")
+        L.append("|---|---|---|---|---|---|")
+        for p, fid, c in changed:
+            b = c.get("before")
+            before = f"{b['value']} ({b['reg']})" if b else "—"
+            val = c["new_value"] or "_cité dans les considérants_"
+            if c["is_loq"]:
+                val += " (LQ)"
+            L.append(f"| {p['name']} | {labels[fid]} | {before} | {val} | {evolution(c.get('change'))} | "
+                     f"{'oui' if c['transition_ok'] else '**NON**'} |")
     else:
-        L.append("Aucun de vos fruits n'apparaît dans les tableaux d'annexe ni dans les considérants.")
+        L.append("Aucune LMR ne change pour vos fruits.")
+    if same:
+        L.append(f"\n_{len(same)} LMR réécrites à l'identique pour vos fruits (non listées)._")
     L.append("\n### 2/ Dates")
     L.append(f"- Publication au JO : {_fr_date(d.get('publication'))}")
     L.append(f"- Entrée en vigueur : {_fr_date(d.get('entry_into_force'))}")
@@ -93,8 +110,12 @@ def _title(r: dict, cfg: dict) -> str:
     pests = ", ".join(p["name"] for p in r["pesticides"][:4]) + ("…" if len(r["pesticides"]) > 4 else "")
     if r["impacted_fruits"]:
         fr = ", ".join(labels[f] for f in r["impacted_fruits"][:5])
-        return f"⚠️ LMR {r['ref']} – {pests} – concerne : {fr}"
-    return f"LMR {r['ref']} – {pests} – pas d'impact détecté sur vos fruits"
+        drops = [c.get("change", {}) for p in r["pesticides"] for c in p["fruits"].values()
+                 if c.get("changed", True) and c.get("change", {}).get("direction") == "baisse"]
+        big = max((c.get("factor") or 0 for c in drops), default=0)
+        tag = f" – baisse jusqu'à ×{big:g}" if big else ""
+        return f"⚠️ LMR {r['ref']} – {pests} – concerne : {fr}{tag}"
+    return f"LMR {r['ref']} – {pests} – aucune LMR modifiée sur vos fruits"
 
 
 # --- canaux -----------------------------------------------------------------------------------

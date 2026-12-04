@@ -60,3 +60,31 @@ class TestParse(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestMrlComparison(unittest.TestCase):
+    def test_before_after(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from mrl_db import MrlDB, change
+        rows = [
+            {"pesticide_residue_id": 1, "pesticide_residue_name": "Ethephon", "product_code": "0130010",
+             "product_name": "Apples", "mrl_value": "3", "regulation_number": "Reg. (EU) No 1097/2013",
+             "application_date": "10/05/2014", "applicability_text": "No longer applicable", "included_in_annex": "Annex II"},
+            {"pesticide_residue_id": 1, "pesticide_residue_name": "Ethephon", "product_code": "0130010",
+             "product_name": "Apples", "mrl_value": "0.6", "regulation_number": "Reg. (EU) 2020/1633",
+             "application_date": "24/05/2021", "applicability_text": "Applicable", "included_in_annex": "Annex II"},
+            {"pesticide_residue_id": 1, "pesticide_residue_name": "Ethephon", "product_code": "0130010",
+             "product_name": "Apples", "mrl_value": "0.07", "regulation_number": "Reg. (EU) 2026/215",
+             "application_date": "19/08/2026", "applicability_text": "Applicable", "included_in_annex": "Annex II"},
+            {"pesticide_residue_id": 9, "pesticide_residue_name": "Ethephon-like (R)", "product_code": "0130010",
+             "product_name": "Apples", "mrl_value": "9", "regulation_number": "Reg. (EU) 2026/2150",
+             "application_date": "01/01/2027", "applicability_text": "Applicable", "included_in_annex": "Annex II"},
+        ]
+        db = MrlDB(rows)
+        c = db.compare("Ethephon", "(UE) 2026/215", "0130010", "2026-08-19")
+        self.assertEqual(c["before"]["value"], "0.6")
+        self.assertEqual(c["after_db"]["value"], "0.07")
+        ch = change("0.6", "0,07 (+)")
+        self.assertEqual(ch["direction"], "baisse")
+        self.assertAlmostEqual(ch["factor"], 8.6)
+        self.assertEqual(change("0.01*", "0,01 (*)")["direction"], "inchangée")
