@@ -252,7 +252,8 @@ def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = No
                     if new_v is None:
                         continue
                     before_v = (c["before"] or {}).get("value")
-                    ch = change(before_v, new_v) if c["before"] else {"direction": "nouvelle"}
+                    ch = change(before_v, new_v) if c["before"] else {
+                        "direction": "inconnu", "reason": "valeur antérieure absente de l'historique de la base UE"}
                     comps.append({"code": code, "product": act_row["product"] if act_row else code,
                                   "new": new_v, "before": c["before"], "change": ch, "in_db": c["in_db"]})
             if not rows and not mentioned and not comps:
@@ -266,7 +267,7 @@ def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = No
             new_val = (main["new"] if main else None) or (rows[0]["value"] if rows else None)
             if comps:
                 dirs = [c["change"]["direction"] for c in comps]
-                changed = any(d in ("baisse", "hausse", "nouvelle") for d in dirs)
+                changed = any(d in ("baisse", "hausse", "nouvelle", "inconnu") for d in dirs)
             else:
                 changed = mrl_db is None or bool(rows)  # pas de comparaison possible : prudence
             cells[f["id"]] = {

@@ -86,6 +86,7 @@ class MrlDB:
         rows = [r for k in self.residues_for(pesticide, ref) for r in self.by_base[k] if r["product_code"] == code]
         if not rows:
             return None
+        rows = [r for r in rows if not (r["regulation_number"] or "").startswith("PLAN/")]  # projets non adoptés
         this = [r for r in rows if rx.search(r["regulation_number"] or "")]
         others = [r for r in rows if r not in this]
         if this:
