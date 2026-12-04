@@ -1,0 +1,19 @@
+name: probe-api
+on:
+  push:
+    branches: [probe-api]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s -m 300 -o /tmp/dl "https://api.datalake.sante.service.ec.europa.eu/sante/pesticides/pesticide-residues-mrls-download?language_code=EN&format=json&api-version=v3.0"
+          python3 - <<'PY'
+          import json
+          for line in open('/tmp/dl'):
+              if '"0130010"' not in line: continue
+              o=json.loads(line)
+              n=o['pesticide_residue_name'].lower()
+              if any(k in n for k in ('deltamethrin','azoxystrobin','acetamiprid')):
+                  print(o['pesticide_residue_id'], o.get('original_pesticide_residue_id'), o.get('pesticide_residue_version_nbr'), '|', o['pesticide_residue_name'][:70], '|', o['mrl_value'], o['regulation_number'], o['application_date'], o['applicability_text'])
+          PY
