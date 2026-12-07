@@ -116,6 +116,8 @@ table.mx td.tp.none{color:var(--muted);font-style:italic}
 table.mx td.st{font-size:9.5px;line-height:1.3;white-space:nowrap}
 table.mx thead th.stw{white-space:normal;line-height:1.2;font-size:11px}
 table.mx td.pest{font-size:11px}
+table.mx a.dl{color:inherit;text-decoration:none;border-bottom:1px dotted #8a948f}
+table.mx a.dl:hover{color:var(--info);border-bottom-color:var(--info)}
 .b.sm{font-size:10.5px;padding:1px 6px}
 .mxlegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:10px 2px}
 .mxlegend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-3px;margin-right:5px;border:1px solid var(--line)}
@@ -153,6 +155,9 @@ const FRL = {citrus:"Citrus", apple:"Apples", pear:"Pears", apricot:"Apricots", 
 const FRX = {citrus:/citrus|grapefruit|orange|lemon|lime|mandarin|clementine|tangerine|pomelo/i, apple:/\bapples?\b/i, pear:/\bpears?\b/i, apricot:/apricot/i,
   peach:/peach|nectarine/i, plum:/\bplums?\b/i, strawberry:/strawberr/i, passionfruit:/passion/i, banana:/banana/i, mango:/mango/i,
   pomegranate:/pomegranate/i, guava:/guava/i, litchi:/litchi|lychee/i, pineapple:/pineapple/i};
+const DB = "https://ec.europa.eu/food/plant/pesticides/eu-pesticides-database/start/screen/";
+const mrlLink = p => p.eu_status?.mrl_page || DB + "mrls";
+const asLink = p => p.eu_status?.substance_id ? DB + "active-substances/details/" + p.eu_status.substance_id : DB + "active-substances";
 const CITRUS = [{key:"0110010", label:"Grapefruits", rx:/grapefruit/i}, {key:"0110020", label:"Oranges", rx:/orange/i}, {key:"0110030", label:"Lemons", rx:/lemon/i},
   {key:"0110040", label:"Limes", rx:/\blimes?\b/i}, {key:"0110050", label:"Mandarins", rx:/mandarin|clementine|tangerine/i}, {key:"0110990", label:"Others", rx:/$^/}];
 const STATUS = s => {
@@ -301,7 +306,7 @@ function renderMatrix(acts){
       const s = p.eu_status || {}, [cls, lab] = STATUS(s);
       const exp = s.expiry_date ? `<div class="small" style="white-space:nowrap">exp. ${fd(s.expiry_date)}</div>` : "";
       const any = cols.some(c => { const z = cellFor(a, p, c); return z && z.cell.changed !== false; });
-      h += `<tr class="${i === 0 ? "first" : ""} ${any ? "" : "nofruit"}">${i === 0 ? lead : ""}<td class="pest s4" title="${esc(p.name)}">${esc(p.name.length > 30 ? p.name.slice(0, 28) + "…" : p.name)}</td><td class="st"><span class="b ${cls} sm">${lab}</span>${exp}</td>${i === 0 ? trans : ""}${cols.map(c => { const z = cellFor(a, p, c); return z ? mxCell(z.x, z.cell, z.notr, showSame) : `<td class="fc none">—</td>`; }).join("")}</tr>`;
+      h += `<tr class="${i === 0 ? "first" : ""} ${any ? "" : "nofruit"}">${i === 0 ? lead : ""}<td class="pest s4" title="${esc(p.name)}"><a class="dl" href="${esc(mrlLink(p))}" target="_blank" rel="noopener">${esc(p.name.length > 30 ? p.name.slice(0, 28) + "…" : p.name)}</a></td><td class="st"><a class="dl" href="${esc(asLink(p))}" target="_blank" rel="noopener" title="Open in EU pesticides database"><span class="b ${cls} sm">${lab}</span></a>${exp}</td>${i === 0 ? trans : ""}${cols.map(c => { const z = cellFor(a, p, c); return z ? mxCell(z.x, z.cell, z.notr, showSame) : `<td class="fc none">—</td>`; }).join("")}</tr>`;
     });
   }
   return h + `</tbody></table></div>`;

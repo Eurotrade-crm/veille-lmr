@@ -200,8 +200,6 @@ def eu_status(pesticide: str) -> dict:
         "candidate_for_substitution": s.get("candidate_for_substitution"),
         "mrl_page": s.get("pest_res_mrl_webpage"),
         "substance_id": s.get("substance_id") or s.get("as_id") or s.get("id"),
-        "page_links": {k: v for k, v in s.items() if isinstance(v, str) and ("webpage" in k.lower() or v.startswith("http"))},
-        "api_keys": sorted(s.keys()),
     }
 
 
