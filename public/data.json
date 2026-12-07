@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:21:54+00:00",
+ "generated_at": "2026-12-07T14:35:54+00:00",
  "fruits": [
   {
    "id": "citrus",
@@ -107,7 +107,7 @@
   }
  ],
  "status": {
-  "last_run": "2026-12-07T14:17:15+00:00",
+  "last_run": "2026-12-07T14:31:20+00:00",
   "ok": true,
   "errors": []
  },
@@ -5682,7 +5682,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R2289"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:50+00:00"
+   "processed_at": "2026-12-07T14:35:50+00:00"
   },
   {
    "celex": "32026R2299",
@@ -5703,10 +5703,10 @@
     "key_date": "2027-05-05"
    },
    "transitional": {
-    "has_transitional": false,
-    "text": null,
-    "cutoff_date": null,
-    "basis": null,
+    "has_transitional": true,
+    "text": "Regulation (EC) No 396/2005 as it stood before being amended by this Regulation shall continue to apply to the products which were placed on the market in the Union before 5 May 2027.",
+    "cutoff_date": "2027-05-05",
+    "basis": "mis sur le marché",
     "exceptions_text": null,
     "exceptions": []
    },
@@ -5910,7 +5910,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "apple": {
        "rows": [
@@ -5959,7 +5959,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -6008,7 +6008,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -6057,7 +6057,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -6106,7 +6106,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -6155,7 +6155,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -6204,7 +6204,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -6253,7 +6253,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -6302,7 +6302,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -6351,7 +6351,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "pomegranate": {
        "rows": [
@@ -6400,7 +6400,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -6449,7 +6449,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -6498,7 +6498,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -6547,7 +6547,7 @@
         "ref": "(UE) 2024/2612",
         "from": "2024-10-28"
        },
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     }
@@ -6608,7 +6608,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R2299"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:52+00:00"
+   "processed_at": "2026-12-07T14:35:52+00:00"
   },
   {
    "celex": "32026R1546",
@@ -6636,12 +6636,12 @@
     "exceptions_text": "carbendazim in grapefruits, oranges, papayas and mangoes, and for thiophanate-methyl in grapefruits, oranges, mandarins, papayas and mangoes",
     "exceptions": [
      {
-      "pesticide": "carbendazim in grapefruits, oranges, papayas and mangoes",
-      "products": "tous produits"
+      "pesticide": "carbendazim",
+      "products": "grapefruits, oranges, papayas and mangoes"
      },
      {
-      "pesticide": "thiophanate-methyl in grapefruits, oranges, mandarins, papayas and mangoes",
-      "products": "tous produits"
+      "pesticide": "thiophanate-methyl",
+      "products": "grapefruits, oranges, mandarins, papayas and mangoes"
      }
     ]
    },
@@ -7211,7 +7211,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -7246,7 +7246,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -7281,7 +7281,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -7316,7 +7316,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -7351,7 +7351,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -7386,7 +7386,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -7421,7 +7421,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -7456,7 +7456,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -7526,7 +7526,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -7561,7 +7561,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -7596,7 +7596,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -7631,7 +7631,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     },
@@ -7878,7 +7878,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -7923,7 +7923,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -7968,7 +7968,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -8013,7 +8013,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -8058,7 +8058,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -8103,7 +8103,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -8148,7 +8148,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -8193,7 +8193,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -8283,7 +8283,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -8328,7 +8328,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -8373,7 +8373,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -8418,7 +8418,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     }
@@ -8482,7 +8482,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R1546"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:42+00:00"
+   "processed_at": "2026-12-07T14:35:42+00:00"
   },
   {
    "celex": "32026R1339",
@@ -9321,7 +9321,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R1339"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:37+00:00"
+   "processed_at": "2026-12-07T14:35:37+00:00"
   },
   {
    "celex": "32026R1314",
@@ -14846,7 +14846,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R1314"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:34+00:00"
+   "processed_at": "2026-12-07T14:35:34+00:00"
   },
   {
    "celex": "32026R0876",
@@ -18895,7 +18895,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R0876"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:26+00:00"
+   "processed_at": "2026-12-07T14:35:27+00:00"
   },
   {
    "celex": "32026R0840",
@@ -19632,7 +19632,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R0840"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:21+00:00"
+   "processed_at": "2026-12-07T14:35:22+00:00"
   },
   {
    "celex": "32026R0751",
@@ -21198,7 +21198,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R0751"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:12+00:00"
+   "processed_at": "2026-12-07T14:35:14+00:00"
   },
   {
    "celex": "32026R0752",
@@ -21265,7 +21265,7 @@
    "parse_warnings": [
     "Aucun tableau d'annexe lu : les LMR par fruit doivent être vérifiées dans le texte."
    ],
-   "processed_at": "2026-12-07T14:21:17+00:00"
+   "processed_at": "2026-12-07T14:35:18+00:00"
   },
   {
    "celex": "32026R0742",
@@ -23784,7 +23784,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R0742"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:09+00:00"
+   "processed_at": "2026-12-07T14:35:11+00:00"
   },
   {
    "celex": "32026R0215",
@@ -26299,7 +26299,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R0215"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:05+00:00"
+   "processed_at": "2026-12-07T14:35:07+00:00"
   },
   {
    "celex": "32026R0140",
@@ -31055,7 +31055,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R0140"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:54+00:00"
+   "processed_at": "2026-12-07T14:34:57+00:00"
   },
   {
    "celex": "32026R0147",
@@ -33330,7 +33330,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32026R0147"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:21:00+00:00"
+   "processed_at": "2026-12-07T14:35:02+00:00"
   },
   {
    "celex": "32025R2473",
@@ -33417,7 +33417,7 @@
    "parse_warnings": [
     "Aucun tableau d'annexe lu : les LMR par fruit doivent être vérifiées dans le texte."
    ],
-   "processed_at": "2026-12-07T14:20:47+00:00"
+   "processed_at": "2026-12-07T14:34:50+00:00"
   },
   {
    "celex": "32025R1212",
@@ -34108,7 +34108,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R1212"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:34+00:00"
+   "processed_at": "2026-12-07T14:34:36+00:00"
   },
   {
    "celex": "32025R1305",
@@ -39469,7 +39469,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R1305"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:43+00:00"
+   "processed_at": "2026-12-07T14:34:45+00:00"
   },
   {
    "celex": "32025R1163",
@@ -44265,7 +44265,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R1163"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:26+00:00"
+   "processed_at": "2026-12-07T14:34:29+00:00"
   },
   {
    "celex": "32025R1164",
@@ -49145,7 +49145,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R1164"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:31+00:00"
+   "processed_at": "2026-12-07T14:34:33+00:00"
   },
   {
    "celex": "32025R0581",
@@ -53318,7 +53318,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R0581"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:17+00:00"
+   "processed_at": "2026-12-07T14:34:20+00:00"
   },
   {
    "celex": "32025R0195",
@@ -53339,10 +53339,10 @@
     "key_date": "2025-08-24"
    },
    "transitional": {
-    "has_transitional": false,
-    "text": null,
-    "cutoff_date": null,
-    "basis": null,
+    "has_transitional": true,
+    "text": "Regulation (EC) No 396/2005 as it stood before being amended by this Regulation shall continue to apply to the products which were placed on the market in the Union before 24 August 2025.",
+    "cutoff_date": "2025-08-24",
+    "basis": "mis sur le marché",
     "exceptions_text": null,
     "exceptions": []
    },
@@ -53529,7 +53529,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apple": {
        "rows": [
@@ -53574,7 +53574,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -53619,7 +53619,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -53664,7 +53664,7 @@
        "is_loq": true,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -53709,7 +53709,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -53754,7 +53754,7 @@
        "is_loq": true,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -53799,7 +53799,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -53844,7 +53844,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -53889,7 +53889,7 @@
        "is_loq": true,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -53934,7 +53934,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pomegranate": {
        "rows": [
@@ -53979,7 +53979,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -54024,7 +54024,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -54069,7 +54069,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -54114,7 +54114,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     },
@@ -54313,7 +54313,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apple": {
        "rows": [
@@ -54358,7 +54358,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -54403,7 +54403,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -54448,7 +54448,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -54493,7 +54493,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -54538,7 +54538,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -54583,7 +54583,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -54628,7 +54628,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -54673,7 +54673,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -54718,7 +54718,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pomegranate": {
        "rows": [
@@ -54763,7 +54763,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -54808,7 +54808,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -54853,7 +54853,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -54898,7 +54898,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     }
@@ -54967,7 +54967,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R0195"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:08+00:00"
+   "processed_at": "2026-12-07T14:34:11+00:00"
   },
   {
    "celex": "32025R0146",
@@ -55828,7 +55828,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R0146"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:01+00:00"
+   "processed_at": "2026-12-07T14:34:04+00:00"
   },
   {
    "celex": "32025R0158",
@@ -55902,7 +55902,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R0158"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:20:04+00:00"
+   "processed_at": "2026-12-07T14:34:07+00:00"
   },
   {
    "celex": "32025R0115",
@@ -59304,7 +59304,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32025R0115"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:58+00:00"
+   "processed_at": "2026-12-07T14:34:00+00:00"
   },
   {
    "celex": "32024R3196",
@@ -59347,7 +59347,7 @@
     "Aucun pesticide identifié automatiquement : vérifier le texte.",
     "Aucun tableau d'annexe lu : les LMR par fruit doivent être vérifiées dans le texte."
    ],
-   "processed_at": "2026-12-07T14:19:53+00:00"
+   "processed_at": "2026-12-07T14:33:56+00:00"
   },
   {
    "celex": "32024R2711",
@@ -60222,7 +60222,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R2711"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:51+00:00"
+   "processed_at": "2026-12-07T14:33:54+00:00"
   },
   {
    "celex": "32024R2640",
@@ -63384,7 +63384,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R2640"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:48+00:00"
+   "processed_at": "2026-12-07T14:33:51+00:00"
   },
   {
    "celex": "32024R2619",
@@ -64582,7 +64582,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R2619"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:38+00:00"
+   "processed_at": "2026-12-07T14:33:41+00:00"
   },
   {
    "celex": "32024R2633",
@@ -68381,7 +68381,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R2633"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:42+00:00"
+   "processed_at": "2026-12-07T14:33:45+00:00"
   },
   {
    "celex": "32024R2609",
@@ -68402,12 +68402,17 @@
     "key_date": "2025-04-28"
    },
    "transitional": {
-    "has_transitional": false,
-    "text": null,
-    "cutoff_date": null,
-    "basis": null,
-    "exceptions_text": null,
-    "exceptions": []
+    "has_transitional": true,
+    "text": "Regulation (EC) No 396/2005 as it stood before being amended by this Regulation shall continue to apply to all products which have been placed on the market in the Union before 28 April 2025 except for tebufenpyrad in or on table grapes.",
+    "cutoff_date": "2025-04-28",
+    "basis": "mis sur le marché",
+    "exceptions_text": "tebufenpyrad in or on table grapes",
+    "exceptions": [
+     {
+      "pesticide": "tebufenpyrad",
+      "products": "table grapes"
+     }
+    ]
    },
    "pesticides": [
     {
@@ -68607,7 +68612,7 @@
        "is_loq": true,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apple": {
        "rows": [
@@ -68652,7 +68657,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -68697,7 +68702,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -68742,7 +68747,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -68787,7 +68792,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -68832,7 +68837,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -68877,7 +68882,7 @@
        "is_loq": true,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -68922,7 +68927,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -68967,7 +68972,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -69012,7 +69017,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pomegranate": {
        "rows": [
@@ -69057,7 +69062,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -69102,7 +69107,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -69147,7 +69152,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -69192,7 +69197,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     },
@@ -69377,7 +69382,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apple": {
        "rows": [
@@ -69422,7 +69427,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -69467,7 +69472,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -69512,7 +69517,7 @@
        "is_loq": true,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -69557,7 +69562,7 @@
        "is_loq": true,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -69602,7 +69607,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -69647,7 +69652,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -69692,7 +69697,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -69737,7 +69742,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -69782,7 +69787,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pomegranate": {
        "rows": [
@@ -69827,7 +69832,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -69872,7 +69877,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -69917,7 +69922,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -69962,7 +69967,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     },
@@ -70163,7 +70168,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apple": {
        "rows": [
@@ -70208,7 +70213,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -70253,7 +70258,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -70298,7 +70303,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -70343,7 +70348,7 @@
        "is_loq": false,
        "mentioned_in_recitals": true,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -70388,7 +70393,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -70433,7 +70438,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -70478,7 +70483,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -70523,7 +70528,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -70568,7 +70573,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pomegranate": {
        "rows": [
@@ -70613,7 +70618,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -70658,7 +70663,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -70703,7 +70708,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -70748,7 +70753,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     }
@@ -70813,7 +70818,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R2609"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:25+00:00"
+   "processed_at": "2026-12-07T14:33:28+00:00"
   },
   {
    "celex": "32024R2612",
@@ -73333,7 +73338,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R2612"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:33+00:00"
+   "processed_at": "2026-12-07T14:33:36+00:00"
   },
   {
    "celex": "32024R1439",
@@ -75417,7 +75422,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R1439"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:20+00:00"
+   "processed_at": "2026-12-07T14:33:23+00:00"
   },
   {
    "celex": "32024R1342",
@@ -75449,8 +75454,8 @@
       "products": "tous produits"
      },
      {
-      "pesticide": "thiabendazole in papayas",
-      "products": "tous produits"
+      "pesticide": "thiabendazole",
+      "products": "papayas"
      }
     ]
    },
@@ -76451,7 +76456,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apple": {
        "rows": [
@@ -76496,7 +76501,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pear": {
        "rows": [
@@ -76541,7 +76546,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "apricot": {
        "rows": [
@@ -76586,7 +76591,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "peach": {
        "rows": [
@@ -76631,7 +76636,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "plum": {
        "rows": [
@@ -76676,7 +76681,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "strawberry": {
        "rows": [
@@ -76721,7 +76726,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "passionfruit": {
        "rows": [
@@ -76766,7 +76771,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "banana": {
        "rows": [
@@ -76811,7 +76816,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "mango": {
        "rows": [
@@ -76856,7 +76861,7 @@
        "is_loq": false,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pomegranate": {
        "rows": [
@@ -76901,7 +76906,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "guava": {
        "rows": [
@@ -76946,7 +76951,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "litchi": {
        "rows": [
@@ -76991,7 +76996,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       },
       "pineapple": {
        "rows": [
@@ -77036,7 +77041,7 @@
        "is_loq": true,
        "mentioned_in_recitals": false,
        "previous_known": null,
-       "transition_ok": false
+       "transition_ok": true
       }
      }
     },
@@ -78499,7 +78504,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R1342"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:06+00:00"
+   "processed_at": "2026-12-07T14:33:09+00:00"
   },
   {
    "celex": "32024R1355",
@@ -83852,7 +83857,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R1355"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:19:15+00:00"
+   "processed_at": "2026-12-07T14:33:18+00:00"
   },
   {
    "celex": "32024R1314",
@@ -84694,7 +84699,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R1314"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:56+00:00"
+   "processed_at": "2026-12-07T14:32:59+00:00"
   },
   {
    "celex": "32024R1318",
@@ -85370,7 +85375,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R1318"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:59+00:00"
+   "processed_at": "2026-12-07T14:33:02+00:00"
   },
   {
    "celex": "32024R1076",
@@ -88590,7 +88595,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R1076"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:39+00:00"
+   "processed_at": "2026-12-07T14:32:42+00:00"
   },
   {
    "celex": "32024R1077",
@@ -91162,7 +91167,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R1077"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:44+00:00"
+   "processed_at": "2026-12-07T14:32:48+00:00"
   },
   {
    "celex": "32024R1078",
@@ -93629,7 +93634,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R1078"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:53+00:00"
+   "processed_at": "2026-12-07T14:32:56+00:00"
   },
   {
    "celex": "32024R0891",
@@ -94492,7 +94497,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0891"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:32+00:00"
+   "processed_at": "2026-12-07T14:32:35+00:00"
   },
   {
    "celex": "32024R0451",
@@ -95329,7 +95334,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0451"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:29+00:00"
+   "processed_at": "2026-12-07T14:32:32+00:00"
   },
   {
    "celex": "32024R0398",
@@ -96175,7 +96180,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0398"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:26+00:00"
+   "processed_at": "2026-12-07T14:32:29+00:00"
   },
   {
    "celex": "32024R0376",
@@ -97053,7 +97058,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0376"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:23+00:00"
+   "processed_at": "2026-12-07T14:32:26+00:00"
   },
   {
    "celex": "32024R0341",
@@ -100133,7 +100138,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0341"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:17:51+00:00"
+   "processed_at": "2026-12-07T14:31:55+00:00"
   },
   {
    "celex": "32024R0342",
@@ -102215,7 +102220,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0342"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:17:56+00:00"
+   "processed_at": "2026-12-07T14:32:00+00:00"
   },
   {
    "celex": "32024R0344",
@@ -102888,7 +102893,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0344"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:17:59+00:00"
+   "processed_at": "2026-12-07T14:32:03+00:00"
   },
   {
    "celex": "32024R0345",
@@ -107341,7 +107346,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0345"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:07+00:00"
+   "processed_at": "2026-12-07T14:32:11+00:00"
   },
   {
    "celex": "32024R0347",
@@ -108183,7 +108188,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0347"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:10+00:00"
+   "processed_at": "2026-12-07T14:32:14+00:00"
   },
   {
    "celex": "32024R0352",
@@ -108229,14 +108234,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108244,14 +108249,14 @@
          "product": "0110000",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108260,14 +108265,14 @@
          "product": "0110010",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108276,14 +108281,14 @@
          "product": "0110020",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108292,14 +108297,14 @@
          "product": "0110030",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108308,14 +108313,14 @@
          "product": "0110040",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108324,14 +108329,14 @@
          "product": "0110050",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108340,14 +108345,14 @@
          "product": "0110990",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108362,14 +108367,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108377,14 +108382,14 @@
          "product": "0130010",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108399,14 +108404,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108414,14 +108419,14 @@
          "product": "0130020",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108436,14 +108441,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108451,14 +108456,14 @@
          "product": "0140010",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108473,14 +108478,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.08",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 8.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108488,14 +108493,14 @@
          "product": "0140030",
          "new": "0.01*",
          "before": {
-          "value": "0.08",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 8.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108510,14 +108515,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108525,14 +108530,14 @@
          "product": "0140040",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108547,14 +108552,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108562,14 +108567,14 @@
          "product": "0152000",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108584,14 +108589,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "7",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 700.0
        },
        "comparisons": [
         {
@@ -108599,14 +108604,14 @@
          "product": "0162030",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "7",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 700.0
          },
          "in_db": true
         }
@@ -108621,14 +108626,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108636,14 +108641,14 @@
          "product": "0163020",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108658,14 +108663,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108673,14 +108678,14 @@
          "product": "0163030",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108695,14 +108700,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "7",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 700.0
        },
        "comparisons": [
         {
@@ -108710,14 +108715,14 @@
          "product": "0163050",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "7",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 700.0
          },
          "in_db": true
         }
@@ -108732,14 +108737,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "7",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 700.0
        },
        "comparisons": [
         {
@@ -108747,14 +108752,14 @@
          "product": "0163070",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "7",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 700.0
          },
          "in_db": true
         }
@@ -108769,14 +108774,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "7",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 700.0
        },
        "comparisons": [
         {
@@ -108784,14 +108789,14 @@
          "product": "0162020",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "7",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 700.0
          },
          "in_db": true
         }
@@ -108806,14 +108811,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108821,14 +108826,14 @@
          "product": "0163080",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108853,14 +108858,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -108868,14 +108873,14 @@
          "product": "0110000",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108884,14 +108889,14 @@
          "product": "0110010",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108900,14 +108905,14 @@
          "product": "0110020",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108916,14 +108921,14 @@
          "product": "0110030",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108932,14 +108937,14 @@
          "product": "0110040",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108948,14 +108953,14 @@
          "product": "0110050",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         },
@@ -108964,14 +108969,14 @@
          "product": "0110990",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -108986,14 +108991,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109001,14 +109006,14 @@
          "product": "0130010",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -109023,14 +109028,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109038,14 +109043,14 @@
          "product": "0130020",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -109060,14 +109065,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109075,14 +109080,14 @@
          "product": "0140010",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -109097,14 +109102,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.08",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 8.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109112,14 +109117,14 @@
          "product": "0140030",
          "new": "0.01*",
          "before": {
-          "value": "0.08",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 8.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -109134,14 +109139,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109149,14 +109154,14 @@
          "product": "0140040",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -109171,14 +109176,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109186,14 +109191,14 @@
          "product": "0152000",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -109208,14 +109213,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "7",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 700.0
        },
        "comparisons": [
         {
@@ -109223,14 +109228,14 @@
          "product": "0162030",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "7",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 700.0
          },
          "in_db": true
         }
@@ -109245,14 +109250,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109260,14 +109265,14 @@
          "product": "0163020",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -109282,14 +109287,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109297,14 +109302,14 @@
          "product": "0163030",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -109319,14 +109324,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "7",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 700.0
        },
        "comparisons": [
         {
@@ -109334,14 +109339,14 @@
          "product": "0163050",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "7",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 700.0
          },
          "in_db": true
         }
@@ -109356,14 +109361,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "7",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 700.0
        },
        "comparisons": [
         {
@@ -109371,14 +109376,14 @@
          "product": "0163070",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "7",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 700.0
          },
          "in_db": true
         }
@@ -109393,14 +109398,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "7",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 700.0
        },
        "comparisons": [
         {
@@ -109408,14 +109413,14 @@
          "product": "0162020",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "7",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 700.0
          },
          "in_db": true
         }
@@ -109430,14 +109435,14 @@
        "rows": [],
        "new_value": "0.01*",
        "before": {
-        "value": "0.02*",
-        "reg": "Reg. (EU) 2022/93",
-        "from": "2022-02-14",
+        "value": "0.03*",
+        "reg": "Reg. (EU) 2020/192",
+        "from": "2020-09-04",
         "annex": "Annex II"
        },
        "change": {
         "direction": "baisse",
-        "factor": 2.0
+        "factor": 3.0
        },
        "comparisons": [
         {
@@ -109445,14 +109450,14 @@
          "product": "0163080",
          "new": "0.01*",
          "before": {
-          "value": "0.02*",
-          "reg": "Reg. (EU) 2022/93",
-          "from": "2022-02-14",
+          "value": "0.03*",
+          "reg": "Reg. (EU) 2020/192",
+          "from": "2020-09-04",
           "annex": "Annex II"
          },
          "change": {
           "direction": "baisse",
-          "factor": 2.0
+          "factor": 3.0
          },
          "in_db": true
         }
@@ -114328,7 +114333,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0352"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:18:19+00:00"
+   "processed_at": "2026-12-07T14:32:23+00:00"
   },
   {
    "celex": "32024R0331",
@@ -115175,7 +115180,7 @@
     "pdf_fr": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32024R0331"
    },
    "parse_warnings": [],
-   "processed_at": "2026-12-07T14:17:45+00:00"
+   "processed_at": "2026-12-07T14:31:49+00:00"
   },
   {
    "celex": "32024R0246",
@@ -116613,7 +116618,7 @@
    "parse_warnings": [
     "Aucun tableau d'annexe lu : les LMR par fruit doivent être vérifiées dans le texte."
    ],
-   "processed_at": "2026-12-07T14:17:41+00:00"
+   "processed_at": "2026-12-07T14:31:45+00:00"
   }
  ],
  "history": {

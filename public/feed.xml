@@ -47,15 +47,15 @@ Difenoconazole
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Difenoconazole | Pommes | 0.8 (Commission Regulation (EU) 2024/2612) | 0,4(+) | ⬇️ baisse ×2 | **NON** |
-| Difenoconazole | Poires | 0.8 (Commission Regulation (EU) 2024/2612) | 0,4(+) | ⬇️ baisse ×2 | **NON** |
-| Difenoconazole | Prunes | 0.5 (Commission Regulation (EU) 2024/2612) | 0,4(+) | ⬇️ baisse ×1.2 | **NON** |
-| Difenoconazole | Fruits de la passion | 0.1 (Commission Regulation (EU) 2024/2612) | 0,05 | ⬇️ baisse ×2 | **NON** |
-| Difenoconazole | Mangues | 0.1 (Commission Regulation (EU) 2024/2612) | 0,2 | ⬆️ hausse ×2 | **NON** |
-| Difenoconazole | Grenades | 0.1 (Commission Regulation (EU) 2024/2612) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
-| Difenoconazole | Goyaves | 0.1 (Commission Regulation (EU) 2024/2612) | 0,15 | ⬆️ hausse ×1.5 | **NON** |
-| Difenoconazole | Litchis | 0.1 (Commission Regulation (EU) 2024/2612) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
-| Difenoconazole | Ananas | 0.1 (Commission Regulation (EU) 2024/2612) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
+| Difenoconazole | Pommes | 0.8 (Commission Regulation (EU) 2024/2612) | 0,4(+) | ⬇️ baisse ×2 | oui |
+| Difenoconazole | Poires | 0.8 (Commission Regulation (EU) 2024/2612) | 0,4(+) | ⬇️ baisse ×2 | oui |
+| Difenoconazole | Prunes | 0.5 (Commission Regulation (EU) 2024/2612) | 0,4(+) | ⬇️ baisse ×1.2 | oui |
+| Difenoconazole | Fruits de la passion | 0.1 (Commission Regulation (EU) 2024/2612) | 0,05 | ⬇️ baisse ×2 | oui |
+| Difenoconazole | Mangues | 0.1 (Commission Regulation (EU) 2024/2612) | 0,2 | ⬆️ hausse ×2 | oui |
+| Difenoconazole | Grenades | 0.1 (Commission Regulation (EU) 2024/2612) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
+| Difenoconazole | Goyaves | 0.1 (Commission Regulation (EU) 2024/2612) | 0,15 | ⬆️ hausse ×1.5 | oui |
+| Difenoconazole | Litchis | 0.1 (Commission Regulation (EU) 2024/2612) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
+| Difenoconazole | Ananas | 0.1 (Commission Regulation (EU) 2024/2612) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
 
 _5 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -65,7 +65,9 @@ _5 LMR réécrites à l'identique pour vos fruits (non listées)._
 - Application : **05/05/2027** (dans 149 jours) — « It shall apply from 5 May 2027. »
 
 ### 3/ Produits mis sur le marché avant la date d'application
-**Aucune disposition transitoire détectée** : les nouvelles LMR s'appliquent à tous les produits à partir de la date d'application.
+Oui, l'ancienne réglementation continue de s'appliquer aux produits mis sur le marché avant le **05/05/2027**.
+
+&gt; Regulation (EC) No 396/2005 as it stood before being amended by this Regulation shall continue to apply to the products which were placed on the market in the Union before 5 May 2027.
 
 ### 4/ Statut d'approbation dans l'UE
 - **Difenoconazole** : Approuvée (expiration : 31/01/2028)
@@ -95,33 +97,33 @@ Benomyl, Carbendazim, Thiophanate-methyl
 | Benomyl | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
 | Benomyl | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
 | Carbendazim | Agrumes (citrus) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Fraises | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Pommes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Poires | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Abricots | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Pêches (et nectarines) | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Prunes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Fraises | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Fruits de la passion | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Bananes | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
 | Carbendazim | Mangues | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Carbendazim | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
+| Carbendazim | Grenades | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Goyaves | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Litchis | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
+| Carbendazim | Ananas | — | 0,01 ( *1 ) (LQ) | ? avant inconnu | oui |
 | Thiophanate-methyl | Agrumes (citrus) | None (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ? avant inconnu | **NON** |
-| Thiophanate-methyl | Pommes | 0.5 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×50 | **NON** |
-| Thiophanate-methyl | Poires | 0.5 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×50 | **NON** |
-| Thiophanate-methyl | Abricots | 2 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×200 | **NON** |
-| Thiophanate-methyl | Pêches (et nectarines) | 2 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×200 | **NON** |
-| Thiophanate-methyl | Prunes | 0.3 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×30 | **NON** |
-| Thiophanate-methyl | Fraises | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
-| Thiophanate-methyl | Fruits de la passion | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
-| Thiophanate-methyl | Bananes | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
+| Thiophanate-methyl | Pommes | 0.5 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×50 | oui |
+| Thiophanate-methyl | Poires | 0.5 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×50 | oui |
+| Thiophanate-methyl | Abricots | 2 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×200 | oui |
+| Thiophanate-methyl | Pêches (et nectarines) | 2 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×200 | oui |
+| Thiophanate-methyl | Prunes | 0.3 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×30 | oui |
+| Thiophanate-methyl | Fraises | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
+| Thiophanate-methyl | Fruits de la passion | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
+| Thiophanate-methyl | Bananes | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
 | Thiophanate-methyl | Mangues | 1 (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×100 | **NON** |
-| Thiophanate-methyl | Grenades | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
-| Thiophanate-methyl | Goyaves | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
-| Thiophanate-methyl | Litchis | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
-| Thiophanate-methyl | Ananas | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | **NON** |
+| Thiophanate-methyl | Grenades | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
+| Thiophanate-methyl | Goyaves | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
+| Thiophanate-methyl | Litchis | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
+| Thiophanate-methyl | Ananas | 0.1* (Reg. (EU) No 559/2011) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×10 | oui |
 
 ### 2/ Dates
 - Publication au JO : 09/07/2026
@@ -851,16 +853,16 @@ Fenbuconazole, Penconazole
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Fenbuconazole | Agrumes (citrus) | 0.7 (Reg.(EU) 2019/1559) | 0,5 | ⬇️ baisse ×1.4 | **NON** |
-| Fenbuconazole | Abricots | 0.6 (Reg.(EU) 2019/1559) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×60 | **NON** |
-| Fenbuconazole | Pêches (et nectarines) | 0.6 (Reg.(EU) 2019/1559) | 0,5 | ⬇️ baisse ×1.2 | **NON** |
-| Fenbuconazole | Prunes | 0.6 (Reg.(EU) 2019/1559) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×60 | **NON** |
-| Fenbuconazole | Bananes | 0.05 (Reg.(EU) 2019/1559) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×5 | **NON** |
-| Penconazole | Pommes | 0.15 (Reg. (EU) 2019/977) | 0,3 | ⬆️ hausse ×2 | **NON** |
-| Penconazole | Poires | 0.15 (Reg. (EU) 2019/977) | 0,3 | ⬆️ hausse ×2 | **NON** |
-| Penconazole | Abricots | 0.08 (Reg. (EU) 2019/977) | 0,07 | ⬇️ baisse ×1.1 | **NON** |
-| Penconazole | Pêches (et nectarines) | 0.15 (Reg. (EU) 2019/977) | 0,07 | ⬇️ baisse ×2.1 | **NON** |
-| Penconazole | Prunes | 0.09 (Reg. (EU) 2019/977) | 0,15 | ⬆️ hausse ×1.7 | **NON** |
+| Fenbuconazole | Agrumes (citrus) | 0.7 (Reg.(EU) 2019/1559) | 0,5 | ⬇️ baisse ×1.4 | oui |
+| Fenbuconazole | Abricots | 0.6 (Reg.(EU) 2019/1559) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×60 | oui |
+| Fenbuconazole | Pêches (et nectarines) | 0.6 (Reg.(EU) 2019/1559) | 0,5 | ⬇️ baisse ×1.2 | oui |
+| Fenbuconazole | Prunes | 0.6 (Reg.(EU) 2019/1559) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×60 | oui |
+| Fenbuconazole | Bananes | 0.05 (Reg.(EU) 2019/1559) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×5 | oui |
+| Penconazole | Pommes | 0.15 (Reg. (EU) 2019/977) | 0,3 | ⬆️ hausse ×2 | oui |
+| Penconazole | Poires | 0.15 (Reg. (EU) 2019/977) | 0,3 | ⬆️ hausse ×2 | oui |
+| Penconazole | Abricots | 0.08 (Reg. (EU) 2019/977) | 0,07 | ⬇️ baisse ×1.1 | oui |
+| Penconazole | Pêches (et nectarines) | 0.15 (Reg. (EU) 2019/977) | 0,07 | ⬇️ baisse ×2.1 | oui |
+| Penconazole | Prunes | 0.09 (Reg. (EU) 2019/977) | 0,15 | ⬆️ hausse ×1.7 | oui |
 
 _18 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -870,7 +872,9 @@ _18 LMR réécrites à l'identique pour vos fruits (non listées)._
 - Application : **24/08/2025** (depuis 470 jours) — « It shall apply from 24 August 2025. »
 
 ### 3/ Produits mis sur le marché avant la date d'application
-**Aucune disposition transitoire détectée** : les nouvelles LMR s'appliquent à tous les produits à partir de la date d'application.
+Oui, l'ancienne réglementation continue de s'appliquer aux produits mis sur le marché avant le **24/08/2025**.
+
+&gt; Regulation (EC) No 396/2005 as it stood before being amended by this Regulation shall continue to apply to the products which were placed on the market in the Union before 24 August 2025.
 
 ### 4/ Statut d'approbation dans l'UE
 - **Fenbuconazole** : Non approuvée (expiration : 30/04/2021)
@@ -1210,12 +1214,12 @@ Napropamide, Pyridaben, Tebufenpyrad
 ### 1/ Vos fruits
 | Pesticide | Fruit | LMR avant (mg/kg) | Nouvelle LMR | Évolution | Transition |
 |---|---|---|---|---|---|
-| Pyridaben | Pommes | 0.9 (Reg. (EU) 2023/679) | 0,15 | ⬇️ baisse ×6 | **NON** |
-| Pyridaben | Poires | 0.9 (Reg. (EU) 2023/679) | 0,15 | ⬇️ baisse ×6 | **NON** |
-| Pyridaben | Abricots | 0.3 (Reg. (EU) 2023/679) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×30 | **NON** |
-| Pyridaben | Pêches (et nectarines) | 0.3 (Reg. (EU) 2023/679) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×30 | **NON** |
-| Tebufenpyrad | Abricots | 0.4 (Reg. (EU) 2017/693) | 0,3 | ⬇️ baisse ×1.3 | **NON** |
-| Tebufenpyrad | Pêches (et nectarines) | 0.4 (Reg. (EU) 2017/693) | 0,3 | ⬇️ baisse ×1.3 | **NON** |
+| Pyridaben | Pommes | 0.9 (Reg. (EU) 2023/679) | 0,15 | ⬇️ baisse ×6 | oui |
+| Pyridaben | Poires | 0.9 (Reg. (EU) 2023/679) | 0,15 | ⬇️ baisse ×6 | oui |
+| Pyridaben | Abricots | 0.3 (Reg. (EU) 2023/679) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×30 | oui |
+| Pyridaben | Pêches (et nectarines) | 0.3 (Reg. (EU) 2023/679) | 0,01 ( *1 ) (LQ) | ⬇️ baisse ×30 | oui |
+| Tebufenpyrad | Abricots | 0.4 (Reg. (EU) 2017/693) | 0,3 | ⬇️ baisse ×1.3 | oui |
+| Tebufenpyrad | Pêches (et nectarines) | 0.4 (Reg. (EU) 2017/693) | 0,3 | ⬇️ baisse ×1.3 | oui |
 
 _36 LMR réécrites à l'identique pour vos fruits (non listées)._
 
@@ -1225,7 +1229,11 @@ _36 LMR réécrites à l'identique pour vos fruits (non listées)._
 - Application : **28/04/2025** (depuis 588 jours) — « It shall apply from 28 April 2025. »
 
 ### 3/ Produits mis sur le marché avant la date d'application
-**Aucune disposition transitoire détectée** : les nouvelles LMR s'appliquent à tous les produits à partir de la date d'application.
+Oui, l'ancienne réglementation continue de s'appliquer aux produits mis sur le marché avant le **28/04/2025**.
+
+⚠️ **Sauf** : tebufenpyrad in or on table grapes
+
+&gt; Regulation (EC) No 396/2005 as it stood before being amended by this Regulation shall continue to apply to all products which have been placed on the market in the Union before 28 April 2025 except for tebufenpyrad in or on table grapes.
 
 ### 4/ Statut d'approbation dans l'UE
 - **Napropamide** : Approuvée (expiration : 31/03/2027)
