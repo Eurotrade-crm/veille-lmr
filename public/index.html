@@ -109,8 +109,17 @@ table.mx td.fc.none{color:#c7ccc9}
 table.mx td.fc .arrow{color:var(--muted);margin:0 1px}
 table.mx td.fc b{font-weight:700}
 table.mx td.fc.notr{box-shadow:inset 0 0 0 2px var(--danger)}
-table.mx thead th.fh{writing-mode:vertical-rl;transform:rotate(180deg);height:128px;padding:6px 3px;white-space:nowrap;font-size:11.5px}
-table.mx thead th.fh small{display:inline;font-weight:400;color:#b5c5bb;font-size:10.5px}
+table.mx thead th.fh{height:64px;padding:4px 1px;white-space:normal;font-size:9px;line-height:1.1;font-weight:700;vertical-align:middle;overflow:hidden}
+table.mx thead th.fh .em{display:block;font-size:17px;line-height:1.15;margin-bottom:2px}
+table.mx thead th.fh .fl{display:block;hyphens:manual;word-break:normal}
+@media (min-width:1500px){table.mx thead th.fh{font-size:10.5px}}
+table.mx thead th.g-citrus{background:#e07b16;color:#fff}
+table.mx thead th.g-pome{background:#3f8a47;color:#fff}
+table.mx thead th.g-trop{background:#8a5a34;color:#fff}
+table.mx thead th.g-straw{background:#c8332b;color:#fff}
+table.mx thead th.g-pom{background:#7a4a9e;color:#fff}
+table.mx thead th.g-ban{background:#f1c40f;color:#3a3000}
+table.mx thead th.g-x{background:#1f3a2e;color:#fff}
 table.mx td.tp{min-width:126px;max-width:140px;font-size:10px;line-height:1.3;vertical-align:top;background:#fbfaf6;color:#3b4541}
 table.mx td.tp.none{color:var(--muted);font-style:italic}
 table.mx td.st{font-size:9.5px;line-height:1.3;white-space:nowrap}
@@ -264,12 +273,20 @@ function mxCell(x, cell, notr, showSame){
   if (notr) cls += " notr";
   return `<td class="${cls}" title="${esc(detail)}">${body}</td>`;
 }
+const FMETA = {citrus:{g:"citrus"}, apple:{g:"pome",e:"🍎",l:"Apples"}, pear:{g:"pome",e:"🍐",l:"Pears"}, apricot:{g:"pome",e:"🟠",l:"Apricots"},
+  peach:{g:"pome",e:"🍑",l:"Peaches"}, plum:{g:"pome",e:"🍇",l:"Plums"}, mango:{g:"trop",e:"🥭",l:"Mangoes"}, pineapple:{g:"trop",e:"🍍",l:"Pine&shy;apples"},
+  passionfruit:{g:"trop",e:"🍈",l:"Passion fruit"}, guava:{g:"trop",e:"🍏",l:"Guavas"}, litchi:{g:"trop",e:"🍒",l:"Litchis"},
+  strawberry:{g:"straw",e:"🍓",l:"Straw&shy;berries"}, pomegranate:{g:"pom",e:"🔴",l:"Pome&shy;granates"}, banana:{g:"ban",e:"🍌",l:"Bananas"}};
+const CMETA = {"0110010":["🍊","Grape&shy;fruits"], "0110020":["🍊","Oranges"], "0110030":["🍋","Lemons"], "0110040":["🍋","Limes"], "0110050":["🍊","Manda&shy;rins"], "0110990":["🍊","Others"]};
+const FORDER = ["citrus","apple","pear","apricot","peach","plum","mango","pineapple","passionfruit","guava","litchi","strawberry","pomegranate","banana"];
 function columns(){
-  const cols = [];
-  for (const f of FRUITS.filter(f => sel.has(f.id))){
-    if (f.id === "citrus") CITRUS.forEach(c => cols.push({fid:f.id, label:c.label, group:"Citrus", citrus:c}));
-    else cols.push({fid:f.id, label:f.label});
+  const cols = [], byId = Object.fromEntries(FRUITS.map(f => [f.id, f]));
+  for (const id of FORDER){
+    const f = byId[id]; if (!f || !sel.has(id)) continue;
+    if (id === "citrus") CITRUS.forEach(c => cols.push({fid:id, label:c.label, g:"citrus", e:CMETA[c.key][0], hl:CMETA[c.key][1], citrus:c}));
+    else cols.push({fid:id, label:f.label, g:FMETA[id]?.g || "x", e:FMETA[id]?.e || "", hl:FMETA[id]?.l || esc(f.label)});
   }
+  for (const f of FRUITS) if (sel.has(f.id) && !FORDER.includes(f.id)) cols.push({fid:f.id, label:f.label, g:"x", e:"", hl:esc(f.label)});
   return cols;
 }
 function cellFor(a, p, col){
@@ -292,7 +309,7 @@ function renderMatrix(acts){
   if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "No amendment matches the filters." : "No data yet."}</div>`;
   const showSame = $("#showSame").checked;
   let h = `<div class="mxlegend"><span><i style="background:#f8e3e1"></i>decrease</span><span><i style="background:#e4edf6"></i>increase</span><span><i style="background:#fdf3d8"></i>previous value unknown</span><span><i style="background:#e8e8e4"></i>unchanged (current MRL)</span><span><i style="box-shadow:inset 0 0 0 2px var(--danger)"></i>excluded from the transitional provision</span><span>old → new · mg/kg · * = limit of quantification · hover a cell for details</span></div>`;
-  h += `<div class="mxw"><table class="mx"><colgroup><col style="width:68px"><col style="width:68px"><col style="width:68px"><col style="width:88px"><col style="width:100px"><col style="width:150px"></colgroup><thead><tr><th class="l s1">Regulation</th><th class="l s2">Published</th><th class="l s3">Applicable</th><th class="l s4">Pesticide</th><th class="stw">Active substance in EU</th><th class="l">Transitional provision</th>${cols.map(c => `<th class="fh">${c.group ? `<small>${c.group} · </small>` : ""}${esc(c.label)}</th>`).join("")}</tr></thead><tbody>`;
+  h += `<div class="mxw"><table class="mx"><colgroup><col style="width:68px"><col style="width:68px"><col style="width:68px"><col style="width:88px"><col style="width:100px"><col style="width:150px"></colgroup><thead><tr><th class="l s1">Regulation</th><th class="l s2">Published</th><th class="l s3">Applicable</th><th class="l s4">Pesticide</th><th class="stw">Active substance in EU</th><th class="l">Transitional provision</th>${cols.map(c => `<th class="fh g-${c.g}" title="${esc(c.label)}"><span class="em">${c.e}</span><span class="fl">${c.hl}</span></th>`).join("")}</tr></thead><tbody>`;
   for (const a of acts){
     const d = a.dates || {}, k = daysTo(d.key_date), t = a.transitional || {};
     const rows = a.pesticides.filter(p => cols.some(c => { const z = cellFor(a, p, c); return z && (showSame || z.cell.changed !== false); }));
