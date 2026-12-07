@@ -17,7 +17,8 @@
         "0110050",
         "0110990"
       ],
-      "name_regex": "\\b(citrus|grapefruits?|oranges?|lemons?|limes?|mandarins?|clementines?|tangerines?|pomelos?)\\b"
+      "name_regex": "\\b(citrus|grapefruits?|oranges?|lemons?|limes?|mandarins?|clementines?|tangerines?|pomelos?)\\b",
+      "label_en": "Citrus"
     },
     {
       "id": "apple",
@@ -25,7 +26,8 @@
       "codes": [
         "0130010"
       ],
-      "name_regex": "(?<!granate )(?<!star )(?<!custard )(?<!sugar )(?<!rose )(?<!wax )(?<!cashew )\\bapples?\\b"
+      "name_regex": "(?<!granate )(?<!star )(?<!custard )(?<!sugar )(?<!rose )(?<!wax )(?<!cashew )\\bapples?\\b",
+      "label_en": "Apples"
     },
     {
       "id": "pear",
@@ -33,7 +35,8 @@
       "codes": [
         "0130020"
       ],
-      "name_regex": "(?<!prickly )\\bpears?\\b"
+      "name_regex": "(?<!prickly )\\bpears?\\b",
+      "label_en": "Pears"
     },
     {
       "id": "apricot",
@@ -41,7 +44,8 @@
       "codes": [
         "0140010"
       ],
-      "name_regex": "\\bapricots?\\b"
+      "name_regex": "\\bapricots?\\b",
+      "label_en": "Apricots"
     },
     {
       "id": "peach",
@@ -49,7 +53,8 @@
       "codes": [
         "0140030"
       ],
-      "name_regex": "\\b(peach(es)?|nectarines?)\\b"
+      "name_regex": "\\b(peach(es)?|nectarines?)\\b",
+      "label_en": "Peaches"
     },
     {
       "id": "plum",
@@ -57,7 +62,8 @@
       "codes": [
         "0140040"
       ],
-      "name_regex": "\\bplums?\\b"
+      "name_regex": "\\bplums?\\b",
+      "label_en": "Plums"
     },
     {
       "id": "strawberry",
@@ -65,7 +71,8 @@
       "codes": [
         "0152000"
       ],
-      "name_regex": "\\bstrawberr(y|ies)\\b"
+      "name_regex": "\\bstrawberr(y|ies)\\b",
+      "label_en": "Strawberries"
     },
     {
       "id": "passionfruit",
@@ -73,7 +80,8 @@
       "codes": [
         "0162030"
       ],
-      "name_regex": "\\b(passion ?fruits?|maracujas?)\\b"
+      "name_regex": "\\b(passion ?fruits?|maracujas?)\\b",
+      "label_en": "Passion fruit"
     },
     {
       "id": "banana",
@@ -81,7 +89,8 @@
       "codes": [
         "0163020"
       ],
-      "name_regex": "\\bbananas?\\b"
+      "name_regex": "\\bbananas?\\b",
+      "label_en": "Bananas"
     },
     {
       "id": "mango",
@@ -89,7 +98,8 @@
       "codes": [
         "0163030"
       ],
-      "name_regex": "\\bmangoe?s?\\b"
+      "name_regex": "\\bmangoe?s?\\b",
+      "label_en": "Mangoes"
     },
     {
       "id": "pomegranate",
@@ -97,7 +107,8 @@
       "codes": [
         "0163050"
       ],
-      "name_regex": "\\b(pomegranates?|granate apples?)\\b"
+      "name_regex": "\\b(pomegranates?|granate apples?)\\b",
+      "label_en": "Pomegranates"
     },
     {
       "id": "guava",
@@ -105,7 +116,8 @@
       "codes": [
         "0163070"
       ],
-      "name_regex": "\\bguavas?\\b"
+      "name_regex": "\\bguavas?\\b",
+      "label_en": "Guavas"
     },
     {
       "id": "litchi",
@@ -113,7 +125,8 @@
       "codes": [
         "0162020"
       ],
-      "name_regex": "\\b(litchis?|lychees?)\\b"
+      "name_regex": "\\b(litchis?|lychees?)\\b",
+      "label_en": "Litchis"
     },
     {
       "id": "pineapple",
@@ -121,7 +134,8 @@
       "codes": [
         "0163080"
       ],
-      "name_regex": "\\bpineapples?\\b"
+      "name_regex": "\\bpineapples?\\b",
+      "label_en": "Pineapples"
     }
   ]
 }
