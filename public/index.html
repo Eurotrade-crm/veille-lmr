@@ -19,7 +19,7 @@ h1{margin:0 0 4px;font-size:24px;font-weight:650;letter-spacing:-.01em}
 header p{margin:0;color:#c9d6ce;font-size:14px}
 header .meta{margin-top:10px;font-size:13px;color:#b5c5bb;display:flex;gap:16px;flex-wrap:wrap}
 header a{color:#e9f3ec}
-main{max-width:1180px;margin:auto;padding:20px 24px 60px}
+main{max-width:1900px;margin:auto;padding:20px 14px 60px}
 .demo{background:var(--warn-soft);border:1px solid #f0c9ad;color:#7a3a14;padding:10px 14px;border-radius:8px;margin-bottom:16px;font-size:14px}
 .tabs{display:flex;gap:4px;margin-bottom:14px}
 .tabs button{border:1px solid var(--line);background:#fff;padding:8px 14px;border-radius:8px;cursor:pointer;font:inherit;color:var(--muted)}
@@ -78,25 +78,28 @@ details{margin-top:6px} summary{cursor:pointer;color:var(--info);font-size:13px}
 @media (max-width:700px){.tl a{grid-template-columns:90px 1fr}.tl .n{display:none}}
 
 .mxw{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:auto;max-height:78vh}
-table.mx{border-collapse:separate;border-spacing:0;font-size:12.5px;min-width:100%}
-table.mx th,table.mx td{border-bottom:1px solid var(--line);border-right:1px solid #efede7;padding:5px 7px;vertical-align:middle;background:#fff}
+table.mx{border-collapse:separate;border-spacing:0;font-size:11.5px;width:100%}
+table.mx th,table.mx td{border-bottom:1px solid var(--line);border-right:1px solid #efede7;padding:4px 3px;vertical-align:middle;background:#fff}
 table.mx thead th{position:sticky;top:0;z-index:3;background:#1f3a2e;color:#f1efe8;font-weight:600;text-align:center;white-space:nowrap;border-right:1px solid #2f5242}
 table.mx thead th.l{text-align:left}
 table.mx td.s1,table.mx td.s2,table.mx td.s3,table.mx td.s4,table.mx thead th.s1,table.mx thead th.s2,table.mx thead th.s3,table.mx thead th.s4{position:sticky}
-table.mx td.s1,table.mx thead th.s1{left:0;min-width:92px;max-width:92px}
-table.mx td.s2,table.mx thead th.s2{left:92px;min-width:84px;max-width:84px}
-table.mx td.s3,table.mx thead th.s3{left:176px;min-width:104px;max-width:104px}
-table.mx td.s4,table.mx thead th.s4{left:280px;min-width:150px;max-width:150px;box-shadow:2px 0 0 var(--line)}
+table.mx td.s1,table.mx thead th.s1{left:0;min-width:74px;max-width:74px}
+table.mx td.s2,table.mx thead th.s2{left:74px;min-width:70px;max-width:70px}
+table.mx td.s3,table.mx thead th.s3{left:144px;min-width:74px;max-width:74px}
+table.mx td.s4,table.mx thead th.s4{left:218px;min-width:96px;max-width:96px;box-shadow:2px 0 0 var(--line)}
 table.mx td.s1,table.mx td.s2,table.mx td.s3,table.mx td.s4{z-index:2}
 table.mx thead th.s1,table.mx thead th.s2,table.mx thead th.s3,table.mx thead th.s4{z-index:4}
 table.mx tr.first td{border-top:3px solid #c9d6ce}
 table.mx td.act{vertical-align:top;background:#fbfaf6;font-size:12.5px}
-table.mx td.act.ref{font-weight:700;font-size:13px}
+table.mx td.act.ref{font-weight:700;font-size:11.5px}
 table.mx td.act a{color:var(--info);text-decoration:none}
 table.mx td.act .app.soon{color:var(--warn);font-weight:600}
 table.mx td.pest{font-weight:600}
 table.mx tr.nofruit td.pest{font-weight:400;color:var(--muted)}
-table.mx td.fc{text-align:center;white-space:nowrap;min-width:78px;font-size:12px;font-variant-numeric:tabular-nums}
+table.mx td.fc{text-align:center;width:34px;min-width:32px;font-size:10.5px;line-height:1.25;font-variant-numeric:tabular-nums}
+table.mx td.fc .o{display:block;color:var(--muted)}
+table.mx td.fc .n{display:block;font-weight:700}
+table.mx td.fc .arrow{display:block;font-size:9px;color:var(--muted);line-height:1}
 table.mx td.fc.down{background:#f8e3e1}
 table.mx td.fc.up{background:#e4edf6}
 table.mx td.fc.unk{background:#fdf3d8}
@@ -105,10 +108,12 @@ table.mx td.fc.none{color:#c7ccc9}
 table.mx td.fc .arrow{color:var(--muted);margin:0 1px}
 table.mx td.fc b{font-weight:700}
 table.mx td.fc.notr{box-shadow:inset 0 0 0 2px var(--danger)}
-table.mx thead th small{display:block;font-weight:400;color:#b5c5bb;font-size:10.5px}
-table.mx td.tp{min-width:270px;max-width:270px;font-size:11px;line-height:1.35;vertical-align:top;background:#fbfaf6;color:#3b4541}
+table.mx thead th.fh{writing-mode:vertical-rl;transform:rotate(180deg);height:128px;padding:6px 3px;white-space:nowrap;font-size:11.5px}
+table.mx thead th.fh small{display:inline;font-weight:400;color:#b5c5bb;font-size:10.5px}
+table.mx td.tp{min-width:160px;max-width:170px;font-size:10px;line-height:1.3;vertical-align:top;background:#fbfaf6;color:#3b4541}
 table.mx td.tp.none{color:var(--muted);font-style:italic}
-table.mx td.st{font-size:12px}
+table.mx td.st{font-size:11px}
+table.mx td.pest{font-size:11.5px}
 .b.sm{font-size:11.5px;padding:1px 7px}
 .mxlegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:10px 2px}
 .mxlegend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-3px;margin-right:5px;border:1px solid var(--line)}
@@ -244,10 +249,10 @@ function mxCell(x, cell, notr, showSame){
     notr ? "Excluded from the transitional provision: the new MRL also applies to products already on the market" : ""].filter(Boolean).join("\n");
   let cls = "fc", body;
   if (cell.changed === false || d === "inchangée"){
-    cls += " same"; body = showSame ? `= ${esc(aft)}` : "=";
+    cls += " same"; body = showSame ? `<span class="o">=</span><span class="n">${esc(aft)}</span>` : "=";
   } else {
     cls += d === "baisse" ? " down" : d === "hausse" ? " up" : " unk";
-    body = `<span>${esc(bef)}</span><span class="arrow">→</span><b>${esc(aft)}</b>`;
+    body = `<span class="o">${esc(bef)}</span><span class="arrow">${d === "baisse" ? "▼" : d === "hausse" ? "▲" : "↓"}</span><span class="n">${esc(aft)}</span>`;
   }
   if (notr) cls += " notr";
   return `<td class="${cls}" title="${esc(detail)}">${body}</td>`;
@@ -280,7 +285,7 @@ function renderMatrix(acts){
   if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "No amendment matches the filters." : "No data yet."}</div>`;
   const showSame = $("#showSame").checked;
   let h = `<div class="mxlegend"><span><i style="background:#f8e3e1"></i>decrease</span><span><i style="background:#e4edf6"></i>increase</span><span><i style="background:#fdf3d8"></i>previous value unknown</span><span><i style="background:#fafaf7"></i>= unchanged</span><span><i style="box-shadow:inset 0 0 0 2px var(--danger)"></i>excluded from the transitional provision</span><span>old → new · mg/kg · * = limit of quantification · hover a cell for details</span></div>`;
-  h += `<div class="mxw"><table class="mx"><thead><tr><th class="l s1">Regulation</th><th class="l s2">Published</th><th class="l s3">Applicable</th><th class="l s4">Pesticide</th><th>EU status</th><th class="l">Transitional provision</th>${cols.map(c => `<th>${c.group ? `<small>${c.group}</small>` : ""}${esc(c.label)}</th>`).join("")}</tr></thead><tbody>`;
+  h += `<div class="mxw"><table class="mx"><thead><tr><th class="l s1">Regulation</th><th class="l s2">Published</th><th class="l s3">Applicable</th><th class="l s4">Pesticide</th><th>EU status</th><th class="l">Transitional provision</th>${cols.map(c => `<th class="fh">${c.group ? `<small>${c.group} · </small>` : ""}${esc(c.label)}</th>`).join("")}</tr></thead><tbody>`;
   for (const a of acts){
     const d = a.dates || {}, k = daysTo(d.key_date), t = a.transitional || {};
     const rows = a.pesticides.filter(p => cols.some(c => { const z = cellFor(a, p, c); return z && (showSame || z.cell.changed !== false); }));
@@ -294,7 +299,7 @@ function renderMatrix(acts){
       const s = p.eu_status || {}, [cls, lab] = STATUS(s);
       const exp = s.expiry_date ? `<div class="small" style="white-space:nowrap">exp. ${fd(s.expiry_date)}</div>` : "";
       const any = cols.some(c => { const z = cellFor(a, p, c); return z && z.cell.changed !== false; });
-      h += `<tr class="${i === 0 ? "first" : ""} ${any ? "" : "nofruit"}">${i === 0 ? lead : ""}<td class="pest s4" title="${esc(p.name)}">${esc(p.name.length > 34 ? p.name.slice(0, 32) + "…" : p.name)}</td><td class="st"><span class="b ${cls} sm">${lab}</span>${exp}</td>${i === 0 ? trans : ""}${cols.map(c => { const z = cellFor(a, p, c); return z ? mxCell(z.x, z.cell, z.notr, showSame) : `<td class="fc none">—</td>`; }).join("")}</tr>`;
+      h += `<tr class="${i === 0 ? "first" : ""} ${any ? "" : "nofruit"}">${i === 0 ? lead : ""}<td class="pest s4" title="${esc(p.name)}">${esc(p.name.length > 30 ? p.name.slice(0, 28) + "…" : p.name)}</td><td class="st"><span class="b ${cls} sm">${lab}</span>${exp}</td>${i === 0 ? trans : ""}${cols.map(c => { const z = cellFor(a, p, c); return z ? mxCell(z.x, z.cell, z.notr, showSame) : `<td class="fc none">—</td>`; }).join("")}</tr>`;
     });
   }
   return h + `</tbody></table></div>`;
