@@ -76,6 +76,41 @@ blockquote{margin:6px 0;padding:8px 12px;background:var(--bg);border-left:3px so
 details{margin-top:6px} summary{cursor:pointer;color:var(--info);font-size:13px}
 .note{background:var(--info-soft);padding:8px 12px;border-radius:8px;font-size:13.5px;margin-top:8px}
 @media (max-width:700px){.tl a{grid-template-columns:90px 1fr}.tl .n{display:none}}
+
+.mxw{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:auto;max-height:78vh}
+table.mx{border-collapse:separate;border-spacing:0;font-size:12.5px;min-width:100%}
+table.mx th,table.mx td{border-bottom:1px solid var(--line);border-right:1px solid #efede7;padding:5px 7px;vertical-align:middle;background:#fff}
+table.mx thead th{position:sticky;top:0;z-index:3;background:#1f3a2e;color:#f1efe8;font-weight:600;text-align:center;white-space:nowrap;border-right:1px solid #2f5242}
+table.mx thead th.l{text-align:left}
+table.mx td.act,table.mx td.pest,table.mx thead th.c1,table.mx thead th.c2{position:sticky;z-index:2}
+table.mx td.act,table.mx thead th.c1{left:0;min-width:178px;max-width:178px}
+table.mx td.pest,table.mx thead th.c2{left:178px;min-width:150px;max-width:150px;box-shadow:2px 0 0 var(--line)}
+table.mx thead th.c1,table.mx thead th.c2{z-index:4}
+table.mx tr.first td{border-top:3px solid #c9d6ce}
+table.mx td.act{vertical-align:top;background:#fbfaf6}
+table.mx td.act .ref{font-weight:700;font-size:13.5px;display:block}
+table.mx td.act a{color:var(--info);text-decoration:none}
+table.mx td.act .sub{color:var(--muted);font-size:11.5px;display:block;margin-top:2px}
+table.mx td.act .app{font-weight:600;font-size:12.5px;display:block;margin-top:6px}
+table.mx td.act .app.soon{color:var(--warn)}
+table.mx td.pest{font-weight:600}
+table.mx tr.nofruit td.pest{font-weight:400;color:var(--muted)}
+table.mx td.fc{text-align:center;white-space:nowrap;min-width:92px;font-variant-numeric:tabular-nums}
+table.mx td.fc.down{background:#f8e3e1}
+table.mx td.fc.up{background:#e4edf6}
+table.mx td.fc.unk{background:#fdf3d8}
+table.mx td.fc.same{color:#9aa39e;background:#fafaf7}
+table.mx td.fc.none{color:#c7ccc9}
+table.mx td.fc .arrow{color:var(--muted);margin:0 2px}
+table.mx td.fc b{font-weight:700}
+table.mx td.fc .ev{margin:0;display:block;width:fit-content;margin:2px auto 0}
+table.mx td.fc.notr{box-shadow:inset 0 0 0 2px var(--danger)}
+table.mx td.fc .plus{font-size:10px;color:var(--muted)}
+table.mx td.tr{white-space:nowrap;font-size:12px}
+table.mx td.st{font-size:12px}
+.b.sm{font-size:11.5px;padding:1px 7px}
+.mxlegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:10px 2px}
+.mxlegend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-3px;margin-right:5px;border:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -86,7 +121,7 @@ details{margin-top:6px} summary{cursor:pointer;color:var(--info);font-size:13px}
 </div></header>
 <main>
   <div id="demo"></div>
-  <div class="tabs"><button data-tab="acts" class="on">Par amendement</button><button data-tab="fruit">Par fruit</button></div>
+  <div class="tabs"><button data-tab="matrix" class="on">Tableau</button><button data-tab="acts">Fiches détaillées</button><button data-tab="fruit">Par fruit</button></div>
   <div class="filters">
     <div class="chips" id="fruitChips"></div>
     <div class="row">
@@ -112,7 +147,7 @@ const STATUS = s => {
   if (st === "pending") return ["info", s.label || "En cours"];
   return ["", s.label || "Inconnu"];
 };
-let DATA, FRUITS, sel = new Set(), tab = "acts";
+let DATA, FRUITS, sel = new Set(), tab = "matrix";
 const num = v => { const m = String(v ?? "").match(/\d+(?:[.,]\d+)?/); return m ? m[0].replace(".", ",") : ""; };
 const EV = ch => {
   const d = (ch||{}).direction, f = (ch||{}).factor;
@@ -171,13 +206,75 @@ function render(){
   // échéancier
   const up = (DATA.acts||[]).filter(a => hitFruits(a).length && daysTo(a.dates?.key_date) >= 0)
     .sort((a,b) => a.dates.key_date.localeCompare(b.dates.key_date));
+  $("#upcoming").style.display = tab === "matrix" ? "none" : "";
   $("#upcoming").innerHTML = `<h2>Échéances à venir sur nos fruits</h2>` + (up.length
     ? `<div class="tl">${up.map(a => `<a href="#${a.celex}" onclick="openCard('${a.celex}')"><span class="d">${fd(a.dates.key_date)}</span><span class="n">J-${daysTo(a.dates.key_date)}</span><span><b>${esc(a.ref)}</b> · ${esc(a.pesticides.map(p=>p.name).join(", "))} → ${esc(hitFruits(a).map(label).join(", "))}</span></a>`).join("")}</div>`
     : `<div class="small">Aucune nouvelle LMR à venir sur les fruits sélectionnés.</div>`);
-  $("#view").innerHTML = tab === "acts" ? renderActs(acts) : renderFruit(acts);
+  $("#view").innerHTML = tab === "matrix" ? renderMatrix(acts) : tab === "acts" ? renderActs(acts) : renderFruit(acts);
 }
 
 function openCard(id){ const el = document.getElementById(id); if (el) el.classList.add("open"); }
+
+const fmtV = v => { const n = num(v); return n ? n + (/\*/.test(String(v)) ? "*" : "") : ""; };
+// valeur représentative d'une case (agrumes : code général 0110000 sinon 1er code ; détail en infobulle)
+function repCell(c){
+  const comps = c.comparisons || [];
+  const main = comps.find(x => /^01100{2}0$|^0110000$/.test(x.code)) || comps[0];
+  if (!main) return {before: c.before, nw: c.new_value, change: c.change, extra: 0, comps};
+  const distinct = new Set(comps.map(x => (x.before ? x.before.value : "?") + ">" + x.new));
+  return {before: main.before, nw: main.new, change: main.change, extra: distinct.size - 1, comps};
+}
+function mxCell(c, showSame, hasTr){
+  if (!c) return `<td class="fc none">—</td>`;
+  const r = repCell(c), d = (r.change || {}).direction;
+  const bef = r.before ? fmtV(r.before.value) : "?", aft = fmtV(r.nw) || "?";
+  const detail = [(r.comps||[]).map(x => `${x.product || x.code} (${x.code}) : ${x.before ? x.before.value : "?"} → ${x.new}`).join("\n"),
+    r.before ? `Avant : ${r.before.value} mg/kg (${r.before.reg}, depuis le ${fd(r.before.from)})` : "Valeur antérieure absente de la base UE",
+    c.transition_ok ? "" : "Exclu de la période transitoire : la nouvelle LMR s'applique aussi aux produits déjà sur le marché"].filter(Boolean).join("\n");
+  let cls = "fc", body;
+  if (c.changed === false || d === "inchangée"){
+    cls += " same"; body = showSame ? `= ${esc(aft)}` : "=";
+  } else {
+    cls += d === "baisse" ? " down" : d === "hausse" ? " up" : " unk";
+    const ev = (d === "baisse" || d === "hausse") ? EV(r.change) : "";
+    body = `<span>${esc(bef)}</span><span class="arrow">→</span><b>${esc(aft)}</b>${r.extra > 0 ? ` <span class="plus">+${r.extra}</span>` : ""}${ev}`;
+  }
+  if (hasTr && !c.transition_ok) cls += " notr";
+  return `<td class="${cls}" title="${esc(detail)}">${body}</td>`;
+}
+function pestTransition(a, p){
+  const t = a.transitional || {};
+  const cells = Object.entries(p.fruits || {}).filter(([f]) => sel.has(f));
+  if (!t.has_transitional) return `<span class="b danger sm">NON</span>`;
+  const bad = cells.filter(([,c]) => !c.transition_ok);
+  if (bad.length && bad.length === cells.length) return `<span class="b danger sm">NON</span><div class="small">sur nos fruits</div>`;
+  if (bad.length) return `<span class="b ok sm">OUI</span><div class="small" style="color:var(--danger)">sauf ${esc(bad.map(([f]) => label(f)).join(", "))}</div>`;
+  return `<span class="b ok sm">OUI</span>`;
+}
+function renderMatrix(acts){
+  const fr = FRUITS.filter(f => sel.has(f.id));
+  if (!fr.length) return `<div class="empty">Sélectionnez au moins un fruit.</div>`;
+  if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "Aucun amendement ne correspond aux filtres." : "Aucune donnée pour l’instant."}</div>`;
+  const showSame = $("#showSame").checked;
+  let h = `<div class="mxlegend"><span><i style="background:#f8e3e1"></i>baisse</span><span><i style="background:#e4edf6"></i>hausse</span><span><i style="background:#fdf3d8"></i>valeur avant inconnue</span><span><i style="background:#fafaf7"></i>= inchangée</span><span><i style="box-shadow:inset 0 0 0 2px var(--danger)"></i>exclu de la transition</span><span>* = seuil de quantification · mg/kg · survolez une case pour le détail</span></div>`;
+  h += `<div class="mxw"><table class="mx"><thead><tr><th class="l c1">Règlement</th><th class="l c2">Pesticide</th><th>Transition ?</th><th>Statut UE</th>${fr.map(f => `<th>${esc(f.label.replace(/ \(.*\)/, ""))}</th>`).join("")}</tr></thead><tbody>`;
+  for (const a of acts){
+    const d = a.dates || {}, k = daysTo(d.key_date), t = a.transitional || {};
+    const rows = a.pesticides.filter(p => showSame || fr.some(f => p.fruits[f.id] && p.fruits[f.id].changed !== false));
+    if (!rows.length) continue;
+    const actCell = `<td class="act" rowspan="${rows.length}"><span class="ref"><a href="${a.links.fr}" target="_blank" rel="noopener">${esc(a.ref)}</a></span>
+      <span class="sub">publié le ${fd(d.publication || a.adoption_date)}</span>
+      <span class="app ${k >= 0 ? "soon" : ""}">${k >= 0 ? "applicable le " : "applicable depuis le "}${fd(d.key_date)}${k >= 0 ? ` · J-${k}` : ""}</span>
+      <span class="sub">${t.has_transitional ? `transition : stocks avant le ${fd(t.cutoff_date)}` : "pas de transition"}</span></td>`;
+    rows.forEach((p, i) => {
+      const s = p.eu_status || {}, [cls, lab] = STATUS(s);
+      const exp = s.expiry_date ? `<div class="small">exp. ${fd(s.expiry_date)}</div>` : "";
+      const hasCell = fr.some(f => p.fruits[f.id] && p.fruits[f.id].changed !== false);
+      h += `<tr class="${i === 0 ? "first" : ""} ${hasCell ? "" : "nofruit"}">${i === 0 ? actCell : ""}<td class="pest" title="${esc(p.name)}">${esc(p.name.length > 38 ? p.name.slice(0, 36) + "…" : p.name)}</td><td class="tr">${pestTransition(a, p)}</td><td class="st"><span class="b ${cls} sm">${esc(lab.replace(/ \(d'après.*\)/, "").replace(/^Non trouvée.*/, "Non trouvée"))}</span>${exp}</td>${fr.map(f => mxCell(p.fruits[f.id], showSame, t.has_transitional)).join("")}</tr>`;
+    });
+  }
+  return h + `</tbody></table></div>`;
+}
 
 function renderActs(acts){
   if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "Aucun amendement ne correspond aux filtres." : "Aucune donnée pour l’instant : la veille se remplira à sa première exécution."}</div>`;

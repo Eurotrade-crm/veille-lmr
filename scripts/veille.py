@@ -248,7 +248,8 @@ def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = No
                     if not c:
                         continue
                     act_row = next((r for r in rows if r["code"] == code), None)
-                    new_v = (act_row["value"] if act_row else None) or (c["after_db"] or {}).get("value")
+                    new_v = act_row["value"] if act_row and re.search(r"\d", act_row["value"] or "") else None
+                    new_v = new_v or (c["after_db"] or {}).get("value")
                     if new_v is None:
                         continue
                     before_v = (c["before"] or {}).get("value")
@@ -264,7 +265,7 @@ def build_record(meta: dict, html: str, history: dict, mrl_db: MrlDB | None = No
             if prev and prev.get("ref") == ref:
                 prev = None  # retraitement du même acte : pas de comparaison avec lui-même
             main = comps[0] if comps else None
-            new_val = (main["new"] if main else None) or (rows[0]["value"] if rows else None)
+            new_val = (main["new"] if main else None) or next((r["value"] for r in rows if re.search(r"\d", r["value"] or "")), None)
             if comps:
                 dirs = [c["change"]["direction"] for c in comps]
                 changed = any(d in ("baisse", "hausse", "nouvelle", "inconnu") for d in dirs)
