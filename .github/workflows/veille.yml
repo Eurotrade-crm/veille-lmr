@@ -19,6 +19,10 @@ on:
         description: "Ne pas envoyer d'alertes"
         type: boolean
         default: false
+      test_alert:
+        description: "TEST : envoie une seule alerte factice (aucune donnée modifiée)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -59,8 +63,10 @@ jobs:
           IN_CELEX: ${{ inputs.celex }}
           IN_REPROCESS: ${{ inputs.reprocess_all }}
           IN_NOALERTS: ${{ inputs.no_alerts }}
+          IN_TEST: ${{ inputs.test_alert }}
         run: |
           ARGS=()
+          if [ "$IN_TEST" = "true" ]; then python scripts/veille.py --test-alert; exit $?; fi
           if [ -n "$IN_CELEX" ]; then ARGS+=(--celex "$IN_CELEX"); fi
           if [ "$IN_REPROCESS" = "true" ]; then ARGS+=(--reprocess-all); fi
           if [ "$IN_NOALERTS" = "true" ]; then ARGS+=(--no-alerts); fi

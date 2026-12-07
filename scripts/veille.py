@@ -352,7 +352,17 @@ def main() -> int:
     ap.add_argument("--html", default="")
     ap.add_argument("--reprocess-all", action="store_true")
     ap.add_argument("--no-alerts", action="store_true")
+    ap.add_argument("--test-alert", action="store_true", help="envoie une seule alerte de test, sans rien modifier")
     args = ap.parse_args()
+
+    if args.test_alert:
+        acts = load_data()["acts"]
+        if not acts:
+            log("Aucune donnée pour construire l'alerte de test")
+            return 1
+        acts = sorted(acts, key=lambda a: (bool(a.get("impacted_fruits")), (a.get("dates") or {}).get("publication") or ""), reverse=True)
+        notify.alert(acts[0], CFG, test=True)
+        return 0
 
     data = load_data()
     first_run = not data["acts"]

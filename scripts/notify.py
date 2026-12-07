@@ -155,9 +155,13 @@ def webhook(text: str) -> None:
         requests.post(url, json={"text": text}, timeout=30)
 
 
-def alert(r: dict, cfg: dict) -> None:
+def alert(r: dict, cfg: dict, test: bool = False) -> None:
     title, body = _title(r, cfg), summary_markdown(r, cfg)
     labels = ["new-amendment"] + (["fruits-impacted"] if r["impacted_fruits"] else [])
+    if test:
+        title = "🧪 TEST – " + title
+        body = "**This is a TEST alert to check delivery. No new amendment has been published.**\n\n" + body
+        labels = ["test-alert"]
     for fn in (lambda: github_issue(title, body, labels), lambda: email(title, body),
                lambda: webhook(f"{title}\n{r['links']['fr']}")):
         try:
