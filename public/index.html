@@ -103,7 +103,8 @@ table.mx td.fc .arrow{display:block;font-size:9px;color:var(--muted);line-height
 table.mx td.fc.down{background:#f8e3e1}
 table.mx td.fc.up{background:#e4edf6}
 table.mx td.fc.unk{background:#fdf3d8}
-table.mx td.fc.same{color:#9aa39e;background:#fafaf7}
+table.mx td.fc.same{color:#5f6964;background:#e8e8e4}
+table.mx td.fc.same .n{font-weight:400}
 table.mx td.fc.none{color:#c7ccc9}
 table.mx td.fc .arrow{color:var(--muted);margin:0 1px}
 table.mx td.fc b{font-weight:700}
@@ -134,7 +135,7 @@ table.mx td.pest{font-size:11.5px}
       <input type="search" id="q" placeholder="Search a pesticide or regulation number…">
       <label><input type="checkbox" id="onlyHit" checked> Only amendments changing an MRL on our fruits</label>
       <label><input type="checkbox" id="onlyFuture"> Only not yet applicable</label>
-      <label><input type="checkbox" id="showSame"> Also show unchanged MRLs</label>
+      <label><input type="checkbox" id="showSame"> Also show pesticides with no change on our fruits</label>
     </div>
   </div>
   <section class="upcoming" id="upcoming"></section>
@@ -249,7 +250,7 @@ function mxCell(x, cell, notr, showSame){
     notr ? "Excluded from the transitional provision: the new MRL also applies to products already on the market" : ""].filter(Boolean).join("\n");
   let cls = "fc", body;
   if (cell.changed === false || d === "inchangée"){
-    cls += " same"; body = showSame ? `<span class="o">=</span><span class="n">${esc(aft)}</span>` : "=";
+    cls += " same"; body = `<span class="n">${esc(aft)}</span>`;
   } else {
     cls += d === "baisse" ? " down" : d === "hausse" ? " up" : " unk";
     body = `<span class="o">${esc(bef)}</span><span class="arrow">${d === "baisse" ? "▼" : d === "hausse" ? "▲" : "↓"}</span><span class="n">${esc(aft)}</span>`;
@@ -284,7 +285,7 @@ function renderMatrix(acts){
   if (!cols.length) return `<div class="empty">Select at least one fruit.</div>`;
   if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "No amendment matches the filters." : "No data yet."}</div>`;
   const showSame = $("#showSame").checked;
-  let h = `<div class="mxlegend"><span><i style="background:#f8e3e1"></i>decrease</span><span><i style="background:#e4edf6"></i>increase</span><span><i style="background:#fdf3d8"></i>previous value unknown</span><span><i style="background:#fafaf7"></i>= unchanged</span><span><i style="box-shadow:inset 0 0 0 2px var(--danger)"></i>excluded from the transitional provision</span><span>old → new · mg/kg · * = limit of quantification · hover a cell for details</span></div>`;
+  let h = `<div class="mxlegend"><span><i style="background:#f8e3e1"></i>decrease</span><span><i style="background:#e4edf6"></i>increase</span><span><i style="background:#fdf3d8"></i>previous value unknown</span><span><i style="background:#e8e8e4"></i>unchanged (current MRL)</span><span><i style="box-shadow:inset 0 0 0 2px var(--danger)"></i>excluded from the transitional provision</span><span>old → new · mg/kg · * = limit of quantification · hover a cell for details</span></div>`;
   h += `<div class="mxw"><table class="mx"><thead><tr><th class="l s1">Regulation</th><th class="l s2">Published</th><th class="l s3">Applicable</th><th class="l s4">Pesticide</th><th>EU status</th><th class="l">Transitional provision</th>${cols.map(c => `<th class="fh">${c.group ? `<small>${c.group} · </small>` : ""}${esc(c.label)}</th>`).join("")}</tr></thead><tbody>`;
   for (const a of acts){
     const d = a.dates || {}, k = daysTo(d.key_date), t = a.transitional || {};
@@ -341,7 +342,7 @@ function q0(a){
 }
 function q1(a, hits){
   const fr = $("#showSame").checked ? (a.listed_fruits || hits).filter(f => sel.has(f)) : hits;
-  if (!fr.length) return Q("1", "Are our fruits affected?", `<p class="ans yes">No: no MRL changes for the selected fruits.</p>${(a.listed_fruits||[]).filter(f=>sel.has(f)).length ? `<p class="small">Some MRLs of our fruits are re-published unchanged (tick “Also show unchanged MRLs”).</p>` : ""}`);
+  if (!fr.length) return Q("1", "Are our fruits affected?", `<p class="ans yes">No: no MRL changes for the selected fruits.</p>${(a.listed_fruits||[]).filter(f=>sel.has(f)).length ? `<p class="small">Some MRLs of our fruits are re-published unchanged (tick “Also show pesticides with no change on our fruits”).</p>` : ""}`);
   const pests = a.pesticides.filter(p => fr.some(f => showCell(p.fruits[f])));
   let h = hits.length ? `<p class="ans no">Yes: ${esc(hits.map(label).join(", "))}</p>` : `<p class="ans yes">No MRL modified (unchanged values shown)</p>`;
   h += `<table class="m"><tr><th>Pesticide</th>${fr.map(f => `<th>${esc(label(f))}</th>`).join("")}</tr>`;
