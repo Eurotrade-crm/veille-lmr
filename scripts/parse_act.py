@@ -232,7 +232,10 @@ def parse_dates(text: str, pub: date | None) -> dict:
         res["entry_into_force_rule"] = "day following publication"
         res["entry_into_force"] = (pub + timedelta(days=1)).isoformat()
     for s in split_sentences(t):
-        if re.search(r"shall apply from", s, re.I) and "continue to apply" not in s:
+        # Seules les phrases des articles comptent : on écarte les notes d'annexe
+        # ("For this product the MRL shall apply from ...") et les phrases démesurées.
+        if (re.search(r"shall apply from", s, re.I) and "continue to apply" not in s
+                and len(s) <= 300 and not re.search(r"\bthis product\b|\bthe MRL shall apply\b", s, re.I)):
             d = parse_word_date(s.split("shall apply from", 1)[-1])
             if d:
                 res["application"].append({"date": d.isoformat(), "text": s[:400]})

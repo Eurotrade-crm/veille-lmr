@@ -104,3 +104,12 @@ class TestMrlComparison(unittest.TestCase):
         self.assertEqual(ch["direction"], "baisse")
         self.assertAlmostEqual(ch["factor"], 8.6)
         self.assertEqual(change("0.01*", "0,01 (*)")["direction"], "inchangée")
+
+
+def test_annex_footnote_is_not_application_date():
+    from parse_act import parse_dates
+    from datetime import date
+    txt = ("This Regulation shall enter into force on the third day following that of its publication. "
+           "Flupyradifurone For this product the MRL shall apply from 10 May 2022 0253000 grape leaves.")
+    r = parse_dates(txt, date(2026, 4, 1))
+    assert r["application"] == [] and r["key_date"] == "2026-04-04"
