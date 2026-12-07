@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veille LMR – Règlement (CE) 396/2005</title>
-<link rel="alternate" type="application/rss+xml" title="Veille LMR" href="feed.xml">
+<title>Pesticide MRL watch – Regulation (EC) 396/2005</title>
+<link rel="alternate" type="application/rss+xml" title="MRL watch" href="feed.xml">
 <style>
 :root{
   --bg:#f6f5f1; --card:#fff; --ink:#1d2321; --muted:#65706b; --line:#e3e1da;
@@ -82,31 +82,32 @@ table.mx{border-collapse:separate;border-spacing:0;font-size:12.5px;min-width:10
 table.mx th,table.mx td{border-bottom:1px solid var(--line);border-right:1px solid #efede7;padding:5px 7px;vertical-align:middle;background:#fff}
 table.mx thead th{position:sticky;top:0;z-index:3;background:#1f3a2e;color:#f1efe8;font-weight:600;text-align:center;white-space:nowrap;border-right:1px solid #2f5242}
 table.mx thead th.l{text-align:left}
-table.mx td.act,table.mx td.pest,table.mx thead th.c1,table.mx thead th.c2{position:sticky;z-index:2}
-table.mx td.act,table.mx thead th.c1{left:0;min-width:178px;max-width:178px}
-table.mx td.pest,table.mx thead th.c2{left:178px;min-width:150px;max-width:150px;box-shadow:2px 0 0 var(--line)}
-table.mx thead th.c1,table.mx thead th.c2{z-index:4}
+table.mx td.s1,table.mx td.s2,table.mx td.s3,table.mx td.s4,table.mx thead th.s1,table.mx thead th.s2,table.mx thead th.s3,table.mx thead th.s4{position:sticky}
+table.mx td.s1,table.mx thead th.s1{left:0;min-width:92px;max-width:92px}
+table.mx td.s2,table.mx thead th.s2{left:92px;min-width:84px;max-width:84px}
+table.mx td.s3,table.mx thead th.s3{left:176px;min-width:104px;max-width:104px}
+table.mx td.s4,table.mx thead th.s4{left:280px;min-width:150px;max-width:150px;box-shadow:2px 0 0 var(--line)}
+table.mx td.s1,table.mx td.s2,table.mx td.s3,table.mx td.s4{z-index:2}
+table.mx thead th.s1,table.mx thead th.s2,table.mx thead th.s3,table.mx thead th.s4{z-index:4}
 table.mx tr.first td{border-top:3px solid #c9d6ce}
-table.mx td.act{vertical-align:top;background:#fbfaf6}
-table.mx td.act .ref{font-weight:700;font-size:13.5px;display:block}
+table.mx td.act{vertical-align:top;background:#fbfaf6;font-size:12.5px}
+table.mx td.act.ref{font-weight:700;font-size:13px}
 table.mx td.act a{color:var(--info);text-decoration:none}
-table.mx td.act .sub{color:var(--muted);font-size:11.5px;display:block;margin-top:2px}
-table.mx td.act .app{font-weight:600;font-size:12.5px;display:block;margin-top:6px}
-table.mx td.act .app.soon{color:var(--warn)}
+table.mx td.act .app.soon{color:var(--warn);font-weight:600}
 table.mx td.pest{font-weight:600}
 table.mx tr.nofruit td.pest{font-weight:400;color:var(--muted)}
-table.mx td.fc{text-align:center;white-space:nowrap;min-width:92px;font-variant-numeric:tabular-nums}
+table.mx td.fc{text-align:center;white-space:nowrap;min-width:78px;font-size:12px;font-variant-numeric:tabular-nums}
 table.mx td.fc.down{background:#f8e3e1}
 table.mx td.fc.up{background:#e4edf6}
 table.mx td.fc.unk{background:#fdf3d8}
 table.mx td.fc.same{color:#9aa39e;background:#fafaf7}
 table.mx td.fc.none{color:#c7ccc9}
-table.mx td.fc .arrow{color:var(--muted);margin:0 2px}
+table.mx td.fc .arrow{color:var(--muted);margin:0 1px}
 table.mx td.fc b{font-weight:700}
-table.mx td.fc .ev{margin:0;display:block;width:fit-content;margin:2px auto 0}
 table.mx td.fc.notr{box-shadow:inset 0 0 0 2px var(--danger)}
-table.mx td.fc .plus{font-size:10px;color:var(--muted)}
-table.mx td.tr{white-space:nowrap;font-size:12px}
+table.mx thead th small{display:block;font-weight:400;color:#b5c5bb;font-size:10.5px}
+table.mx td.tp{min-width:270px;max-width:270px;font-size:11px;line-height:1.35;vertical-align:top;background:#fbfaf6;color:#3b4541}
+table.mx td.tp.none{color:var(--muted);font-style:italic}
 table.mx td.st{font-size:12px}
 .b.sm{font-size:11.5px;padding:1px 7px}
 .mxlegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:10px 2px}
@@ -115,20 +116,20 @@ table.mx td.st{font-size:12px}
 </head>
 <body>
 <header><div class="wrap">
-  <h1>Veille LMR pesticides</h1>
-  <p>Amendements du Règlement (CE) n° 396/2005 et impact sur nos fruits</p>
-  <div class="meta"><span id="lastrun">Chargement…</span><a href="feed.xml">Flux RSS</a></div>
+  <h1>Pesticide MRL watch</h1>
+  <p>Amendments to Regulation (EC) No 396/2005 and impact on our fruits</p>
+  <div class="meta"><span id="lastrun">Loading…</span><a href="feed.xml">RSS feed</a></div>
 </div></header>
 <main>
   <div id="demo"></div>
-  <div class="tabs"><button data-tab="matrix" class="on">Tableau</button><button data-tab="acts">Fiches détaillées</button><button data-tab="fruit">Par fruit</button></div>
+  <div class="tabs"><button data-tab="matrix" class="on">Table</button><button data-tab="acts">Detailed sheets</button><button data-tab="fruit">By fruit</button></div>
   <div class="filters">
     <div class="chips" id="fruitChips"></div>
     <div class="row">
-      <input type="search" id="q" placeholder="Rechercher un pesticide, un n° de règlement…">
-      <label><input type="checkbox" id="onlyHit" checked> Uniquement ceux qui touchent nos fruits</label>
-      <label><input type="checkbox" id="onlyFuture"> Uniquement application à venir</label>
-      <label><input type="checkbox" id="showSame"> Afficher aussi les LMR inchangées</label>
+      <input type="search" id="q" placeholder="Search a pesticide or regulation number…">
+      <label><input type="checkbox" id="onlyHit" checked> Only amendments changing an MRL on our fruits</label>
+      <label><input type="checkbox" id="onlyFuture"> Only not yet applicable</label>
+      <label><input type="checkbox" id="showSame"> Also show unchanged MRLs</label>
     </div>
   </div>
   <section class="upcoming" id="upcoming"></section>
@@ -140,35 +141,55 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const fd = iso => iso ? iso.slice(0,10).split("-").reverse().join("/") : "—";
 const today = new Date(new Date().toISOString().slice(0,10));
 const daysTo = iso => iso ? Math.round((new Date(iso.slice(0,10)) - today)/864e5) : null;
+const FRL = {citrus:"Citrus", apple:"Apples", pear:"Pears", apricot:"Apricots", peach:"Peaches", plum:"Plums", strawberry:"Strawberries",
+  passionfruit:"Passion fruit", banana:"Bananas", mango:"Mangoes", pomegranate:"Pomegranates", guava:"Guavas", litchi:"Litchis", pineapple:"Pineapples"};
+const FRX = {citrus:/citrus|grapefruit|orange|lemon|lime|mandarin|clementine|tangerine|pomelo/i, apple:/\bapples?\b/i, pear:/\bpears?\b/i, apricot:/apricot/i,
+  peach:/peach|nectarine/i, plum:/\bplums?\b/i, strawberry:/strawberr/i, passionfruit:/passion/i, banana:/banana/i, mango:/mango/i,
+  pomegranate:/pomegranate/i, guava:/guava/i, litchi:/litchi|lychee/i, pineapple:/pineapple/i};
+const CITRUS = [{key:"0110010", label:"Grapefruits", rx:/grapefruit/i}, {key:"0110020", label:"Oranges", rx:/orange/i}, {key:"0110030", label:"Lemons", rx:/lemon/i},
+  {key:"0110040", label:"Limes", rx:/\blimes?\b/i}, {key:"0110050", label:"Mandarins", rx:/mandarin|clementine|tangerine/i}, {key:"0110990", label:"Others", rx:/$^/}];
 const STATUS = s => {
   const st = (s.status||"").toLowerCase();
-  if (st === "approved") return ["ok", s.label || "Approuvée"];
-  if (st === "not approved") return ["danger", s.label || "Non approuvée"];
-  if (st === "pending") return ["info", s.label || "En cours"];
-  return ["", s.label || "Inconnu"];
+  if (st === "approved") return ["ok", "Approved"];
+  if (st === "not approved") return ["danger", "Not approved"];
+  if (st === "pending") return ["info", "Pending"];
+  return ["", "Not found"];
 };
 let DATA, FRUITS, sel = new Set(), tab = "matrix";
-const num = v => { const m = String(v ?? "").match(/\d+(?:[.,]\d+)?/); return m ? m[0].replace(".", ",") : ""; };
+const num = v => { const m = String(v ?? "").match(/\d+(?:[.,]\d+)?/); return m ? m[0].replace(",", ".") : ""; };
+const fmtV = v => { const n = num(v); return n ? n + (/\*/.test(String(v)) ? "*" : "") : ""; };
 const EV = ch => {
-  const d = (ch||{}).direction, f = (ch||{}).factor;
-  if (d === "baisse") return `<span class="ev down">↓ ${f ? "×" + String(f).replace(".", ",") : "baisse"}</span>`;
-  if (d === "hausse") return `<span class="ev up">↑ ${f ? "×" + String(f).replace(".", ",") : "hausse"}</span>`;
-  if (d === "nouvelle") return `<span class="ev new">nouvelle</span>`;
-  if (d === "inchangée") return `<span class="ev same">=</span>`;
-  return `<span class="ev same">avant ?</span>`;
+  const d = (ch||{}).direction;
+  if (d === "baisse") return `<span class="ev down">↓ decrease</span>`;
+  if (d === "hausse") return `<span class="ev up">↑ increase</span>`;
+  if (d === "inchangée") return `<span class="ev same">= unchanged</span>`;
+  return `<span class="ev same">before unknown</span>`;
 };
 const showCell = c => c && (c.changed !== false || $("#showSame").checked);
+const label = id => FRL[id] || id;
+const hitFruits = a => (a.impacted_fruits || []).filter(f => sel.has(f));
+const baseName = n => String(n||"").toLowerCase().split(/[ (:,]/)[0];
+// excluded from the transitional provision (exception listed in the amendment)?
+function excluded(a, p, rx){
+  const t = a.transitional || {};
+  if (!t.has_transitional) return false;
+  const b = baseName(p.name);
+  return (t.exceptions||[]).some(e => {
+    const en = String(e.pesticide||"").toLowerCase();
+    return (en.includes(b) || b.includes(baseName(en))) && (e.products === "tous produits" || rx.test(e.products));
+  });
+}
 
 async function load(){
   DATA = window.__DATA__ || await fetch("data.json", {cache:"no-store"}).then(r => r.ok ? r.json() : {acts:[]}).catch(() => ({acts:[]}));
   if (window.__DEMO__) $("#demo").innerHTML = `<div class="demo">${window.__DEMO__}</div>`;
-  FRUITS = DATA.fruits || [];
+  FRUITS = (DATA.fruits || []).map(f => ({...f, label: FRL[f.id] || f.label}));
   FRUITS.forEach(f => sel.add(f.id));
   const st = DATA.status || {};
   $("#lastrun").innerHTML = DATA.generated_at
-    ? `Dernière vérification : ${new Date(DATA.generated_at).toLocaleString("fr-FR")} ${st.ok===false ? '· <b style="color:#ffb4a8">erreur source</b>' : "· ✓"}`
-    : "En attente de la première exécution de la veille";
-  $("#fruitChips").innerHTML = `<span class="chip on" data-all>Tous</span>` + FRUITS.map(f => `<span class="chip on" data-f="${f.id}">${esc(f.label)}</span>`).join("");
+    ? `Last check: ${new Date(DATA.generated_at).toLocaleString("en-GB")} ${st.ok===false ? '· <b style="color:#ffb4a8">source error</b>' : "· ✓"}`
+    : "Waiting for the first run";
+  $("#fruitChips").innerHTML = `<span class="chip on" data-all>All</span>` + FRUITS.map(f => `<span class="chip on" data-f="${f.id}">${esc(f.label)}</span>`).join("");
   $("#fruitChips").onclick = e => {
     const c = e.target.closest(".chip"); if (!c) return;
     if (c.dataset.all !== undefined){ const all = sel.size === FRUITS.length; sel = new Set(all ? [] : FRUITS.map(f=>f.id)); }
@@ -185,205 +206,198 @@ async function load(){
   if (location.hash){ const el = document.getElementById(location.hash.slice(1)); if (el){ el.classList.add("open"); el.scrollIntoView(); } }
 }
 
-const label = id => (FRUITS.find(f => f.id === id) || {}).label || id;
-const hitFruits = a => (a.impacted_fruits || []).filter(f => sel.has(f));
-
 function filtered(){
   const q = $("#q").value.trim().toLowerCase();
-  return (DATA.acts || []).filter(a => {
+  const list = (DATA.acts || []).filter(a => {
     if ($("#onlyHit").checked && !hitFruits(a).length) return false;
     if ($("#onlyFuture").checked && !(daysTo(a.dates?.key_date) >= 0)) return false;
     if (q){
-      const hay = [a.ref, a.celex, a.title_fr, a.title_en, ...(a.pesticides||[]).map(p => p.name)].join(" ").toLowerCase();
+      const hay = [a.ref, a.celex, a.title_en, ...(a.pesticides||[]).map(p => p.name)].join(" ").toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
   });
+  // most recently published first
+  return list.sort((x, y) => (y.dates?.publication || y.adoption_date || "").localeCompare(x.dates?.publication || x.adoption_date || ""));
 }
 
 function render(){
   const acts = filtered();
-  // échéancier
   const up = (DATA.acts||[]).filter(a => hitFruits(a).length && daysTo(a.dates?.key_date) >= 0)
     .sort((a,b) => a.dates.key_date.localeCompare(b.dates.key_date));
   $("#upcoming").style.display = tab === "matrix" ? "none" : "";
-  $("#upcoming").innerHTML = `<h2>Échéances à venir sur nos fruits</h2>` + (up.length
-    ? `<div class="tl">${up.map(a => `<a href="#${a.celex}" onclick="openCard('${a.celex}')"><span class="d">${fd(a.dates.key_date)}</span><span class="n">J-${daysTo(a.dates.key_date)}</span><span><b>${esc(a.ref)}</b> · ${esc(a.pesticides.map(p=>p.name).join(", "))} → ${esc(hitFruits(a).map(label).join(", "))}</span></a>`).join("")}</div>`
-    : `<div class="small">Aucune nouvelle LMR à venir sur les fruits sélectionnés.</div>`);
+  $("#upcoming").innerHTML = `<h2>Upcoming deadlines on our fruits</h2>` + (up.length
+    ? `<div class="tl">${up.map(a => `<a href="#${a.celex}" onclick="openCard('${a.celex}')"><span class="d">${fd(a.dates.key_date)}</span><span class="n">D-${daysTo(a.dates.key_date)}</span><span><b>${esc(a.ref)}</b> · ${esc(a.pesticides.map(p=>p.name).join(", "))} → ${esc(hitFruits(a).map(label).join(", "))}</span></a>`).join("")}</div>`
+    : `<div class="small">No upcoming MRL change on the selected fruits.</div>`);
   $("#view").innerHTML = tab === "matrix" ? renderMatrix(acts) : tab === "acts" ? renderActs(acts) : renderFruit(acts);
 }
-
 function openCard(id){ const el = document.getElementById(id); if (el) el.classList.add("open"); }
 
-const fmtV = v => { const n = num(v); return n ? n + (/\*/.test(String(v)) ? "*" : "") : ""; };
-// valeur représentative d'une case (agrumes : code général 0110000 sinon 1er code ; détail en infobulle)
-function repCell(c){
-  const comps = c.comparisons || [];
-  const main = comps.find(x => /^01100{2}0$|^0110000$/.test(x.code)) || comps[0];
-  if (!main) return {before: c.before, nw: c.new_value, change: c.change, extra: 0, comps};
-  const distinct = new Set(comps.map(x => (x.before ? x.before.value : "?") + ">" + x.new));
-  return {before: main.before, nw: main.new, change: main.change, extra: distinct.size - 1, comps};
-}
-function mxCell(c, showSame, hasTr){
-  if (!c) return `<td class="fc none">—</td>`;
-  const r = repCell(c), d = (r.change || {}).direction;
-  const bef = r.before ? fmtV(r.before.value) : "?", aft = fmtV(r.nw) || "?";
-  const detail = [(r.comps||[]).map(x => `${x.product || x.code} (${x.code}) : ${x.before ? x.before.value : "?"} → ${x.new}`).join("\n"),
-    r.before ? `Avant : ${r.before.value} mg/kg (${r.before.reg}, depuis le ${fd(r.before.from)})` : "Valeur antérieure absente de la base UE",
-    c.transition_ok ? "" : "Exclu de la période transitoire : la nouvelle LMR s'applique aussi aux produits déjà sur le marché"].filter(Boolean).join("\n");
+/* ---------------- Table view ---------------- */
+function mxCell(x, cell, notr, showSame){
+  // x = {before, nw, change, comps}
+  if (!x) return `<td class="fc none">—</td>`;
+  const d = (x.change || {}).direction;
+  const bef = x.before ? fmtV(x.before.value) : "?", aft = fmtV(x.nw) || "?";
+  const detail = [(x.comps||[]).map(y => `${y.product || y.code} (${y.code}): ${y.before ? y.before.value : "?"} → ${y.new}`).join("\n"),
+    x.before ? `Before: ${x.before.value} mg/kg (${x.before.reg}, applicable since ${fd(x.before.from)})` : "Previous value not found in the EU database",
+    notr ? "Excluded from the transitional provision: the new MRL also applies to products already on the market" : ""].filter(Boolean).join("\n");
   let cls = "fc", body;
-  if (c.changed === false || d === "inchangée"){
+  if (cell.changed === false || d === "inchangée"){
     cls += " same"; body = showSame ? `= ${esc(aft)}` : "=";
   } else {
     cls += d === "baisse" ? " down" : d === "hausse" ? " up" : " unk";
-    const ev = (d === "baisse" || d === "hausse") ? EV(r.change) : "";
-    body = `<span>${esc(bef)}</span><span class="arrow">→</span><b>${esc(aft)}</b>${r.extra > 0 ? ` <span class="plus">+${r.extra}</span>` : ""}${ev}`;
+    body = `<span>${esc(bef)}</span><span class="arrow">→</span><b>${esc(aft)}</b>`;
   }
-  if (hasTr && !c.transition_ok) cls += " notr";
+  if (notr) cls += " notr";
   return `<td class="${cls}" title="${esc(detail)}">${body}</td>`;
 }
-function pestTransition(a, p){
-  const t = a.transitional || {};
-  const cells = Object.entries(p.fruits || {}).filter(([f]) => sel.has(f));
-  if (!t.has_transitional) return `<span class="b danger sm">NON</span>`;
-  const bad = cells.filter(([,c]) => !c.transition_ok);
-  if (bad.length && bad.length === cells.length) return `<span class="b danger sm">NON</span><div class="small">sur nos fruits</div>`;
-  if (bad.length) return `<span class="b ok sm">OUI</span><div class="small" style="color:var(--danger)">sauf ${esc(bad.map(([f]) => label(f)).join(", "))}</div>`;
-  return `<span class="b ok sm">OUI</span>`;
+function columns(){
+  const cols = [];
+  for (const f of FRUITS.filter(f => sel.has(f.id))){
+    if (f.id === "citrus") CITRUS.forEach(c => cols.push({fid:f.id, label:c.label, group:"Citrus", citrus:c}));
+    else cols.push({fid:f.id, label:f.label});
+  }
+  return cols;
+}
+function cellFor(a, p, col){
+  const c = p.fruits[col.fid]; if (!c) return null;
+  const comps = c.comparisons || [];
+  let x;
+  if (col.citrus){
+    const m = comps.find(y => y.code === col.citrus.key) || comps.find(y => y.code === "0110000");
+    if (!m) return null;
+    x = {before: m.before, nw: m.new, change: m.change, comps:[m]};
+    return {x, cell:{changed: m.change.direction !== "inchangée"}, notr: excluded(a, p, col.citrus.rx.source === "$^" ? FRX.citrus : col.citrus.rx)};
+  }
+  const m = comps[0];
+  x = m ? {before: m.before, nw: m.new, change: m.change, comps} : {before: c.before, nw: c.new_value, change: c.change, comps};
+  return {x, cell:c, notr: excluded(a, p, FRX[col.fid])};
 }
 function renderMatrix(acts){
-  const fr = FRUITS.filter(f => sel.has(f.id));
-  if (!fr.length) return `<div class="empty">Sélectionnez au moins un fruit.</div>`;
-  if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "Aucun amendement ne correspond aux filtres." : "Aucune donnée pour l’instant."}</div>`;
+  const cols = columns();
+  if (!cols.length) return `<div class="empty">Select at least one fruit.</div>`;
+  if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "No amendment matches the filters." : "No data yet."}</div>`;
   const showSame = $("#showSame").checked;
-  let h = `<div class="mxlegend"><span><i style="background:#f8e3e1"></i>baisse</span><span><i style="background:#e4edf6"></i>hausse</span><span><i style="background:#fdf3d8"></i>valeur avant inconnue</span><span><i style="background:#fafaf7"></i>= inchangée</span><span><i style="box-shadow:inset 0 0 0 2px var(--danger)"></i>exclu de la transition</span><span>* = seuil de quantification · mg/kg · survolez une case pour le détail</span></div>`;
-  h += `<div class="mxw"><table class="mx"><thead><tr><th class="l c1">Règlement</th><th class="l c2">Pesticide</th><th>Transition ?</th><th>Statut UE</th>${fr.map(f => `<th>${esc(f.label.replace(/ \(.*\)/, ""))}</th>`).join("")}</tr></thead><tbody>`;
+  let h = `<div class="mxlegend"><span><i style="background:#f8e3e1"></i>decrease</span><span><i style="background:#e4edf6"></i>increase</span><span><i style="background:#fdf3d8"></i>previous value unknown</span><span><i style="background:#fafaf7"></i>= unchanged</span><span><i style="box-shadow:inset 0 0 0 2px var(--danger)"></i>excluded from the transitional provision</span><span>old → new · mg/kg · * = limit of quantification · hover a cell for details</span></div>`;
+  h += `<div class="mxw"><table class="mx"><thead><tr><th class="l s1">Regulation</th><th class="l s2">Published</th><th class="l s3">Applicable</th><th class="l s4">Pesticide</th><th>EU status</th><th class="l">Transitional provision</th>${cols.map(c => `<th>${c.group ? `<small>${c.group}</small>` : ""}${esc(c.label)}</th>`).join("")}</tr></thead><tbody>`;
   for (const a of acts){
     const d = a.dates || {}, k = daysTo(d.key_date), t = a.transitional || {};
-    const rows = a.pesticides.filter(p => showSame || fr.some(f => p.fruits[f.id] && p.fruits[f.id].changed !== false));
+    const rows = a.pesticides.filter(p => cols.some(c => { const z = cellFor(a, p, c); return z && (showSame || z.cell.changed !== false); }));
     if (!rows.length) continue;
-    const actCell = `<td class="act" rowspan="${rows.length}"><span class="ref"><a href="${a.links.fr}" target="_blank" rel="noopener">${esc(a.ref)}</a></span>
-      <span class="sub">publié le ${fd(d.publication || a.adoption_date)}</span>
-      <span class="app ${k >= 0 ? "soon" : ""}">${k >= 0 ? "applicable le " : "applicable depuis le "}${fd(d.key_date)}${k >= 0 ? ` · J-${k}` : ""}</span>
-      <span class="sub">${t.has_transitional ? `transition : stocks avant le ${fd(t.cutoff_date)}` : "pas de transition"}</span></td>`;
+    const span = rows.length;
+    const lead = `<td class="act s1 ref" rowspan="${span}"><a href="${a.links.en}" target="_blank" rel="noopener">${esc(a.ref.replace("(UE) ", "EU "))}</a></td>
+      <td class="act s2" rowspan="${span}">${fd(d.publication || a.adoption_date)}</td>
+      <td class="act s3" rowspan="${span}"><span class="app ${k >= 0 ? "soon" : ""}">${fd(d.key_date)}</span>${k >= 0 ? `<div class="small">in ${k} days</div>` : ""}</td>`;
+    const trans = `<td class="act tp ${t.has_transitional ? "" : "none"}" rowspan="${span}">${t.has_transitional ? esc(t.text) : "No transitional provision"}</td>`;
     rows.forEach((p, i) => {
       const s = p.eu_status || {}, [cls, lab] = STATUS(s);
-      const exp = s.expiry_date ? `<div class="small">exp. ${fd(s.expiry_date)}</div>` : "";
-      const hasCell = fr.some(f => p.fruits[f.id] && p.fruits[f.id].changed !== false);
-      h += `<tr class="${i === 0 ? "first" : ""} ${hasCell ? "" : "nofruit"}">${i === 0 ? actCell : ""}<td class="pest" title="${esc(p.name)}">${esc(p.name.length > 38 ? p.name.slice(0, 36) + "…" : p.name)}</td><td class="tr">${pestTransition(a, p)}</td><td class="st"><span class="b ${cls} sm">${esc(lab.replace(/ \(d'après.*\)/, "").replace(/^Non trouvée.*/, "Non trouvée"))}</span>${exp}</td>${fr.map(f => mxCell(p.fruits[f.id], showSame, t.has_transitional)).join("")}</tr>`;
+      const exp = s.expiry_date ? `<div class="small" style="white-space:nowrap">exp. ${fd(s.expiry_date)}</div>` : "";
+      const any = cols.some(c => { const z = cellFor(a, p, c); return z && z.cell.changed !== false; });
+      h += `<tr class="${i === 0 ? "first" : ""} ${any ? "" : "nofruit"}">${i === 0 ? lead : ""}<td class="pest s4" title="${esc(p.name)}">${esc(p.name.length > 34 ? p.name.slice(0, 32) + "…" : p.name)}</td><td class="st"><span class="b ${cls} sm">${lab}</span>${exp}</td>${i === 0 ? trans : ""}${cols.map(c => { const z = cellFor(a, p, c); return z ? mxCell(z.x, z.cell, z.notr, showSame) : `<td class="fc none">—</td>`; }).join("")}</tr>`;
     });
   }
   return h + `</tbody></table></div>`;
 }
 
+/* ---------------- Detailed sheets ---------------- */
 function renderActs(acts){
-  if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "Aucun amendement ne correspond aux filtres." : "Aucune donnée pour l’instant : la veille se remplira à sa première exécution."}</div>`;
+  if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "No amendment matches the filters." : "No data yet."}</div>`;
   return acts.map(card).join("");
 }
-
 function card(a){
   const hits = hitFruits(a), d = a.dates || {}, t = a.transitional || {};
   const k = daysTo(d.key_date);
   const badges = [
-    hits.length ? `<span class="b warn">Concerne : ${esc(hits.map(label).join(", "))}</span>` : `<span class="b">Pas d’impact détecté sur nos fruits</span>`,
-    d.key_date ? `<span class="b ${k>=0?"warn":""}">Application ${fd(d.key_date)}${k>=0?` · J-${k}`:""}</span>` : "",
-    t.has_transitional ? `<span class="b ok">Transition : stocks avant ${fd(t.cutoff_date)}${t.exceptions_text?" (avec exceptions)":""}</span>` : `<span class="b danger">Pas de transition</span>`,
-    (a.parse_warnings||[]).length ? `<span class="b danger">À vérifier</span>` : ""
+    hits.length ? `<span class="b warn">Affects: ${esc(hits.map(label).join(", "))}</span>` : `<span class="b">No MRL change detected on our fruits</span>`,
+    d.key_date ? `<span class="b ${k>=0?"warn":""}">Applicable ${fd(d.key_date)}${k>=0?` · in ${k} days`:""}</span>` : "",
+    t.has_transitional ? `<span class="b ok">Transitional provision${t.exceptions_text?" (with exceptions)":""}</span>` : `<span class="b danger">No transitional provision</span>`,
+    (a.parse_warnings||[]).length ? `<span class="b danger">To check</span>` : ""
   ].join("");
   return `<article class="card ${hits.length?"hit":""}" id="${a.celex}">
     <div class="card-h" onclick="this.parentNode.classList.toggle('open')">
-      <div><div class="ref">Règlement ${esc(a.ref)} <span class="small">· publié le ${fd(d.publication || a.adoption_date)}</span></div>
-      <div class="t">${esc(a.title_fr || a.title_en)}</div><div class="badges">${badges}</div></div>
+      <div><div class="ref">Regulation ${esc(a.ref.replace("(UE) ", "(EU) "))} <span class="small">· published ${fd(d.publication || a.adoption_date)}</span></div>
+      <div class="t">${esc(a.title_en || a.title_fr)}</div><div class="badges">${badges}</div></div>
       <div class="small">▾</div>
     </div>
     <div class="card-b">
-      <div class="links" style="margin:10px 0"><a href="${a.links.fr}" target="_blank" rel="noopener">Texte FR</a><a href="${a.links.en}" target="_blank" rel="noopener">Texte EN</a><a href="${a.links.pdf_fr}" target="_blank" rel="noopener">PDF</a></div>
-      ${a.notes ? `<div class="note"><b>Note interne :</b> ${esc(typeof a.notes === "string" ? a.notes : JSON.stringify(a.notes))}</div>` : ""}
+      <div class="links" style="margin:10px 0"><a href="${a.links.en}" target="_blank" rel="noopener">Text (EN)</a><a href="${a.links.fr}" target="_blank" rel="noopener">Text (FR)</a><a href="${a.links.pdf_fr}" target="_blank" rel="noopener">PDF</a></div>
+      ${a.notes ? `<div class="note"><b>Internal note:</b> ${esc(typeof a.notes === "string" ? a.notes : JSON.stringify(a.notes))}</div>` : ""}
       ${q0(a)}${q1(a, hits)}${q2(a)}${q3(a)}${q4(a)}
-      ${(a.parse_warnings||[]).length ? `<div class="note" style="background:var(--danger-soft)"><b>À vérifier manuellement :</b> ${esc(a.parse_warnings.join(" "))}</div>` : ""}
-      ${(a.annex_instructions||[]).length ? `<details><summary>Modifications d’annexes (texte)</summary><blockquote>${a.annex_instructions.map(esc).join("<br>")}</blockquote></details>` : ""}
+      ${(a.parse_warnings||[]).length ? `<div class="note" style="background:var(--danger-soft)"><b>Please check manually:</b> ${esc(a.parse_warnings.join(" "))}</div>` : ""}
+      ${(a.annex_instructions||[]).length ? `<details><summary>Annex amendments (text)</summary><blockquote>${a.annex_instructions.map(esc).join("<br>")}</blockquote></details>` : ""}
     </div></article>`;
 }
-
 const Q = (n, title, body) => `<div class="q"><div class="num">${n}</div><div><h3>${title}</h3>${body}</div></div>`;
-
 function q0(a){
-  return Q("0", "Pesticides concernés", (a.pesticides||[]).length
+  return Q("0", "Pesticides concerned", (a.pesticides||[]).length
     ? `<div class="badges">${a.pesticides.map(p => `<span class="b info">${esc(p.name)}</span>`).join("")}</div>`
-    : `<p class="small">Non détectés automatiquement : voir le texte.</p>`);
+    : `<p class="small">Not detected automatically: see the text.</p>`);
 }
-
 function q1(a, hits){
   const fr = $("#showSame").checked ? (a.listed_fruits || hits).filter(f => sel.has(f)) : hits;
-  if (!fr.length) return Q("1", "Nos fruits sont-ils concernés ?", `<p class="ans yes">Non : aucune LMR ne change pour les fruits sélectionnés.</p>${(a.listed_fruits||[]).filter(f=>sel.has(f)).length ? `<p class="small">Des LMR de nos fruits sont réécrites à l’identique (cocher « Afficher aussi les LMR inchangées »).</p>` : ""}`);
+  if (!fr.length) return Q("1", "Are our fruits affected?", `<p class="ans yes">No: no MRL changes for the selected fruits.</p>${(a.listed_fruits||[]).filter(f=>sel.has(f)).length ? `<p class="small">Some MRLs of our fruits are re-published unchanged (tick “Also show unchanged MRLs”).</p>` : ""}`);
   const pests = a.pesticides.filter(p => fr.some(f => showCell(p.fruits[f])));
-  let h = hits.length ? `<p class="ans no">Oui : ${esc(hits.map(label).join(", "))}</p>` : `<p class="ans yes">Aucune LMR modifiée (affichage des valeurs inchangées)</p>`;
+  let h = hits.length ? `<p class="ans no">Yes: ${esc(hits.map(label).join(", "))}</p>` : `<p class="ans yes">No MRL modified (unchanged values shown)</p>`;
   h += `<table class="m"><tr><th>Pesticide</th>${fr.map(f => `<th>${esc(label(f))}</th>`).join("")}</tr>`;
   for (const p of pests){
     h += `<tr><th>${esc(p.name)}</th>` + fr.map(f => {
       const c = p.fruits[f]; if (!showCell(c)) return `<td class="small">—</td>`;
       const b = c.before;
-      const comps = (c.comparisons||[]).map(x => `${x.code} : ${x.before ? x.before.value : "?"} → ${x.new} (${x.change.direction}${x.change.factor ? " ×" + x.change.factor : ""})`).join("\n");
-      const tip = [comps, b ? `Avant : ${b.value} mg/kg, fixée par ${b.reg}, applicable depuis le ${fd(b.from)}` : "Valeur antérieure non trouvée dans la base UE", c.mentioned_in_recitals ? "Cité dans les considérants" : "", c.transition_ok ? "" : "Pas de période transitoire pour ce couple"].filter(Boolean).join("\n");
-      const cls = [c.is_loq ? "loq" : "", c.transition_ok ? "" : "notr", c.changed === false ? "same" : ""].join(" ");
-      return `<td class="${cls}" title="${esc(tip)}">${b ? `<span class="small">${esc(num(b.value))} → </span>` : ""}<b>${esc(c.new_value || "cité*")}</b> ${EV(c.change)}${b ? `<div class="small">avant : ${esc(b.reg)}</div>` : ""}</td>`;
+      const comps = (c.comparisons||[]).map(x => `${x.code}: ${x.before ? x.before.value : "?"} → ${x.new} (${x.change.direction === "baisse" ? "decrease" : x.change.direction === "hausse" ? "increase" : x.change.direction === "inchangée" ? "unchanged" : "unknown"})`).join("\n");
+      const tip = [comps, b ? `Before: ${b.value} mg/kg, set by ${b.reg}, applicable since ${fd(b.from)}` : "Previous value not found in the EU database", c.mentioned_in_recitals ? "Mentioned in the recitals" : ""].filter(Boolean).join("\n");
+      const cls = [c.is_loq ? "loq" : "", (a.transitional||{}).has_transitional && !c.transition_ok ? "notr" : "", c.changed === false ? "same" : ""].join(" ");
+      return `<td class="${cls}" title="${esc(tip)}">${b ? `<span class="small">${esc(num(b.value))} → </span>` : ""}<b>${esc(fmtV(c.new_value) || "cited*")}</b> ${EV(c.change)}${b ? `<div class="small">before: ${esc(b.reg)}</div>` : ""}</td>`;
     }).join("") + `</tr>`;
   }
-  h += `</table><div class="legend">Valeurs en mg/kg : <b>avant → nouvelle</b> · <span class="ev down">↓ ×40</span> = divisée par 40 · <span style="background:var(--warn-soft)"></span>au seuil de quantification (*) · <span style="box-shadow:inset 0 0 0 2px var(--danger)"></span>exclu de la période transitoire · (+) voir note de l’annexe · survolez une case pour le détail. Valeur « avant » : base de données pesticides de l’UE.</div>`;
+  h += `</table><div class="legend">Values in mg/kg: <b>before → new</b> · <span style="background:var(--warn-soft)"></span>limit of quantification (*) · <span style="box-shadow:inset 0 0 0 2px var(--danger)"></span>excluded from the transitional provision · hover a cell for details. “Before” value: EU pesticides database.</div>`;
   const ment = Object.entries(a.recital_fruit_mentions||{}).filter(([f]) => sel.has(f));
-  if (ment.length) h += `<details><summary>Ce que disent les considérants sur nos fruits</summary>${ment.map(([f, s]) => `<p><b>${esc(label(f))}</b></p>${s.map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}`).join("")}</details>`;
-  return Q("1", "Nos fruits sont-ils concernés ? (LMR avant → après)", h);
+  if (ment.length) h += `<details><summary>What the recitals say about our fruits</summary>${ment.map(([f, s]) => `<p><b>${esc(label(f))}</b></p>${s.map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}`).join("")}</details>`;
+  return Q("1", "Are our fruits affected? (MRL before → after)", h);
 }
-
 function q2(a){
   const d = a.dates || {}, k = daysTo(d.key_date);
-  let h = `<p>Publication au JO : <b>${fd(d.publication)}</b> · Entrée en vigueur : <b>${fd(d.entry_into_force)}</b>${d.entry_into_force_rule ? ` <span class="small">(${esc(d.entry_into_force_rule)})</span>` : ""}</p>`;
-  if ((d.application||[]).length){
-    h += d.application.map(x => `<p>Application : <b>${fd(x.date)}</b> <span class="small">« ${esc(x.text)} »</span></p>`).join("");
-  } else h += `<p>Application : dès l’entrée en vigueur (20 jours après publication en règle générale).</p>`;
+  let h = `<p>Published in the OJ: <b>${fd(d.publication)}</b> · Entry into force: <b>${fd(d.entry_into_force)}</b>${d.entry_into_force_rule ? ` <span class="small">(${esc(d.entry_into_force_rule)})</span>` : ""}</p>`;
+  if ((d.application||[]).length) h += d.application.map(x => `<p>Applicable from: <b>${fd(x.date)}</b> <span class="small">“${esc(x.text)}”</span></p>`).join("");
+  else h += `<p>Applicable from entry into force.</p>`;
   if (d.key_date && d.publication){
     const delay = Math.round((new Date(d.key_date) - new Date(d.publication))/864e5);
-    h += `<p class="ans ${k>=0?"no":""}">Délai de réaction : ${delay} jours après publication${k>=0 ? ` · il reste ${k} jours` : " · déjà applicable"}</p>`;
+    h += `<p class="ans ${k>=0?"no":""}">Reaction time: ${delay} days after publication${k>=0 ? ` · ${k} days left` : " · already applicable"}</p>`;
   }
-  return Q("2", "À partir de quand ?", h);
+  return Q("2", "When does it apply?", h);
 }
-
 function q3(a){
   const t = a.transitional || {};
-  if (!t.has_transitional) return Q("3", "Produits mis sur le marché avant la date d’application", `<p class="ans no">Pas de disposition transitoire détectée : les nouvelles LMR s’appliquent à tous les produits dès la date d’application, y compris aux stocks déjà importés.</p>`);
-  let h = `<p class="ans yes">Oui, conformes à l’ancienne réglementation s’ils ont été ${esc(t.basis)} avant le ${fd(t.cutoff_date)}.</p>`;
-  if (t.exceptions_text) h += `<p class="ans no">Sauf : ${esc(t.exceptions_text)} → pour ces couples, la nouvelle LMR s’applique aussi aux produits déjà sur le marché.</p>`;
-  h += `<blockquote>${esc(t.text)}</blockquote>`;
-  return Q("3", "Produits mis sur le marché avant la date d’application", h);
+  if (!t.has_transitional) return Q("3", "Products placed on the market before the application date", `<p class="ans no">No transitional provision detected: the new MRLs apply to all products from the application date, including stocks already imported.</p>`);
+  return Q("3", "Products placed on the market before the application date", `<blockquote>${esc(t.text)}</blockquote>`);
 }
-
 function q4(a){
   const rows = (a.pesticides||[]).map(p => {
     const s = p.eu_status || {}, [cls, lab] = STATUS(s);
-    let impl = "";
-    if (s.status === "approved") impl = "Utilisable par les producteurs européens → vérifier aussi les fournisseurs UE.";
-    else if (s.status === "not approved") impl = "Non utilisable dans l’UE (hors autorisations d’urgence) → enjeu surtout pour les fournisseurs hors UE.";
-    else impl = "Statut à vérifier dans la base UE.";
-    const extra = [s.approval_date ? `approuvée le ${fd(s.approval_date)}` : "", s.expiry_date ? `expiration ${fd(s.expiry_date)}` : "", s.candidate_for_substitution === "Yes" ? "candidate à la substitution" : ""].filter(Boolean).join(" · ");
-    return `<tr><th>${esc(p.name)}</th><td><span class="b ${cls}">${esc(lab)}</span></td><td class="small">${esc(extra)}</td><td>${impl}</td><td>${s.mrl_page ? `<a href="${esc(s.mrl_page)}" target="_blank" rel="noopener">LMR actuelles</a>` : ""}</td></tr>`;
+    const impl = s.status === "approved" ? "Usable by EU growers → also check EU suppliers."
+      : s.status === "not approved" ? "Not usable in the EU (except emergency authorisations) → mainly a non-EU supplier issue."
+      : "Status to check in the EU database.";
+    const extra = [s.approval_date ? `approved ${fd(s.approval_date)}` : "", s.expiry_date ? `expires ${fd(s.expiry_date)}` : "", s.candidate_for_substitution === "Yes" ? "candidate for substitution" : ""].filter(Boolean).join(" · ");
+    return `<tr><th>${esc(p.name)}</th><td><span class="b ${cls}">${lab}</span></td><td class="small">${esc(extra)}</td><td>${impl}</td><td>${s.mrl_page ? `<a href="${esc(s.mrl_page)}" target="_blank" rel="noopener">Current MRLs</a>` : ""}</td></tr>`;
   }).join("");
-  return Q("4", "Le pesticide est-il autorisé dans l’UE ?", `<table class="m"><tr><th>Pesticide</th><th>Statut UE</th><th>Détails</th><th>Conséquence fournisseurs</th><th>Base UE</th></tr>${rows}</table><p class="small">Source : base de données pesticides de l’UE (DG SANTE), consultée lors de l’analyse.</p>`);
+  return Q("4", "Is the pesticide approved in the EU?", `<table class="m"><tr><th>Pesticide</th><th>EU status</th><th>Details</th><th>Supplier implication</th><th>EU database</th></tr>${rows}</table><p class="small">Source: EU pesticides database (DG SANTE), queried during the analysis.</p>`);
 }
 
+/* ---------------- By fruit ---------------- */
 function renderFruit(acts){
   const fruits = FRUITS.filter(f => sel.has(f.id));
-  if (!fruits.length) return `<div class="empty">Sélectionnez au moins un fruit.</div>`;
+  if (!fruits.length) return `<div class="empty">Select at least one fruit.</div>`;
   return fruits.map(f => {
     const lines = [];
     for (const a of acts) for (const p of a.pesticides||[]) {
       const c = p.fruits?.[f.id]; if (!showCell(c)) continue;
       lines.push({a, p, c});
     }
-    lines.sort((x,y) => (y.a.dates?.key_date||"").localeCompare(x.a.dates?.key_date||""));
-    return `<div class="card open"><div class="card-h"><div><div class="ref">${esc(f.label)}</div><div class="t">Codes ${esc(f.codes.join(", "))} · ${lines.length} ligne(s)</div></div></div><div class="card-b">${lines.length ? `<table class="m"><tr><th>Application</th><th>Pesticide</th><th>Avant</th><th>Nouvelle LMR</th><th>Évolution</th><th>Transition</th><th>Statut UE</th><th>Règlement</th></tr>${lines.map(({a,p,c}) => {
+    lines.sort((x,y) => (y.a.dates?.publication||"").localeCompare(x.a.dates?.publication||""));
+    return `<div class="card open"><div class="card-h"><div><div class="ref">${esc(f.label)}</div><div class="t">Codes ${esc(f.codes.join(", "))} · ${lines.length} line(s)</div></div></div><div class="card-b">${lines.length ? `<table class="m"><tr><th>Regulation</th><th>Published</th><th>Applicable from</th><th>Pesticide</th><th>Before</th><th>New MRL</th><th>Change</th><th>EU status</th></tr>${lines.map(({a,p,c}) => {
       const k = daysTo(a.dates?.key_date), [cls, lab] = STATUS(p.eu_status||{});
-      return `<tr><td>${fd(a.dates?.key_date)}${k>=0?` <span class="b warn">J-${k}</span>`:""}</td><td>${esc(p.name)}</td><td class="small">${c.before ? esc(c.before.value) + "<br>" + esc(c.before.reg) : "—"}</td><td class="${c.is_loq?"loq":""}"><b>${esc(c.new_value || "cité*")}</b></td><td>${EV(c.change)}</td><td>${c.transition_ok ? `stocks avant ${fd(a.transitional?.cutoff_date)}` : '<b style="color:var(--danger)">non</b>'}</td><td><span class="b ${cls}">${esc(lab)}</span></td><td><a href="#${a.celex}" onclick="document.querySelector('.tabs button').click();setTimeout(()=>openCard('${a.celex}'),0)">${esc(a.ref)}</a></td></tr>`;
-    }).join("")}</table>` : `<p class="small">Aucun changement dans les amendements filtrés.</p>`}</div></div>`;
+      return `<tr><td><a href="#${a.celex}" onclick="document.querySelector('.tabs button[data-tab=acts]').click();setTimeout(()=>openCard('${a.celex}'),0)">${esc(a.ref.replace("(UE) ", "EU "))}</a></td><td>${fd(a.dates?.publication)}</td><td>${fd(a.dates?.key_date)}${k>=0?` <span class="b warn">in ${k} d</span>`:""}</td><td>${esc(p.name)}</td><td class="small">${c.before ? esc(c.before.value) + "<br>" + esc(c.before.reg) : "—"}</td><td class="${c.is_loq?"loq":""}"><b>${esc(fmtV(c.new_value) || "cited*")}</b></td><td>${EV(c.change)}</td><td><span class="b ${cls}">${lab}</span></td></tr>`;
+    }).join("")}</table>` : `<p class="small">No change in the filtered amendments.</p>`}</div></div>`;
   }).join("");
 }
 

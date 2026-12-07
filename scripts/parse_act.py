@@ -246,7 +246,9 @@ def parse_dates(text: str, pub: date | None) -> dict:
 
 def parse_transitional(text: str) -> dict:
     t = norm(text)
-    sentences = [s for s in split_sentences(t) if re.search(r"shall continue to apply to products", s, re.I)]
+    sentences = [s for s in split_sentences(t)
+                 if re.search(r"continue to apply to (?:the |those |all )?products", s, re.I)
+                 or re.search(r"as it stood before being amended by this Regulation shall continue", s, re.I)]
     if not sentences:
         return {"has_transitional": False, "text": None, "cutoff_date": None,
                 "basis": None, "exceptions_text": None, "exceptions": []}
@@ -260,8 +262,9 @@ def parse_transitional(text: str) -> dict:
     m = re.search(r"\bexcept(?: for| in respect of)?\s+(.+?)\.?$", s, re.I)
     if m:
         exc_text = m.group(1).strip()
-        for seg in re.split(r";|\band for\b", exc_text):
-            mm = re.search(r"(.+?)\s+in or on\s+(.+)", seg.strip(), re.I)
+        for seg in re.split(r";|,?\s*\band for\b|,\s*(?=for\s)", exc_text):
+            seg = re.sub(r"^for\s+", "", seg.strip(), flags=re.I)
+            mm = re.search(r"(.+?)\s+in(?:\s+or\s+on)?\s+(.+)", seg.strip(), re.I)
             if mm:
                 exceptions.append({"pesticide": mm.group(1).strip(" ,"), "products": mm.group(2).strip(" ,.")})
             elif seg.strip():

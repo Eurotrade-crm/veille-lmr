@@ -60,6 +60,19 @@ class TestParse(unittest.TestCase):
         self.assertEqual(t["cutoff_date"], "2027-03-05")
         self.assertEqual(t["exceptions"], [])
 
+    def test_the_products_and_multiple_exceptions(self):
+        t = parse_transitional("Regulation (EC) No 396/2005 as it stood before being amended by this Regulation shall "
+                               "continue to apply to the products which were placed on the market in the Union before "
+                               "5 May 2027.")
+        self.assertTrue(t["has_transitional"])
+        self.assertEqual(t["cutoff_date"], "2027-05-05")
+        t = parse_transitional("Regulation (EC) No 396/2005 as it stood before being amended by this Regulation shall "
+                               "continue to apply to products which were placed on the market in the Union before "
+                               "29 January 2027, except for carbendazim in grapefruits, oranges, papayas and mangoes, "
+                               "and for thiophanate-methyl in grapefruits, oranges, mandarins, papayas and mangoes.")
+        self.assertEqual([e["pesticide"] for e in t["exceptions"]], ["carbendazim", "thiophanate-methyl"])
+        self.assertIn("mandarins", t["exceptions"][1]["products"])
+
 
 if __name__ == "__main__":
     unittest.main()
