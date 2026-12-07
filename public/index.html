@@ -83,15 +83,15 @@ table.mx th,table.mx td{border-bottom:1px solid var(--line);border-right:1px sol
 table.mx thead th{position:sticky;top:0;z-index:3;background:#1f3a2e;color:#f1efe8;font-weight:600;text-align:center;white-space:nowrap;border-right:1px solid #2f5242}
 table.mx thead th.l{text-align:left}
 table.mx td.s1,table.mx td.s2,table.mx td.s3,table.mx td.s4,table.mx thead th.s1,table.mx thead th.s2,table.mx thead th.s3,table.mx thead th.s4{position:sticky}
-table.mx td.s1,table.mx thead th.s1{left:0;min-width:74px;max-width:74px}
-table.mx td.s2,table.mx thead th.s2{left:74px;min-width:70px;max-width:70px}
-table.mx td.s3,table.mx thead th.s3{left:144px;min-width:74px;max-width:74px}
-table.mx td.s4,table.mx thead th.s4{left:218px;min-width:96px;max-width:96px;box-shadow:2px 0 0 var(--line)}
+table.mx td.s1,table.mx thead th.s1{left:0;min-width:68px;max-width:68px}
+table.mx td.s2,table.mx thead th.s2{left:68px;min-width:68px;max-width:68px}
+table.mx td.s3,table.mx thead th.s3{left:136px;min-width:68px;max-width:68px}
+table.mx td.s4,table.mx thead th.s4{left:204px;min-width:88px;max-width:88px;box-shadow:2px 0 0 var(--line)}
 table.mx td.s1,table.mx td.s2,table.mx td.s3,table.mx td.s4{z-index:2}
 table.mx thead th.s1,table.mx thead th.s2,table.mx thead th.s3,table.mx thead th.s4{z-index:4}
 table.mx tr.first td{border-top:3px solid #c9d6ce}
-table.mx td.act{vertical-align:top;background:#fbfaf6;font-size:12.5px}
-table.mx td.act.ref{font-weight:700;font-size:11.5px}
+table.mx td.act{vertical-align:top;background:#fbfaf6;font-size:11px}
+table.mx td.act.ref{font-weight:700;font-size:11px}
 table.mx td.act a{color:var(--info);text-decoration:none}
 table.mx td.act .app.soon{color:var(--warn);font-weight:600}
 table.mx td.pest{font-weight:600}
@@ -111,11 +111,12 @@ table.mx td.fc b{font-weight:700}
 table.mx td.fc.notr{box-shadow:inset 0 0 0 2px var(--danger)}
 table.mx thead th.fh{writing-mode:vertical-rl;transform:rotate(180deg);height:128px;padding:6px 3px;white-space:nowrap;font-size:11.5px}
 table.mx thead th.fh small{display:inline;font-weight:400;color:#b5c5bb;font-size:10.5px}
-table.mx td.tp{min-width:160px;max-width:170px;font-size:10px;line-height:1.3;vertical-align:top;background:#fbfaf6;color:#3b4541}
+table.mx td.tp{min-width:126px;max-width:140px;font-size:10px;line-height:1.3;vertical-align:top;background:#fbfaf6;color:#3b4541}
 table.mx td.tp.none{color:var(--muted);font-style:italic}
-table.mx td.st{font-size:11px}
-table.mx td.pest{font-size:11.5px}
-.b.sm{font-size:11.5px;padding:1px 7px}
+table.mx td.st{font-size:10px;min-width:86px;max-width:90px;line-height:1.3;white-space:nowrap}
+table.mx thead th.stw{white-space:normal;line-height:1.2;min-width:86px;max-width:90px;font-size:11px}
+table.mx td.pest{font-size:11px}
+.b.sm{font-size:10.5px;padding:1px 6px}
 .mxlegend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:10px 2px}
 .mxlegend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-3px;margin-right:5px;border:1px solid var(--line)}
 </style>
@@ -286,7 +287,7 @@ function renderMatrix(acts){
   if (!acts.length) return `<div class="empty">${(DATA.acts||[]).length ? "No amendment matches the filters." : "No data yet."}</div>`;
   const showSame = $("#showSame").checked;
   let h = `<div class="mxlegend"><span><i style="background:#f8e3e1"></i>decrease</span><span><i style="background:#e4edf6"></i>increase</span><span><i style="background:#fdf3d8"></i>previous value unknown</span><span><i style="background:#e8e8e4"></i>unchanged (current MRL)</span><span><i style="box-shadow:inset 0 0 0 2px var(--danger)"></i>excluded from the transitional provision</span><span>old → new · mg/kg · * = limit of quantification · hover a cell for details</span></div>`;
-  h += `<div class="mxw"><table class="mx"><thead><tr><th class="l s1">Regulation</th><th class="l s2">Published</th><th class="l s3">Applicable</th><th class="l s4">Pesticide</th><th>EU status</th><th class="l">Transitional provision</th>${cols.map(c => `<th class="fh">${c.group ? `<small>${c.group} · </small>` : ""}${esc(c.label)}</th>`).join("")}</tr></thead><tbody>`;
+  h += `<div class="mxw"><table class="mx"><thead><tr><th class="l s1">Regulation</th><th class="l s2">Published</th><th class="l s3">Applicable</th><th class="l s4">Pesticide</th><th class="stw">Active substance in EU</th><th class="l">Transitional provision</th>${cols.map(c => `<th class="fh">${c.group ? `<small>${c.group} · </small>` : ""}${esc(c.label)}</th>`).join("")}</tr></thead><tbody>`;
   for (const a of acts){
     const d = a.dates || {}, k = daysTo(d.key_date), t = a.transitional || {};
     const rows = a.pesticides.filter(p => cols.some(c => { const z = cellFor(a, p, c); return z && (showSame || z.cell.changed !== false); }));
